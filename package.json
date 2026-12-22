@@ -1,0 +1,25 @@
+{
+  "name": "compare-ton-ski",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Comparateur de skis et de fixations, libre, gratuit et indépendant des marques.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "engines": {
+    "node": "^22.12.0 || >=24.0.0"
+  },
+  "scripts": {
+    "check": "biome check . && tsc && vitest run",
+    "fix": "biome check --write .",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.11",
+    "@types/node": "^22.20.8",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}

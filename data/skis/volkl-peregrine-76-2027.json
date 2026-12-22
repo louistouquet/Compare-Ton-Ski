@@ -1,0 +1,129 @@
+{
+  "id": "volkl-peregrine-76-2027",
+  "brand": "Völkl",
+  "model": "Peregrine 76",
+  "season": "2026-27",
+  "specs": {},
+  "sizes": [
+    {
+      "lengthCm": 171,
+      "specs": {
+        "tipWidthMm": {
+          "origin": "manufacturer",
+          "value": 124,
+          "source": "https://volkl.com/fr-fr/p/peregrine-76-skis-v2611022",
+          "retrievedOn": "2026-12-22"
+        },
+        "waistWidthMm": {
+          "origin": "manufacturer",
+          "value": 76,
+          "source": "https://volkl.com/fr-fr/p/peregrine-76-skis-v2611022",
+          "retrievedOn": "2026-12-22"
+        },
+        "tailWidthMm": {
+          "origin": "manufacturer",
+          "value": 104,
+          "source": "https://volkl.com/fr-fr/p/peregrine-76-skis-v2611022",
+          "retrievedOn": "2026-12-22"
+        },
+        "sidecutRadiusM": {
+          "origin": "manufacturer",
+          "value": 16.5,
+          "source": "https://volkl.com/fr-fr/p/peregrine-76-skis-v2611022",
+          "retrievedOn": "2026-12-22",
+          "note": "Rayon central (R3) ; la page laisse R1, R2 et R4 vides."
+        },
+        "weight": {
+          "origin": "manufacturer",
+          "value": {
+            "grams": 3190,
+            "per": "ski",
+            "binding": "included"
+          },
+          "source": "https://volkl.com/fr-fr/p/peregrine-76-skis-v2611022",
+          "retrievedOn": "2026-12-22"
+        }
+      }
+    },
+    {
+      "lengthCm": 176,
+      "specs": {
+        "tipWidthMm": {
+          "origin": "manufacturer",
+          "value": 124,
+          "source": "https://volkl.com/fr-fr/p/peregrine-76-skis-v2611022",
+          "retrievedOn": "2026-12-22"
+        },
+        "waistWidthMm": {
+          "origin": "manufacturer",
+          "value": 76,
+          "source": "https://volkl.com/fr-fr/p/peregrine-76-skis-v2611022",
+          "retrievedOn": "2026-12-22"
+        },
+        "tailWidthMm": {
+          "origin": "manufacturer",
+          "value": 104,
+          "source": "https://volkl.com/fr-fr/p/peregrine-76-skis-v2611022",
+          "retrievedOn": "2026-12-22"
+        },
+        "sidecutRadiusM": {
+          "origin": "manufacturer",
+          "value": 17.6,
+          "source": "https://volkl.com/fr-fr/p/peregrine-76-skis-v2611022",
+          "retrievedOn": "2026-12-22",
+          "note": "Rayon central (R3) ; la page laisse R1, R2 et R4 vides."
+        },
+        "weight": {
+          "origin": "manufacturer",
+          "value": {
+            "grams": 3240,
+            "per": "ski",
+            "binding": "included"
+          },
+          "source": "https://volkl.com/fr-fr/p/peregrine-76-skis-v2611022",
+          "retrievedOn": "2026-12-22"
+        }
+      }
+    },
+    {
+      "lengthCm": 181,
+      "specs": {
+        "tipWidthMm": {
+          "origin": "manufacturer",
+          "value": 124,
+          "source": "https://volkl.com/fr-fr/p/peregrine-76-skis-v2611022",
+          "retrievedOn": "2026-12-22"
+        },
+        "waistWidthMm": {
+          "origin": "manufacturer",
+          "value": 76,
+          "source": "https://volkl.com/fr-fr/p/peregrine-76-skis-v2611022",
+          "retrievedOn": "2026-12-22"
+        },
+        "tailWidthMm": {
+          "origin": "manufacturer",
+          "value": 104,
+          "source": "https://volkl.com/fr-fr/p/peregrine-76-skis-v2611022",
+          "retrievedOn": "2026-12-22"
+        },
+        "sidecutRadiusM": {
+          "origin": "manufacturer",
+          "value": 18.7,
+          "source": "https://volkl.com/fr-fr/p/peregrine-76-skis-v2611022",
+          "retrievedOn": "2026-12-22",
+          "note": "Rayon central (R3) ; la page laisse R1, R2 et R4 vides."
+        },
+        "weight": {
+          "origin": "manufacturer",
+          "value": {
+            "grams": 3280,
+            "per": "ski",
+            "binding": "included"
+          },
+          "source": "https://volkl.com/fr-fr/p/peregrine-76-skis-v2611022",
+          "retrievedOn": "2026-12-22"
+        }
+      }
+    }
+  ]
+}
