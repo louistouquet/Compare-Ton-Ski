@@ -1,0 +1,59 @@
+{
+  "id": "black-crows-camox",
+  "brand": "Black Crows",
+  "model": "Camox",
+  "specs": {
+    "waistWidthMm": {
+      "origin": "manufacturer",
+      "value": 97,
+      "source": "https://www.black-crows.com/fr/products/102365",
+      "retrievedOn": "2026-12-22"
+    },
+    "sidecutRadiusM": {
+      "origin": "manufacturer",
+      "value": 18,
+      "source": "https://www.black-crows.com/fr/products/102365",
+      "retrievedOn": "2026-12-22",
+      "note": "La page ne dit pas à quelle taille correspond ce rayon."
+    },
+    "weight": {
+      "origin": "manufacturer",
+      "value": {
+        "grams": 2050,
+        "per": "unspecified",
+        "binding": "unspecified"
+      },
+      "source": "https://www.black-crows.com/fr/products/102365",
+      "retrievedOn": "2026-12-22",
+      "note": "La page affiche « 2050 g » sans taille, ni base (par ski ou par paire)."
+    },
+    "mountPoint": {
+      "origin": "manufacturer",
+      "value": {
+        "cm": -6,
+        "from": "unspecified"
+      },
+      "source": "https://www.black-crows.com/fr/products/102365",
+      "retrievedOn": "2026-12-22",
+      "note": "La page affiche « -6 cm » sans point de référence."
+    }
+  },
+  "sizes": [
+    {
+      "lengthCm": 169.1,
+      "specs": {}
+    },
+    {
+      "lengthCm": 175.2,
+      "specs": {}
+    },
+    {
+      "lengthCm": 182.1,
+      "specs": {}
+    },
+    {
+      "lengthCm": 188.3,
+      "specs": {}
+    }
+  ]
+}

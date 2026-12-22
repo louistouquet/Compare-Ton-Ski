@@ -1,0 +1,39 @@
+{
+  "id": "marker-griffon-x-13-2027",
+  "brand": "Marker",
+  "model": "Griffon X 13",
+  "season": "2026-27",
+  "specs": {
+    "releaseRange": {
+      "origin": "manufacturer",
+      "value": {
+        "min": 4,
+        "max": 13
+      },
+      "source": "https://markerbindings.com/fr-fr/p/griffon-x-13-bindings-7520a1",
+      "retrievedOn": "2026-12-22"
+    },
+    "standHeightMm": {
+      "origin": "manufacturer",
+      "value": 14,
+      "source": "https://markerbindings.com/fr-fr/p/griffon-x-13-bindings-7520a1",
+      "retrievedOn": "2026-12-22"
+    },
+    "weight": {
+      "origin": "manufacturer",
+      "value": {
+        "grams": 1045,
+        "per": "unspecified"
+      },
+      "source": "https://markerbindings.com/fr-fr/p/griffon-x-13-bindings-7520a1",
+      "retrievedOn": "2026-12-22",
+      "note": "La page affiche « 1045 g » sans dire si c’est par fixation ou par paire."
+    },
+    "heelAdjustmentMm": {
+      "origin": "manufacturer",
+      "value": 20,
+      "source": "https://markerbindings.com/fr-fr/p/griffon-x-13-bindings-7520a1",
+      "retrievedOn": "2026-12-22"
+    }
+  }
+}
