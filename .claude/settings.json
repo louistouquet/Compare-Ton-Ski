@@ -4,11 +4,10 @@
     "allow": [
       "Bash(npm run check)",
       "Bash(npm run fix)",
-      "Bash(npm test *)",
-      "Bash(npx vitest run *)",
-      "Bash(git status *)",
-      "Bash(git diff *)",
-      "Bash(git log *)"
+      "Bash(npm test)",
+      "Bash(git status)",
+      "Bash(git diff)",
+      "Bash(git log --oneline -10)"
     ],
     "deny": ["Read(./.env)", "Read(./.env.*)"]
   },
