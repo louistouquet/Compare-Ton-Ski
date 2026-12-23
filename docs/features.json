@@ -10,83 +10,76 @@
     "id": "scoping",
     "title": "Réponses aux questions de cadrage intégrées aux décisions",
     "needs": ["foundation"],
-    "done": false,
+    "done": true,
     "proof": "docs/questions.md ne contient plus de question bloquante."
   },
   {
     "id": "physics-research",
     "title": "Recherche approfondie : ski, fixation, montage et neige",
     "needs": ["scoping"],
-    "done": false,
+    "done": true,
     "proof": "Chaque équation retenue a une source lue, un domaine de validité et des valeurs de contrôle."
   },
   {
     "id": "data-research",
     "title": "Ce que publie chaque marque, et cadre juridique de la collecte",
     "needs": ["scoping"],
-    "done": false,
+    "done": true,
     "proof": "Tableau marque par caractéristique, lu sur les pages officielles."
   },
   {
-    "id": "design-doc",
-    "title": "Conception de la première version, relue et approuvée",
-    "needs": ["physics-research", "data-research"],
+    "id": "data-coverage",
+    "title": "Test sur une vingtaine de skis de dix marques : ce qui est réellement comparable, poids compris",
+    "needs": ["data-research"],
     "done": false,
-    "proof": "Document approuvé dans docs/."
+    "proof": "Fiches contrôlées par data-verifier, et tableau du nombre de skis comparables pour chaque grandeur."
+  },
+  {
+    "id": "ski-images",
+    "title": "Images des vrais skis : droits marque par marque",
+    "needs": ["data-research"],
+    "done": false,
+    "proof": "Pour chaque marque, conditions lues à la source et décision : utilisable, à demander ou non."
+  },
+  {
+    "id": "design-directions",
+    "title": "Nouveau design : plusieurs directions vraiment différentes, choisies par la personne",
+    "needs": ["ski-images"],
+    "done": false,
+    "proof": "Maquettes visibles dans un navigateur, une direction choisie."
+  },
+  {
+    "id": "reliable-compare",
+    "title": "Page : comparer deux skis et deux tailles au choix, sans aucune supposition",
+    "needs": ["data-coverage", "design-directions"],
+    "done": false,
+    "proof": "Refuse de comparer deux bases différentes, tests à l'appui ; vérifiée sur téléphone et ordinateur, jugée par la personne."
   },
   {
     "id": "catalogue",
-    "title": "Premier catalogue : skis et fixations des marques choisies",
-    "needs": ["design-doc"],
+    "title": "Catalogue : skis et fixations des marques choisies",
+    "needs": ["reliable-compare"],
     "done": false,
     "proof": "Chaque fiche a été contrôlée par data-verifier."
   },
   {
-    "id": "physics-static",
-    "title": "Étage 1 : géométrie, équilibre et recul de montage",
-    "needs": ["design-doc"],
+    "id": "bindings-compare",
+    "title": "Comparateur de fixations à part, et fiche sur la position de montage",
+    "needs": ["catalogue"],
     "done": false,
-    "proof": "Tests analytiques et relecture par physics-reviewer."
+    "proof": "Aucun réglage de déclenchement calculé ; rappels de sécurité vérifiés à la source."
   },
   {
-    "id": "stiffness-estimate",
-    "title": "Estimation de la rigidité avec incertitude",
-    "needs": ["design-doc"],
+    "id": "prices",
+    "title": "Suivi des prix sans affiliation",
+    "needs": ["catalogue"],
     "done": false,
-    "proof": "Erreur mesurée sur des skis exclus de la calibration."
-  },
-  {
-    "id": "physics-beam",
-    "title": "Étage 2 : ski, fixation et neige en flexion et torsion",
-    "needs": ["physics-static", "stiffness-estimate"],
-    "done": false,
-    "proof": "Rayon et pression comparés à des mesures publiées."
-  },
-  {
-    "id": "site-compare",
-    "title": "Site : comparer des skis avec et sans fixation",
-    "needs": ["catalogue", "physics-static"],
-    "done": false,
-    "proof": "Parcours complet vérifié sur téléphone et ordinateur."
-  },
-  {
-    "id": "site-guide",
-    "title": "Site : du profil du skieur à une liste courte expliquée",
-    "needs": ["site-compare"],
-    "done": false,
-    "proof": "Des skieurs réels comprennent le résultat sans aide."
-  },
-  {
-    "id": "physics-dynamics",
-    "title": "Étage 3 : inertie, vibrations et réceptions",
-    "needs": ["physics-beam"],
-    "done": false,
-    "proof": "Comparaison à des mesures publiées, limites affichées."
+    "proof": "Cadre légal lu sur Légifrance, conditions de chaque site respectées."
   },
   {
     "id": "launch",
     "title": "Mise en ligne, dons et comptes publics",
-    "needs": ["site-guide"],
+    "needs": ["catalogue"],
     "done": false,
     "proof": "Site public, page d'indépendance et page de dons en ligne."
   }

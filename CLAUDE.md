@@ -1,6 +1,6 @@
 # Compare Ton Ski
 
-Comparateur libre et gratuit de skis et de fixations, financé uniquement par des dons. Il doit aider quelqu'un à choisir son matériel en comprenant pourquoi, grâce à un modèle physique et à des données vérifiables.
+Comparateur libre et gratuit de skis et de fixations, financé uniquement par des dons. Il doit aider quelqu'un à choisir son matériel en comprenant pourquoi, grâce à des données vérifiables et à des explications sourcées.
 
 ## Commandes
 
@@ -11,6 +11,7 @@ Comparateur libre et gratuit de skis et de fixations, financé uniquement par de
 ## Règles du projet
 
 - Aucun chiffre sans origine. Une valeur est `manufacturer`, `measured` ou `estimated` (voir `src/schema.ts`). Une valeur introuvable reste absente.
+- Comparer seulement ce que les données permettent (`docs/decisions.md`, 7). S'il manque une information, réduire la comparaison et le dire, ne pas supposer.
 - Une estimation affiche toujours son incertitude, dans les données comme à l'écran.
 - Les marques ne publient pas les mêmes grandeurs : l'une pèse le ski nu, l'autre le ski avec sa fixation. Ne jamais comparer deux valeurs dont la base diffère ou n'est pas précisée.
 - Aucun lien affilié, placement payé, matériel offert ou classement sponsorisé.

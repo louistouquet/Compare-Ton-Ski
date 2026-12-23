@@ -1,0 +1,239 @@
+{
+  "id": "volkl-m7-mantra",
+  "brand": "Völkl",
+  "model": "M7 Mantra",
+  "season": "2026-27",
+  "specs": {},
+  "sizes": [
+    {
+      "lengthCm": 163,
+      "specs": {
+        "tipWidthMm": {
+          "origin": "manufacturer",
+          "value": 139,
+          "source": "https://volkl.com/fr-fr/p/m7-mantra-skis-v2610112",
+          "retrievedOn": "2026-12-23"
+        },
+        "waistWidthMm": {
+          "origin": "manufacturer",
+          "value": 96,
+          "source": "https://volkl.com/fr-fr/p/m7-mantra-skis-v2610112",
+          "retrievedOn": "2026-12-23"
+        },
+        "tailWidthMm": {
+          "origin": "manufacturer",
+          "value": 121,
+          "source": "https://volkl.com/fr-fr/p/m7-mantra-skis-v2610112",
+          "retrievedOn": "2026-12-23"
+        },
+        "sidecutRadiiM": {
+          "origin": "manufacturer",
+          "value": {
+            "tip": 22.9,
+            "front": 36.6,
+            "centre": 13.7,
+            "tail": 17.9
+          },
+          "source": "https://volkl.com/fr-fr/p/m7-mantra-skis-v2610112",
+          "retrievedOn": "2026-12-23",
+          "note": "R1 à R4 sur la page."
+        },
+        "weight": {
+          "origin": "manufacturer",
+          "value": {
+            "grams": 1800,
+            "per": "unspecified",
+            "binding": "excluded"
+          },
+          "source": "https://volkl.com/fr-fr/p/m7-mantra-skis-v2610112",
+          "retrievedOn": "2026-12-23",
+          "note": "La page affiche « Weight Without Binding (g) » sans dire si c’est par ski ou par paire."
+        }
+      }
+    },
+    {
+      "lengthCm": 170,
+      "specs": {
+        "tipWidthMm": {
+          "origin": "manufacturer",
+          "value": 139,
+          "source": "https://volkl.com/fr-fr/p/m7-mantra-skis-v2610112",
+          "retrievedOn": "2026-12-23"
+        },
+        "waistWidthMm": {
+          "origin": "manufacturer",
+          "value": 96,
+          "source": "https://volkl.com/fr-fr/p/m7-mantra-skis-v2610112",
+          "retrievedOn": "2026-12-23"
+        },
+        "tailWidthMm": {
+          "origin": "manufacturer",
+          "value": 121,
+          "source": "https://volkl.com/fr-fr/p/m7-mantra-skis-v2610112",
+          "retrievedOn": "2026-12-23"
+        },
+        "sidecutRadiiM": {
+          "origin": "manufacturer",
+          "value": {
+            "tip": 24,
+            "front": 38,
+            "centre": 15.2,
+            "tail": 20
+          },
+          "source": "https://volkl.com/fr-fr/p/m7-mantra-skis-v2610112",
+          "retrievedOn": "2026-12-23",
+          "note": "R1 à R4 sur la page."
+        },
+        "weight": {
+          "origin": "manufacturer",
+          "value": {
+            "grams": 1910,
+            "per": "unspecified",
+            "binding": "excluded"
+          },
+          "source": "https://volkl.com/fr-fr/p/m7-mantra-skis-v2610112",
+          "retrievedOn": "2026-12-23",
+          "note": "La page affiche « Weight Without Binding (g) » sans dire si c’est par ski ou par paire."
+        }
+      }
+    },
+    {
+      "lengthCm": 177,
+      "specs": {
+        "tipWidthMm": {
+          "origin": "manufacturer",
+          "value": 139,
+          "source": "https://volkl.com/fr-fr/p/m7-mantra-skis-v2610112",
+          "retrievedOn": "2026-12-23"
+        },
+        "waistWidthMm": {
+          "origin": "manufacturer",
+          "value": 96,
+          "source": "https://volkl.com/fr-fr/p/m7-mantra-skis-v2610112",
+          "retrievedOn": "2026-12-23"
+        },
+        "tailWidthMm": {
+          "origin": "manufacturer",
+          "value": 121,
+          "source": "https://volkl.com/fr-fr/p/m7-mantra-skis-v2610112",
+          "retrievedOn": "2026-12-23"
+        },
+        "sidecutRadiiM": {
+          "origin": "manufacturer",
+          "value": {
+            "tip": 25,
+            "front": 40,
+            "centre": 16.8,
+            "tail": 22
+          },
+          "source": "https://volkl.com/fr-fr/p/m7-mantra-skis-v2610112",
+          "retrievedOn": "2026-12-23",
+          "note": "R1 à R4 sur la page."
+        },
+        "weight": {
+          "origin": "manufacturer",
+          "value": {
+            "grams": 2090,
+            "per": "unspecified",
+            "binding": "excluded"
+          },
+          "source": "https://volkl.com/fr-fr/p/m7-mantra-skis-v2610112",
+          "retrievedOn": "2026-12-23",
+          "note": "La page affiche « Weight Without Binding (g) » sans dire si c’est par ski ou par paire."
+        }
+      }
+    },
+    {
+      "lengthCm": 184,
+      "specs": {
+        "tipWidthMm": {
+          "origin": "manufacturer",
+          "value": 139,
+          "source": "https://volkl.com/fr-fr/p/m7-mantra-skis-v2610112",
+          "retrievedOn": "2026-12-23"
+        },
+        "waistWidthMm": {
+          "origin": "manufacturer",
+          "value": 96,
+          "source": "https://volkl.com/fr-fr/p/m7-mantra-skis-v2610112",
+          "retrievedOn": "2026-12-23"
+        },
+        "tailWidthMm": {
+          "origin": "manufacturer",
+          "value": 121,
+          "source": "https://volkl.com/fr-fr/p/m7-mantra-skis-v2610112",
+          "retrievedOn": "2026-12-23"
+        },
+        "sidecutRadiiM": {
+          "origin": "manufacturer",
+          "value": {
+            "tip": 26,
+            "front": 41,
+            "centre": 17.9,
+            "tail": 23
+          },
+          "source": "https://volkl.com/fr-fr/p/m7-mantra-skis-v2610112",
+          "retrievedOn": "2026-12-23",
+          "note": "R1 à R4 sur la page."
+        },
+        "weight": {
+          "origin": "manufacturer",
+          "value": {
+            "grams": 2180,
+            "per": "unspecified",
+            "binding": "excluded"
+          },
+          "source": "https://volkl.com/fr-fr/p/m7-mantra-skis-v2610112",
+          "retrievedOn": "2026-12-23",
+          "note": "La page affiche « Weight Without Binding (g) » sans dire si c’est par ski ou par paire."
+        }
+      }
+    },
+    {
+      "lengthCm": 191,
+      "specs": {
+        "tipWidthMm": {
+          "origin": "manufacturer",
+          "value": 139,
+          "source": "https://volkl.com/fr-fr/p/m7-mantra-skis-v2610112",
+          "retrievedOn": "2026-12-23"
+        },
+        "waistWidthMm": {
+          "origin": "manufacturer",
+          "value": 96,
+          "source": "https://volkl.com/fr-fr/p/m7-mantra-skis-v2610112",
+          "retrievedOn": "2026-12-23"
+        },
+        "tailWidthMm": {
+          "origin": "manufacturer",
+          "value": 121,
+          "source": "https://volkl.com/fr-fr/p/m7-mantra-skis-v2610112",
+          "retrievedOn": "2026-12-23"
+        },
+        "sidecutRadiiM": {
+          "origin": "manufacturer",
+          "value": {
+            "tip": 27,
+            "front": 43,
+            "centre": 19.7,
+            "tail": 25
+          },
+          "source": "https://volkl.com/fr-fr/p/m7-mantra-skis-v2610112",
+          "retrievedOn": "2026-12-23",
+          "note": "R1 à R4 sur la page."
+        },
+        "weight": {
+          "origin": "manufacturer",
+          "value": {
+            "grams": 2300,
+            "per": "unspecified",
+            "binding": "excluded"
+          },
+          "source": "https://volkl.com/fr-fr/p/m7-mantra-skis-v2610112",
+          "retrievedOn": "2026-12-23",
+          "note": "La page affiche « Weight Without Binding (g) » sans dire si c’est par ski ou par paire."
+        }
+      }
+    }
+  ]
+}

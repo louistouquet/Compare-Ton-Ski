@@ -1,48 +1,47 @@
-# Questions de cadrage
+# Cadrage
 
-Sans réponse, l'hypothèse par défaut s'applique. Les réponses remplacent les hypothèses ici, puis dans `docs/decisions.md` si elles changent un choix.
+Réponses reçues le 22 décembre 2026. Ce qui n'a pas reçu de réponse est une hypothèse, marquée comme telle.
 
-## But
+## Le problème à résoudre
 
-1. Qu'est-ce qui t'a donné envie de faire ce projet ? Une mauvaise expérience d'achat ?
-2. Quand quelqu'un quitte le site, qu'est-ce qu'il doit avoir : un ski précis, une liste courte, ou une vraie compréhension ? _Défaut : trois skis au plus, avec les raisons et les compromis._
-3. Pour qui d'abord : débutant perdu, skieur régulier qui hésite, passionné de technique ? _Défaut : le skieur régulier, avec des explications simples et un mode expert._
-4. Qu'est-ce qui ferait que le projet est raté, même s'il fonctionne ?
+Pour acheter des skis, on croise aujourd'hui plusieurs sites de vente. Chacun note à sa façon, en étoiles, avec un détail différent, et reprend les noms de technologies des marques. On n'arrive pas à savoir ce qui distingue vraiment deux skis, ni comment chacun réagira dans une situation donnée.
 
-## Physique et données
+## Ce que le site doit réussir
 
-5. Acceptes-tu des valeurs estimées ou mesurées par des indépendants, clairement signalées, quand les marques ne publient rien ? _Défaut : oui. Sans cela, pas de vrai modèle physique._
-6. As-tu accès à des skis à mesurer (les tiens, amis, magasin, club) ? _Défaut : non, on commence avec les mesures publiées._
-7. D'accord pour contacter SoothSki et proposer un partenariat ? _Défaut : je prépare le message, tu l'envoies._
-8. La simulation doit-elle surtout se voir (ski en 3D qui se déforme), se lire (graphiques), ou se résumer en phrases ? _Défaut : les phrases d'abord, la 3D pour comprendre, les courbes en mode expert._
+- **Le cœur : comprendre la différence entre deux skis**, par l'analyse et la simulation, au plus près de la physique réelle.
+- **Relier la composition au comportement** : matériaux, construction, rocker, et ce qu'ils changent, au-delà des appellations marketing.
+- **Convenir à tout le monde** : lisible pour un débutant, assez détaillé pour un expert qui cherche chaque chiffre.
+- **Pousser loin sans déformer** : la fiabilité passe avant le spectaculaire.
 
-## Matériel couvert
+Le projet est raté si on ne parvient pas à comparer deux skis et à comprendre leur comportement.
 
-9. Quelles pratiques d'abord ? _Défaut : piste, all-mountain, freeride et rando, puis freestyle. Pas de ski de fond ni de compétition._
-10. Quelles marques sont indispensables au lancement ? _Défaut : une dizaine, celles qui publient le plus de données._
-11. Saison en cours seulement, ou aussi les anciens modèles et l'occasion ? _Défaut : saison 2026-27, puis les années passées._
-12. Quelles fixations : alpines, hybrides, à inserts ? Et les chaussures ? _Défaut : les trois types de fixations ; la chaussure seulement pour la compatibilité et la longueur de semelle._
-13. Position de montage : un curseur qui montre l'effet de quelques centimètres te convient ? _Défaut : oui, limité à la plage raisonnable autour du point recommandé._
+## Périmètre
 
-## Prix et indépendance
+| Sujet                 | Décision                                                                                                                                                                                   |
+| --------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Premier développement | Deux skis seulement ; la grande base vient plus tard                                                                                                                                       |
+| Ski de référence      | Nordica Unleashed 98 femme (vers 2023), bien connu de la personne qui pilote : il sert à juger le réalisme. Les chiffres viennent d’une fiche en ligne complète, pas de la paire elle-même |
+| Pratiques             | Toutes, en commençant par le freeride, où le résultat peut être jugé par un très bon skieur                                                                                                |
+| Marques               | Au moins les quinze plus vendues, dont Nordica, Salomon, Völkl et Armada, plus Down et la marque de Candide Thovex                                                                         |
+| Données               | Site officiel d'abord ; croiser plusieurs sites est accepté                                                                                                                                |
+| Fixations             | Comparateur à part : fonctions, plage DIN, qualité, rapport qualité-prix, filtres. Pas obligatoires dans la simulation                                                                     |
+| Position de montage   | Une courte fiche de cours                                                                                                                                                                  |
+| Présentation          | Moteur 3D réaliste, explications et graphiques, seulement s'ils aident à comprendre                                                                                                        |
+| Prix                  | Suivi quotidien des sites, historique, prix moyen, codes promo, selon le lieu d'habitation. **Aucune affiliation**                                                                         |
+| Design                | Innovant et très travaillé, jamais générique                                                                                                                                               |
 
-14. Quels prix : tarif officiel ou prix des magasins ? _Défaut : tarif officiel daté, sans lien d'achat._
-15. Une marque peut-elle prêter un ski à mesurer ou corriger sa fiche ? _Défaut : corriger oui, avec une source publique ; prêter non._
-16. Les avis de skieurs ont-ils leur place ? _Défaut : pas au lancement, car faciles à manipuler._
+## Précisions reçues le 23 décembre 2026
 
-## Public et lancement
+- Sans les informations nécessaires sur chaque ski, réduire le projet aux seules comparaisons fiables.
+- Le premier design ne plaît pas du tout : en imaginer un meilleur.
+- Essayer d'obtenir les images ou le décor des vrais skis.
 
-17. France et français d'abord, ou plusieurs langues tout de suite ? _Défaut : français d'abord, code prêt pour l'anglais._
-18. Surtout sur téléphone en magasin, ou sur ordinateur à la maison ? _Défaut : téléphone d'abord._
-19. Une date en tête ? _Défaut : version utilisable avant les achats de l'automne 2027._
-20. « Compare Ton Ski » est-il le nom définitif ? As-tu un domaine ?
-21. Quels sites, même hors ski, trouves-tu beaux ou très clairs ? Lesquels détestes-tu ?
+## Hypothèses à confirmer
 
-## Dons et statut
-
-22. Qui reçoit les dons : toi ou une association ? Sur quelle plateforme ? _Défaut : rien avant le lancement, puis comptes publiés._
-23. Quelle licence pour les données : réutilisation libre avec mention, ou obligation de partager à l'identique ? _Défaut : à trancher avant d'agrandir le catalogue._
-
-## Toi
-
-24. Ton niveau, ta pratique, tes skis actuels ? Ils serviront de premier cas réel.
+1. Des mesures faites par des indépendants sont acceptées quand la marque ne publie rien, avec leur source. Les estimations ne servent plus à comparer.
+2. France et français d'abord, code prêt pour d'autres langues.
+3. Autant conçu pour le téléphone que pour l'ordinateur.
+4. Une marque peut corriger sa fiche avec une source publique, mais ne prête ni n'offre rien.
+5. Pas d'avis de skieurs au lancement, car faciles à manipuler.
+6. Version utilisable avant les achats de l'automne 2027.
+7. Dons ouverts au lancement seulement ; bénéficiaire, plateforme, nom de domaine et licence des données restent à choisir.
