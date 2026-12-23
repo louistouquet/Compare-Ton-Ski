@@ -22,7 +22,8 @@ export function summarise(draws: readonly number[]): Range {
   return { low: quantile(0.1), median: quantile(0.5), high: quantile(0.9) };
 }
 
-export type Verdict = 'clear' | 'likely' | 'similar' | 'undecided';
+/** 'slight': the gap is probably real, but too small to matter. */
+export type Verdict = 'clear' | 'likely' | 'slight' | 'similar' | 'undecided';
 
 /** Below this gap we call two skis similar. Editorial choice: no published perception threshold. */
 export const NOTICEABLE_GAP = 0.05;
@@ -41,12 +42,11 @@ export function separate(first: readonly number[], second: readonly number[]) {
   const widestGap = Math.max(Math.abs(a.high - b.low), Math.abs(b.high - a.low));
   const gap = Math.abs(a.median - b.median);
   const confidence = Math.max(share, 1 - share);
+  const small = gap < NOTICEABLE_GAP * smallest;
   let verdict: Verdict = 'undecided';
-  if (widestGap < 2 * NOTICEABLE_GAP * smallest && gap < NOTICEABLE_GAP * smallest) {
-    verdict = 'similar';
-  } else if (gap >= NOTICEABLE_GAP * smallest) {
-    if (confidence >= 0.9) verdict = 'clear';
-    else if (confidence >= 0.75) verdict = 'likely';
-  }
+  if (small && widestGap < 2 * NOTICEABLE_GAP * smallest) verdict = 'similar';
+  else if (confidence >= 0.75 && small) verdict = 'slight';
+  else if (confidence >= 0.9) verdict = 'clear';
+  else if (confidence >= 0.75) verdict = 'likely';
   return { share, verdict };
 }

@@ -53,7 +53,8 @@ const MAX_ITERATIONS = 200;
  * g the sidecut setback. The base is frictionless, so the reaction per metre along the normal of
  * the base is q/cosθ. Total energy is convex in v: damped Newton reaches the only solution.
  * Same family as Truong and Lussier Desbiens 2018, Proceedings 2(6), 315. Torsion, the memory of
- * the track cut by the front of the ski, skidding and inertia are not represented.
+ * the track cut by the front of the ski, skidding, inertia and the stiffening by the boot and
+ * binding are not represented. That study covers 0 to 45° of edge angle and 196 to 589 N.
  */
 export function pressSki(ski: SkiProfile, stance: Stance, snow: Snow): Contact {
   const nodes = ski.bendingNm2.length;
@@ -119,8 +120,8 @@ export function pressSki(ski: SkiProfile, stance: Stance, snow: Snow): Contact {
     const step = solveBand(tangent, residual);
     let decrement = 0;
     for (let i = 0; i < step.length; i++) decrement += at(step, i) * at(residual, i);
-    if (decrement < 1e-12 * Math.max(1, Math.abs(current)))
-      return describe(ski, v, touchM, stance, snow);
+    // Remaining error on the position, in metres, times the load.
+    if (decrement < 1e-10 * stance.loadN + 1e-15) return describe(ski, v, touchM, stance, snow);
 
     let scale = 1;
     for (;;) {

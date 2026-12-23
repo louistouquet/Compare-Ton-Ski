@@ -12,8 +12,10 @@ export interface SkiShape {
   readonly radiusM: number | ZoneRadii;
   /** From the widest point of the tail to the end of the ski. */
   readonly tailTaperM: number;
-  /** From the widest point of the tip to the end of the ski. Only used with zone radii. */
-  readonly tipTaperM: number;
+  /** From the widest point of the tip to the end of the ski. Deduced when there is one radius. */
+  readonly tipTaperM?: number;
+  /** Waist relative to the boot centre, negative towards the tail. Deduced with one radius. */
+  readonly waistShiftM?: number;
   /** Boot centre relative to the middle of the ski, negative towards the tail. */
   readonly mountM: number;
   readonly camberM: number;
@@ -25,6 +27,11 @@ export interface SkiShape {
   readonly meanBendingNm2: number;
   /** 1 for the measured reference profile, above 1 for softer ends. */
   readonly endSoftness: number;
+  /**
+   * How mass per metre follows stiffness: 0 when it only follows width, 1/3 for a solid section
+   * whose thickness alone changes. Real sandwich skis fall in between.
+   */
+  readonly massExponent: number;
 }
 
 export interface ZoneRadii {
@@ -112,9 +119,10 @@ function sidecut(shape: SkiShape) {
     const arc = (x: number) => x ** 2 / (2 * radiusM);
     return { frontM, rearM, waistM: shape.tailTaperM + rearM, front: arc, rear: arc };
   }
-  // The waist is taken under the boot centre, where the brand places its "centre" radius.
-  const waistM = shape.lengthM / 2 + shape.mountM;
-  const frontM = shape.lengthM - shape.tipTaperM - waistM;
+  const { tipTaperM, waistShiftM } = shape;
+  if (tipTaperM === undefined || waistShiftM === undefined) return undefined;
+  const waistM = shape.lengthM / 2 + shape.mountM + waistShiftM;
+  const frontM = shape.lengthM - tipTaperM - waistM;
   const rearM = waistM - shape.tailTaperM;
   const frontZones = solveCentreZone(frontM, tipDepthM, (end) => [
     [end, radiusM.centre],
@@ -178,8 +186,10 @@ export function buildSki(shape: SkiShape, nodes = 81): SkiProfile | undefined {
   const mean = measured.reduce((sum, value) => sum + value, 0) / measured.length;
   const bendingNm2 = relative.map((value) => (value * shape.meanBendingNm2) / mean);
 
-  // A section weighs as its width times its thickness, and stiffness grows as thickness cubed.
-  const section = halfWidthM.map((half, i) => half ** (2 / 3) * at(bendingNm2, i) ** (1 / 3));
+  const { massExponent } = shape;
+  const section = halfWidthM.map(
+    (half, i) => half ** (1 - massExponent) * at(bendingNm2, i) ** massExponent,
+  );
   const spacingM = lengthM / (nodes - 1);
   const sectionSum = section.reduce((sum, value) => sum + value, 0) * spacingM;
   const massKgm = section.map((value) => (value * shape.massKg) / sectionSum);

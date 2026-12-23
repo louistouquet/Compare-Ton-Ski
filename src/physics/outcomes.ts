@@ -10,8 +10,10 @@ export interface Turn {
   readonly radiusM: number;
   /** Speed at which this radius and edge angle balance on flat ground. */
   readonly speedMs: number;
-  /** Side force the track can hold over the side force asked. Below 1 the edge lets go. */
+  /** Side force the track can hold over the side force asked, on average along the edge. */
   readonly gripReserve: number;
+  /** Share of the engaged edge where the snow gives way under the side force. */
+  readonly brokenShare: number;
   /** Share of the ski length with its edge in the snow. */
   readonly engagedShare: number;
   /** Spread of the reaction around the boot (N·m²), the stability index M2 of Truong 2018. */
@@ -34,6 +36,7 @@ export function carve(ski: SkiProfile, stance: Stance, snow: Snow): Turn {
   const spacingM = ski.lengthM / (nodes - 1);
   const { edgeRad } = stance;
   const radiusM = edgeRadius(ski, contact, edgeRad);
+  const engaged = Array.from(contact.depthM.keys()).filter((i) => at(contact.depthM, i) > 0);
   const demandN = sum(nodes, (i) => at(contact.reactionNm, i)) * Math.tan(edgeRad);
   const holdN = sum(nodes, (i) => snow.shearStrengthPa * at(contact.depthM, i));
   return {
@@ -41,7 +44,13 @@ export function carve(ski: SkiProfile, stance: Stance, snow: Snow): Turn {
     radiusM,
     speedMs: Math.sqrt(GRAVITY * radiusM * Math.tan(edgeRad)),
     gripReserve: holdN / demandN,
-    engagedShare: contact.depthM.filter((depth) => depth > 0).length / nodes,
+    brokenShare:
+      engaged.filter(
+        (i) =>
+          at(contact.reactionNm, i) * Math.tan(edgeRad) >
+          snow.shearStrengthPa * at(contact.depthM, i),
+      ).length / engaged.length,
+    engagedShare: engaged.length / nodes,
     stabilityNm2:
       sum(nodes, (i) => at(contact.reactionNm, i) * (i * spacingM - ski.bootCentreM) ** 2) *
       spacingM,

@@ -1,60 +1,87 @@
-import { expect, test } from 'vitest';
-import { compareSkis, drawSki } from '../../src/physics/compare';
-import { buildSki } from '../../src/physics/profile';
+import { describe, expect, test } from 'vitest';
+import { compareSkis } from '../../src/physics/compare';
 import { SNOWS } from '../../src/physics/snow';
-import { separate } from '../../src/physics/uncertainty';
-import { PILOTS } from '../../src/pilots';
+import { separate, summarise } from '../../src/physics/uncertainty';
+import { type Assumption, PILOTS, type Pilot } from '../../src/pilots';
+import { degrees } from './skis';
 
-const conditions = { skierKg: 70, edgeRad: Math.PI / 4, snow: SNOWS.race };
+const at = (angle: number, snow = SNOWS.race) => ({ skierKg: 75, edgeRad: degrees(angle), snow });
+const spread = (from: number, to: number, count = 100) =>
+  Array.from({ length: count }, (_, i) => from + ((to - from) * i) / (count - 1));
 
-test.each(PILOTS)('$name is rebuilt with its published widths', (pilot) => {
-  for (const { ski } of drawSki(pilot, conditions, 10)) {
-    const widths = ski.halfWidthM.map((half) => 2 * half);
-    const middle = widths.length / 2;
-    expect(Math.min(...widths.slice(10, -10))).toBeCloseTo(pilot.published.waistWidthM, 3);
-    expect(Math.max(...widths.slice(middle))).toBeCloseTo(pilot.published.tipWidthM, 2);
-    expect(Math.max(...widths.slice(0, middle))).toBeCloseTo(pilot.published.tailWidthM, 2);
-  }
+test('the interval holds 80 % of the draws', () => {
+  const { low, median, high } = summarise(spread(0, 100, 101));
+  expect([low, median, high]).toEqual([10, 50, 90]);
 });
 
-test('mean stiffness and mass are those asked for', () => {
-  const [{ published }] = PILOTS;
-  const ski = buildSki({
-    ...published,
-    massKg: 1.6,
-    tailTaperM: 0.1,
-    tipTaperM: 0.1,
-    mountM: -0.07,
-    camberM: 0.004,
-    tipRockerM: 0.3,
-    tailRockerM: 0.2,
-    tipHeightM: 0.06,
-    tailHeightM: 0.03,
-    meanBendingNm2: 180,
-    endSoftness: 1,
+describe('verdicts', () => {
+  // Two even spreads of width 1 shifted by d: the first is lower with probability 1 - (1 - d)²/2.
+  test.each([
+    [0.6, 'clear'],
+    [0.5, 'likely'],
+    [0.32, 'likely'],
+    [0.2, 'undecided'],
+  ])('a shift of %f is %s', (shift, verdict) => {
+    expect(separate(spread(1, 2), spread(1 + shift, 2 + shift)).verdict).toBe(verdict);
   });
-  const total = ski?.massKgm.reduce((sum, value) => sum + value, 0) ?? 0;
-  expect((total * published.lengthM) / 80).toBeCloseTo(1.6, 6);
-  expect(180 / Math.max(...(ski?.bendingNm2 ?? []))).toBeCloseTo(0.66, 1);
+
+  test('a sure but small gap is slight or similar, never a difference', () => {
+    expect(separate(spread(1, 1.01), spread(1.03, 1.04)).verdict).toBe('similar');
+    expect(separate(spread(1, 1.06), spread(1.03, 1.12)).verdict).toBe('slight');
+  });
 });
 
-test('contradictory dimensions are refused', () => {
-  const [{ published }] = PILOTS;
-  const shape = { ...published, radiusM: 60, massKg: 1.6, tailTaperM: 0.1, tipTaperM: 0.1 };
-  const rest = { mountM: 0, camberM: 0, tipRockerM: 0.3, tailRockerM: 0.2, tipHeightM: 0.06 };
-  expect(
-    buildSki({ ...shape, ...rest, tailHeightM: 0.03, meanBendingNm2: 180, endSoftness: 1 }),
-  ).toBeUndefined();
-});
+describe('conclusions', () => {
+  test('a ski compared with itself is never told apart', () => {
+    const { findings } = compareSkis([PILOTS[0], PILOTS[0]], at(30), 60);
+    for (const { verdict } of Object.values(findings)) {
+      expect(['similar', 'undecided']).toContain(verdict);
+    }
+  });
 
-test('a ski compared with itself is never told apart', () => {
-  const { findings } = compareSkis([PILOTS[0], PILOTS[0]], conditions, 40);
-  for (const { verdict } of Object.values(findings))
-    expect(['similar', 'undecided']).toContain(verdict);
-});
+  const { findings, track } = compareSkis(PILOTS, at(30));
 
-test('a small gap is called similar even when every draw agrees', () => {
-  const near = (value: number) => Array.from({ length: 20 }, (_, i) => value + i * 1e-4);
-  expect(separate(near(1), near(1.03)).verdict).toBe('similar');
-  expect(separate(near(1), near(1.2)).verdict).toBe('clear');
+  test('edge length comes from the rocker we supposed, and says so', () => {
+    expect(findings.engagedShare.verdict).toBe('clear');
+    expect(findings.engagedShare.dependsOn).toContain('tipRockerM');
+  });
+
+  test('swing inertia rests on our reading of the weights', () => {
+    expect(findings.swingInertiaKgm2.verdict).toBe('clear');
+    expect(findings.swingInertiaKgm2.dependsOn).toEqual(['massKg']);
+  });
+
+  test('radius depends on where the ski is widest, which nobody publishes', () => {
+    expect(findings.radiusM.dependsOn).toContain('tipTaperM');
+  });
+
+  test('a conclusion that no assumption can overturn depends on nothing', () => {
+    const [ski] = PILOTS;
+    const wide: Pilot = {
+      ...ski,
+      published: { ...ski.published, tipWidthM: 0.16, waistWidthM: 0.128, tailWidthM: 0.149 },
+    };
+    const { areaM2 } = compareSkis([wide, ski], at(30), 60).findings;
+    expect(areaM2.verdict).toBe('clear');
+    expect(areaM2.share).toBe(1);
+    expect(areaM2.dependsOn).toEqual([]);
+  });
+
+  test('a difference we put in ourselves is blamed on the assumption that carries it', () => {
+    const [ski] = PILOTS;
+    const rocker = (low: number, high: number): Assumption => ({ low, high, reason: '' });
+    const other: Pilot = {
+      ...ski,
+      assumed: { ...ski.assumed, tipRockerM: rocker(0.05, 0.1) },
+    };
+    const { engagedShare } = compareSkis([ski, other], at(30), 100).findings;
+    expect(engagedShare.verdict).toBe('clear');
+    expect(engagedShare.dependsOn).toEqual(['tipRockerM']);
+  });
+
+  test('says when the track gives way', () => {
+    expect(track).toBe('holds');
+    expect(compareSkis(PILOTS, at(30, SNOWS.groomed), 20).track).toBe('breaks');
+    expect(compareSkis(PILOTS, at(45, SNOWS.spring), 20).track).toBe('partly');
+  });
 });
