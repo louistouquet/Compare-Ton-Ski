@@ -1,0 +1,172 @@
+{
+  "id": "elan-playmaker-101",
+  "brand": "Elan",
+  "model": "Playmaker 101",
+  "specs": {},
+  "sizes": [
+    {
+      "lengthCm": 164,
+      "specs": {
+        "tipWidthMm": {
+          "origin": "manufacturer",
+          "value": 132,
+          "source": "https://elansports.com/products/playmaker-101",
+          "retrievedOn": "2026-12-23"
+        },
+        "waistWidthMm": {
+          "origin": "manufacturer",
+          "value": 101,
+          "source": "https://elansports.com/products/playmaker-101",
+          "retrievedOn": "2026-12-23"
+        },
+        "tailWidthMm": {
+          "origin": "manufacturer",
+          "value": 122,
+          "source": "https://elansports.com/products/playmaker-101",
+          "retrievedOn": "2026-12-23"
+        },
+        "sidecutRadiusM": {
+          "origin": "manufacturer",
+          "value": 16,
+          "source": "https://elansports.com/products/playmaker-101",
+          "retrievedOn": "2026-12-23"
+        },
+        "weight": {
+          "origin": "manufacturer",
+          "value": {
+            "grams": 1515,
+            "per": "unspecified",
+            "binding": "unspecified",
+            "toleranceGrams": 50
+          },
+          "source": "https://elansports.com/products/playmaker-101",
+          "retrievedOn": "2026-12-23",
+          "note": "La page affiche « Ski Weight » avec « +/- 50g », sans dire si c’est par ski ou par paire."
+        }
+      }
+    },
+    {
+      "lengthCm": 172,
+      "specs": {
+        "tipWidthMm": {
+          "origin": "manufacturer",
+          "value": 132,
+          "source": "https://elansports.com/products/playmaker-101",
+          "retrievedOn": "2026-12-23"
+        },
+        "waistWidthMm": {
+          "origin": "manufacturer",
+          "value": 101,
+          "source": "https://elansports.com/products/playmaker-101",
+          "retrievedOn": "2026-12-23"
+        },
+        "tailWidthMm": {
+          "origin": "manufacturer",
+          "value": 122,
+          "source": "https://elansports.com/products/playmaker-101",
+          "retrievedOn": "2026-12-23"
+        },
+        "sidecutRadiusM": {
+          "origin": "manufacturer",
+          "value": 17,
+          "source": "https://elansports.com/products/playmaker-101",
+          "retrievedOn": "2026-12-23"
+        },
+        "weight": {
+          "origin": "manufacturer",
+          "value": {
+            "grams": 1570,
+            "per": "unspecified",
+            "binding": "unspecified",
+            "toleranceGrams": 50
+          },
+          "source": "https://elansports.com/products/playmaker-101",
+          "retrievedOn": "2026-12-23",
+          "note": "La page affiche « Ski Weight » avec « +/- 50g », sans dire si c’est par ski ou par paire."
+        }
+      }
+    },
+    {
+      "lengthCm": 180,
+      "specs": {
+        "tipWidthMm": {
+          "origin": "manufacturer",
+          "value": 132,
+          "source": "https://elansports.com/products/playmaker-101",
+          "retrievedOn": "2026-12-23"
+        },
+        "waistWidthMm": {
+          "origin": "manufacturer",
+          "value": 101,
+          "source": "https://elansports.com/products/playmaker-101",
+          "retrievedOn": "2026-12-23"
+        },
+        "tailWidthMm": {
+          "origin": "manufacturer",
+          "value": 122,
+          "source": "https://elansports.com/products/playmaker-101",
+          "retrievedOn": "2026-12-23"
+        },
+        "sidecutRadiusM": {
+          "origin": "manufacturer",
+          "value": 18.1,
+          "source": "https://elansports.com/products/playmaker-101",
+          "retrievedOn": "2026-12-23"
+        },
+        "weight": {
+          "origin": "manufacturer",
+          "value": {
+            "grams": 1685,
+            "per": "unspecified",
+            "binding": "unspecified",
+            "toleranceGrams": 50
+          },
+          "source": "https://elansports.com/products/playmaker-101",
+          "retrievedOn": "2026-12-23",
+          "note": "La page affiche « Ski Weight » avec « +/- 50g », sans dire si c’est par ski ou par paire."
+        }
+      }
+    },
+    {
+      "lengthCm": 188,
+      "specs": {
+        "tipWidthMm": {
+          "origin": "manufacturer",
+          "value": 132,
+          "source": "https://elansports.com/products/playmaker-101",
+          "retrievedOn": "2026-12-23"
+        },
+        "waistWidthMm": {
+          "origin": "manufacturer",
+          "value": 101,
+          "source": "https://elansports.com/products/playmaker-101",
+          "retrievedOn": "2026-12-23"
+        },
+        "tailWidthMm": {
+          "origin": "manufacturer",
+          "value": 122,
+          "source": "https://elansports.com/products/playmaker-101",
+          "retrievedOn": "2026-12-23"
+        },
+        "sidecutRadiusM": {
+          "origin": "manufacturer",
+          "value": 19.5,
+          "source": "https://elansports.com/products/playmaker-101",
+          "retrievedOn": "2026-12-23"
+        },
+        "weight": {
+          "origin": "manufacturer",
+          "value": {
+            "grams": 1815,
+            "per": "unspecified",
+            "binding": "unspecified",
+            "toleranceGrams": 50
+          },
+          "source": "https://elansports.com/products/playmaker-101",
+          "retrievedOn": "2026-12-23",
+          "note": "La page affiche « Ski Weight » avec « +/- 50g », sans dire si c’est par ski ou par paire."
+        }
+      }
+    }
+  ]
+}

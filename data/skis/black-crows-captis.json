@@ -1,0 +1,151 @@
+{
+  "id": "black-crows-captis",
+  "brand": "Black Crows",
+  "model": "Captis",
+  "specs": {
+    "mountPoint": {
+      "origin": "manufacturer",
+      "value": {
+        "cm": -6,
+        "from": "unspecified"
+      },
+      "source": "https://www.black-crows.com/fr/products/102368",
+      "retrievedOn": "2026-12-23",
+      "note": "La page affiche « -6 cm » sans point de référence."
+    }
+  },
+  "sizes": [
+    {
+      "lengthCm": 172.1,
+      "specs": {
+        "tipWidthMm": {
+          "origin": "manufacturer",
+          "value": 127,
+          "source": "https://www.black-crows.com/fr/products/102368",
+          "retrievedOn": "2026-12-23",
+          "note": "Tableau « guide des tailles », en cm sur la page."
+        },
+        "waistWidthMm": {
+          "origin": "manufacturer",
+          "value": 90,
+          "source": "https://www.black-crows.com/fr/products/102368",
+          "retrievedOn": "2026-12-23",
+          "note": "Tableau « guide des tailles », en cm sur la page."
+        },
+        "tailWidthMm": {
+          "origin": "manufacturer",
+          "value": 113,
+          "source": "https://www.black-crows.com/fr/products/102368",
+          "retrievedOn": "2026-12-23",
+          "note": "Tableau « guide des tailles », en cm sur la page."
+        },
+        "sidecutRadiusM": {
+          "origin": "manufacturer",
+          "value": 18,
+          "source": "https://www.black-crows.com/fr/products/102368",
+          "retrievedOn": "2026-12-23",
+          "note": "Tableau « guide des tailles » de la page."
+        },
+        "weight": {
+          "origin": "manufacturer",
+          "value": {
+            "grams": 1750,
+            "per": "unspecified",
+            "binding": "unspecified"
+          },
+          "source": "https://www.black-crows.com/fr/products/102368",
+          "retrievedOn": "2026-12-23",
+          "note": "Le poids change avec la taille choisie. La page ne dit pas si c’est par ski ou par paire, ni avec ou sans fixation."
+        }
+      }
+    },
+    {
+      "lengthCm": 178.4,
+      "specs": {
+        "tipWidthMm": {
+          "origin": "manufacturer",
+          "value": 128,
+          "source": "https://www.black-crows.com/fr/products/102368",
+          "retrievedOn": "2026-12-23",
+          "note": "Tableau « guide des tailles », en cm sur la page."
+        },
+        "waistWidthMm": {
+          "origin": "manufacturer",
+          "value": 90,
+          "source": "https://www.black-crows.com/fr/products/102368",
+          "retrievedOn": "2026-12-23",
+          "note": "Tableau « guide des tailles », en cm sur la page."
+        },
+        "tailWidthMm": {
+          "origin": "manufacturer",
+          "value": 114,
+          "source": "https://www.black-crows.com/fr/products/102368",
+          "retrievedOn": "2026-12-23",
+          "note": "Tableau « guide des tailles », en cm sur la page."
+        },
+        "sidecutRadiusM": {
+          "origin": "manufacturer",
+          "value": 18,
+          "source": "https://www.black-crows.com/fr/products/102368",
+          "retrievedOn": "2026-12-23",
+          "note": "Tableau « guide des tailles » de la page."
+        },
+        "weight": {
+          "origin": "manufacturer",
+          "value": {
+            "grams": 1800,
+            "per": "unspecified",
+            "binding": "unspecified"
+          },
+          "source": "https://www.black-crows.com/fr/products/102368",
+          "retrievedOn": "2026-12-23",
+          "note": "Le poids change avec la taille choisie. La page ne dit pas si c’est par ski ou par paire, ni avec ou sans fixation."
+        }
+      }
+    },
+    {
+      "lengthCm": 184.3,
+      "specs": {
+        "tipWidthMm": {
+          "origin": "manufacturer",
+          "value": 129,
+          "source": "https://www.black-crows.com/fr/products/102368",
+          "retrievedOn": "2026-12-23",
+          "note": "Tableau « guide des tailles », en cm sur la page."
+        },
+        "waistWidthMm": {
+          "origin": "manufacturer",
+          "value": 90,
+          "source": "https://www.black-crows.com/fr/products/102368",
+          "retrievedOn": "2026-12-23",
+          "note": "Tableau « guide des tailles », en cm sur la page."
+        },
+        "tailWidthMm": {
+          "origin": "manufacturer",
+          "value": 115,
+          "source": "https://www.black-crows.com/fr/products/102368",
+          "retrievedOn": "2026-12-23",
+          "note": "Tableau « guide des tailles », en cm sur la page."
+        },
+        "sidecutRadiusM": {
+          "origin": "manufacturer",
+          "value": 18,
+          "source": "https://www.black-crows.com/fr/products/102368",
+          "retrievedOn": "2026-12-23",
+          "note": "Tableau « guide des tailles » de la page."
+        },
+        "weight": {
+          "origin": "manufacturer",
+          "value": {
+            "grams": 1925,
+            "per": "unspecified",
+            "binding": "unspecified"
+          },
+          "source": "https://www.black-crows.com/fr/products/102368",
+          "retrievedOn": "2026-12-23",
+          "note": "Le poids change avec la taille choisie. La page ne dit pas si c’est par ski ou par paire, ni avec ou sans fixation."
+        }
+      }
+    }
+  ]
+}

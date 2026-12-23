@@ -1,0 +1,99 @@
+{
+  "id": "stoeckli-stormrider-102",
+  "brand": "Stöckli",
+  "model": "Stormrider 102",
+  "specs": {
+    "tipWidthMm": {
+      "origin": "manufacturer",
+      "value": 135,
+      "source": "https://www.stoeckli.ch/inten/ski/ski/allmountain/stormrider-102",
+      "retrievedOn": "2026-12-23"
+    },
+    "waistWidthMm": {
+      "origin": "manufacturer",
+      "value": 102,
+      "source": "https://www.stoeckli.ch/inten/ski/ski/allmountain/stormrider-102",
+      "retrievedOn": "2026-12-23"
+    },
+    "tailWidthMm": {
+      "origin": "manufacturer",
+      "value": 125,
+      "source": "https://www.stoeckli.ch/inten/ski/ski/allmountain/stormrider-102",
+      "retrievedOn": "2026-12-23"
+    }
+  },
+  "sizes": [
+    {
+      "lengthCm": 173,
+      "specs": {
+        "sidecutRadiusM": {
+          "origin": "manufacturer",
+          "value": 17.4,
+          "source": "https://www.stoeckli.ch/inten/ski/ski/allmountain/stormrider-102",
+          "retrievedOn": "2026-12-23",
+          "note": "La page affiche « > » devant le rayon, sans l’expliquer."
+        },
+        "sidecutRadiusKind": "above",
+        "weight": {
+          "origin": "manufacturer",
+          "value": {
+            "grams": 3700,
+            "per": "unspecified",
+            "binding": "unspecified"
+          },
+          "source": "https://www.stoeckli.ch/inten/ski/ski/allmountain/stormrider-102",
+          "retrievedOn": "2026-12-23",
+          "note": "La page affiche « Weight kg » sans dire si c’est par ski ou par paire, ni avec ou sans fixation."
+        }
+      }
+    },
+    {
+      "lengthCm": 182,
+      "specs": {
+        "sidecutRadiusM": {
+          "origin": "manufacturer",
+          "value": 19.8,
+          "source": "https://www.stoeckli.ch/inten/ski/ski/allmountain/stormrider-102",
+          "retrievedOn": "2026-12-23",
+          "note": "La page affiche « > » devant le rayon, sans l’expliquer."
+        },
+        "sidecutRadiusKind": "above",
+        "weight": {
+          "origin": "manufacturer",
+          "value": {
+            "grams": 3870,
+            "per": "unspecified",
+            "binding": "unspecified"
+          },
+          "source": "https://www.stoeckli.ch/inten/ski/ski/allmountain/stormrider-102",
+          "retrievedOn": "2026-12-23",
+          "note": "La page affiche « Weight kg » sans dire si c’est par ski ou par paire, ni avec ou sans fixation."
+        }
+      }
+    },
+    {
+      "lengthCm": 191,
+      "specs": {
+        "sidecutRadiusM": {
+          "origin": "manufacturer",
+          "value": 22.3,
+          "source": "https://www.stoeckli.ch/inten/ski/ski/allmountain/stormrider-102",
+          "retrievedOn": "2026-12-23",
+          "note": "La page affiche « > » devant le rayon, sans l’expliquer."
+        },
+        "sidecutRadiusKind": "above",
+        "weight": {
+          "origin": "manufacturer",
+          "value": {
+            "grams": 4180,
+            "per": "unspecified",
+            "binding": "unspecified"
+          },
+          "source": "https://www.stoeckli.ch/inten/ski/ski/allmountain/stormrider-102",
+          "retrievedOn": "2026-12-23",
+          "note": "La page affiche « Weight kg » sans dire si c’est par ski ou par paire, ni avec ou sans fixation."
+        }
+      }
+    }
+  ]
+}

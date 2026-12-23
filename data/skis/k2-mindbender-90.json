@@ -1,0 +1,62 @@
+{
+  "id": "k2-mindbender-90",
+  "brand": "K2",
+  "model": "Mindbender 90",
+  "season": "2026-27",
+  "specs": {
+    "tipWidthMm": {
+      "origin": "manufacturer",
+      "value": 132,
+      "source": "https://k2snow.com/fr-fr/p/mindbender-90-mens-skis-ks261793",
+      "retrievedOn": "2026-12-23"
+    },
+    "waistWidthMm": {
+      "origin": "manufacturer",
+      "value": 90,
+      "source": "https://k2snow.com/fr-fr/p/mindbender-90-mens-skis-ks261793",
+      "retrievedOn": "2026-12-23"
+    },
+    "tailWidthMm": {
+      "origin": "manufacturer",
+      "value": 117,
+      "source": "https://k2snow.com/fr-fr/p/mindbender-90-mens-skis-ks261793",
+      "retrievedOn": "2026-12-23"
+    }
+  },
+  "sizes": [
+    {
+      "lengthCm": 160,
+      "specs": {}
+    },
+    {
+      "lengthCm": 166,
+      "specs": {}
+    },
+    {
+      "lengthCm": 172,
+      "specs": {}
+    },
+    {
+      "lengthCm": 178,
+      "specs": {
+        "sidecutRadiusM": {
+          "origin": "manufacturer",
+          "value": 15.3,
+          "source": "https://k2snow.com/fr-fr/p/mindbender-90-mens-skis-ks261793",
+          "retrievedOn": "2026-12-23"
+        },
+        "weight": {
+          "origin": "manufacturer",
+          "value": {
+            "grams": 1760,
+            "per": "unspecified",
+            "binding": "excluded"
+          },
+          "source": "https://k2snow.com/fr-fr/p/mindbender-90-mens-skis-ks261793",
+          "retrievedOn": "2026-12-23",
+          "note": "La page affiche « Poids du ski nu » pour la seule taille 178, sans dire si c’est par ski ou par paire."
+        }
+      }
+    }
+  ]
+}

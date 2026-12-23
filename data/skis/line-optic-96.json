@@ -1,0 +1,78 @@
+{
+  "id": "line-optic-96",
+  "brand": "Line",
+  "model": "Optic 96",
+  "season": "2026-27",
+  "specs": {
+    "tipWidthMm": {
+      "origin": "manufacturer",
+      "value": 129,
+      "source": "https://lineskis.com/en-fr/p/optic-96-skis-ln261759",
+      "retrievedOn": "2026-12-23"
+    },
+    "waistWidthMm": {
+      "origin": "manufacturer",
+      "value": 96,
+      "source": "https://lineskis.com/en-fr/p/optic-96-skis-ln261759",
+      "retrievedOn": "2026-12-23"
+    },
+    "tailWidthMm": {
+      "origin": "manufacturer",
+      "value": 119,
+      "source": "https://lineskis.com/en-fr/p/optic-96-skis-ln261759",
+      "retrievedOn": "2026-12-23"
+    },
+    "mountPoint": {
+      "origin": "manufacturer",
+      "value": {
+        "cm": -6,
+        "from": "true-center"
+      },
+      "source": "https://lineskis.com/en-fr/p/optic-96-skis-ln261759",
+      "retrievedOn": "2026-12-23",
+      "note": "La page affiche « Stance Back from Center (mm) »."
+    }
+  },
+  "sizes": [
+    {
+      "lengthCm": 156,
+      "specs": {}
+    },
+    {
+      "lengthCm": 163,
+      "specs": {}
+    },
+    {
+      "lengthCm": 170,
+      "specs": {}
+    },
+    {
+      "lengthCm": 177,
+      "specs": {
+        "sidecutRadiusM": {
+          "origin": "manufacturer",
+          "value": 16,
+          "source": "https://lineskis.com/en-fr/p/optic-96-skis-ln261759",
+          "retrievedOn": "2026-12-23",
+          "note": "Rayon moyen : la page affiche « Sidecut Radius Avg ». La ligne de cotes a cinq rayons, non publiés."
+        },
+        "sidecutRadiusKind": "average",
+        "weight": {
+          "origin": "manufacturer",
+          "value": {
+            "grams": 2115,
+            "per": "unspecified",
+            "binding": "unspecified"
+          },
+          "source": "https://lineskis.com/en-fr/p/optic-96-skis-ln261759",
+          "retrievedOn": "2026-12-23",
+          "note": "La page affiche « Weight (g) » pour la seule taille 177, sans base."
+        }
+      }
+    },
+    {
+      "lengthCm": 184,
+      "specs": {}
+    }
+  ]
+}

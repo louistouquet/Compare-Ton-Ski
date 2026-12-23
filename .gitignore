@@ -7,3 +7,6 @@ coverage/
 CLAUDE.local.md
 .claude/settings.local.json
 .claude/worktrees/
+
+# Photos de marque : jamais dans ce dépôt public, voir maquettes/README.md
+maquettes/images/

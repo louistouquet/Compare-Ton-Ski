@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>L’établi : comparer deux skis</title>
+<style>
+@font-face { font-family: Overpass; font-weight: 100 900; src: url(fonts/overpass-latin-wght-normal.woff2) format('woff2'); font-display: swap; }
+:root { --bg: #e9ece7; --ink: #1a1f1c; --soft: #4d5550; --line: #b4bbb4; --a: #0f6fb5; --b: #b3305c; --mm: 3.7795px; }
+* { box-sizing: border-box; margin: 0; }
+body { font: 450 1rem/1.5 Overpass, 'Segoe UI', sans-serif; background: var(--bg); color: var(--ink); font-variant-numeric: tabular-nums; }
+:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+.wrap { max-width: 86rem; margin: 0 auto; padding: 0 2rem; }
+header.wrap { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 1rem 2rem; padding-top: 1.5rem; padding-bottom: 1rem; }
+h1 { font-size: clamp(1.5rem, 2.4vw, 2.125rem); line-height: 1.15; font-weight: 750; max-width: 24ch; text-wrap: balance; }
+h2 { font-size: 1.375rem; line-height: 1.2; font-weight: 750; } h3 { font-size: 1rem; font-weight: 700; }
+.slots { display: flex; gap: .75rem; flex-wrap: wrap; }
+.slot { display: flex; align-items: center; gap: .5rem; padding: .5rem .75rem; border: 2px solid var(--line); border-radius: 6px; background: #fff; }
+.slot.live { border-color: currentColor; } .slot.a { color: var(--a); } .slot.b { color: var(--b); }
+.slot > button { font: inherit; font-weight: 800; color: #fff; border: 0; border-radius: 4px; min-width: 2.25rem; min-height: 2.25rem; cursor: pointer; } .slot.a > button { background: var(--a); } .slot.b > button { background: var(--b); }
+.slot > div { display: flex; gap: .25rem; min-width: 0; }
+select { font: inherit; color: var(--ink); background: #fff; border: 0; border-radius: 3px; min-height: 2.25rem; max-width: 100%; cursor: pointer; } .pick-model { font-weight: 700; }
+.rack { overflow: auto hidden; border-block: 1px solid var(--line); background: #f8f9f6; }
+.rack ol { list-style: none; padding: 1rem 2rem 0; margin: 0 auto; display: flex; align-items: flex-end; width: max-content; }
+.rack button { font: inherit; background: none; border: 0; padding: .35rem .15rem .6rem; width: 5.1rem; display: grid; justify-items: center; gap: .5rem; cursor: pointer; color: var(--soft); border-bottom: 5px solid transparent; }
+.rack button:hover { color: var(--ink); background: #e0e4dd; } .rack button.a { color: var(--a); border-color: var(--a); } .rack button.b { color: var(--b); border-color: var(--b); }
+.rack .g { position: relative; } .rack .g img { position: absolute; max-width: none; pointer-events: none; } .rack svg { display: block; fill: currentColor; } .rack .spine { opacity: .35; }
+.rack span { font-size: .8125rem; line-height: 1.15; height: 3.6em; overflow: hidden; text-align: center; } .rack b { font-size: 1.0625rem; font-weight: 750; color: var(--ink); line-height: 1; }
+.note { font-size: .9375rem; color: var(--soft); max-width: 72ch; margin-top: .6rem; }
+.real { padding-block: 3rem 2.5rem; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2.5rem; align-items: start; }
+.level { display: grid; grid-template-columns: 5.5rem minmax(0, 1fr); gap: 1rem; padding: .9rem 0; align-items: center; }
+.level p { grid-column: 2; font-size: .9375rem; color: var(--soft); }
+.cut { display: grid; gap: 2px; }
+.cut div { height: 1.9rem; width: calc(var(--w) * var(--mm)); max-width: none; border-radius: 3px; color: #fff; font-weight: 700; display: flex; align-items: center; justify-content: space-between; padding: .15rem .6rem 0; white-space: nowrap; } .cut .a { background: var(--a); } .cut .b { background: var(--b); }
+.card { justify-self: end; max-width: 23rem; } .card input { width: 100%; accent-color: var(--ink); margin: .75rem 0; height: 2rem; } .card label { display: block; font-size: .9375rem; }
+.id1 { width: calc(85.6 * var(--mm)); height: calc(53.98 * var(--mm)); max-width: none; border: 2px dashed var(--soft); border-radius: calc(3.18 * var(--mm)); display: grid; place-items: center; text-align: center; font-size: .9375rem; color: var(--soft); padding: 1rem; margin-bottom: 1rem; }
+.charts { border-top: 1px solid var(--line); padding-block: 2.5rem; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); gap: 2rem 2.5rem; margin-top: 1.25rem; }
+.grid svg { width: 100%; height: auto; display: block; overflow: visible; } .grid text { font: 500 12px Overpass, sans-serif; fill: var(--soft); } .grid .val { font-weight: 750; font-size: 14px; fill: var(--ink); }
+.dot { cursor: pointer; } .dot:hover circle:last-child, .dot:focus-visible circle:last-child { r: 7; } .dot:focus-visible { outline: none; } .dot:focus-visible circle:last-child { stroke: var(--ink); stroke-width: 3; }
+.legend { display: flex; gap: 1.5rem; flex-wrap: wrap; margin-top: .6rem; } .legend span::before { content: ''; display: inline-block; width: 1.4rem; height: 4px; border-radius: 2px; margin-right: .5rem; vertical-align: middle; background: var(--c); }
+.none { border: 1px dashed var(--soft); border-radius: 4px; padding: 1rem; margin-top: .5rem; font-size: .9375rem; } .none b { display: block; font-size: 1.125rem; }
+.all { padding-bottom: 4rem; } table { width: 100%; border-collapse: collapse; margin-top: 1rem; background: #f8f9f6; } th, td { text-align: left; vertical-align: top; padding: .7rem .9rem; border-bottom: 1px solid var(--line); } small { display: block; font-size: .875rem; color: var(--soft); } .sources { margin-top: 1rem; } a { color: var(--ink); }
+#tip { position: fixed; z-index: 9; pointer-events: none; background: var(--ink); color: #fff; border-radius: 4px; padding: .35rem .6rem; font-size: .9375rem; visibility: hidden; transform: translate(-50%, calc(-100% - 14px)); white-space: nowrap; }
+@media (max-width: 760px) {
+  .wrap { padding: 0 1rem; } header.wrap { padding-top: 1rem; } .slots, .slot { width: 100%; } .slot > div { flex: 1; } .slot .pick-model { flex: 1; min-width: 0; }
+  .rack ol { padding-inline: 1rem; } .real { grid-template-columns: 1fr; padding-block: 2rem; gap: 1.5rem; } .card { justify-self: start; width: 100%; }
+  .level { grid-template-columns: 1fr; gap: .35rem; } .level p { grid-column: 1; } .cut div { width: calc(var(--w) / 2 * var(--mm)); border-left: 2px dashed #fff; border-radius: 0 3px 3px 0; }
+  .grid { grid-template-columns: 1fr; } thead { display: none; } table { background: none; } tr { display: block; padding: .8rem 0; border-bottom: 1px solid var(--line); } th, td { display: block; border: 0; padding: .1rem 0; } tbody th { font-size: 1.125rem; } td::before { content: attr(data-label) ' : '; color: var(--soft); } small { display: inline; }
+}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <h1>Pose deux skis sur l’établi et mesure-les.</h1>
+  <div class="slots">
+    <div class="slot a"><button type="button" data-slot="a" aria-label="Choisir le ski A dans le rang"><span>A</span></button><div data-pick="a"></div></div>
+    <div class="slot b"><button type="button" data-slot="b" aria-label="Choisir le ski B dans le rang"><span>B</span></button><div data-pick="b"></div></div>
+  </div>
+</header>
+<section class="rack" aria-label="Les skis disponibles, du patin le plus étroit au plus large"><ol></ol></section>
+<main class="wrap">
+  <p class="note" id="racknote"></p>
+  <section class="real">
+    <div><h2 id="realtitle">Grandeur nature</h2><div id="cuts"></div></div>
+    <div class="card"><div class="id1">Pose ici une carte de paiement ou de transport</div><label>Ajuste le cadre à la taille de ta carte : les largeurs seront vraies sur ton écran.<input type="range" min="2.4" max="8" step="0.01" id="cal"></label></div>
+  </section>
+  <section class="charts"><h2>Et avec une autre taille ?</h2><div class="legend"></div><div class="grid"></div></section>
+  <section class="all"><h2>Toutes les valeurs</h2><div class="table"></div></section>
+</main>
+<div id="tip" role="status"></div>
+<script src="data.js"></script>
+<script src="core.js"></script>
+<script>
+const { skis, photos, labels, units, fmt, num, read, compare, sentence, draw, table, choose, state, start } = CTS;
+const $ = (q) => document.querySelector(q);
+let live = 'a';
+const middle = (ski) => ski.sizes[Math.floor((ski.sizes.length - 1) / 2)].lengthCm;
+const shown = (ski) => photos[ski.id]?.size ?? middle(ski);
+const waist = (ski, size = shown(ski)) => read(ski, size, 'waist').value;
+const sorted = [...skis].sort((x, y) => waist(x) - waist(y));
+
+const setLive = (slot) => {
+  live = slot;
+  for (const box of document.querySelectorAll('.slot')) box.classList.toggle('live', box.classList.contains(slot));
+  for (const button of document.querySelectorAll('.slot > button')) button.setAttribute('aria-pressed', button.dataset.slot === slot);
+};
+for (const button of document.querySelectorAll('.slot > button')) button.onclick = () => setLive(button.dataset.slot);
+
+const mm = (value) => document.documentElement.style.setProperty('--mm', `${value}px`);
+const cal = $('#cal');
+cal.value = localStorage.getItem('mm') ?? 3.7795;
+mm(cal.value);
+cal.oninput = () => { mm(cal.value); localStorage.setItem('mm', cal.value); };
+
+const chart = (key, a, b) => {
+  const sides = [['a', a], ['b', b]].map(([slot, me]) => ({
+    slot, me, points: me.ski.sizes.map(({ lengthCm }) => ({ x: lengthCm, ...read(me.ski, lengthCm, key) })).filter((p) => p.value !== undefined),
+  }));
+  const verdict = compare(key, a, b);
+  if (!verdict.ok) {
+    const line = (me, fact) => `<b>${me.ski.model} : ${fact.value === undefined ? 'pas de valeur simple' : fmt(key, fact.value)}</b>`;
+    return `<div><h3>${labels[key]}</h3><div class="none">${line(a, verdict.x)}${line(b, verdict.y)}<p>${sentence(key, a, b)}</p></div></div>`;
+  }
+  const all = sides.flatMap(({ points }) => points);
+  const [x0, x1] = [Math.min(...all.map((p) => p.x)), Math.max(...all.map((p) => p.x))];
+  let [y0, y1] = [Math.min(...all.map((p) => p.value)), Math.max(...all.map((p) => p.value))];
+  const pad = (y1 - y0) * 0.18 || 2;
+  y0 -= pad; y1 += pad;
+  const X = (v) => 46 + ((v - x0) / (x1 - x0 || 1)) * 290;
+  const Y = (v) => 184 - ((v - y0) / (y1 - y0)) * 160;
+  const step = [0.5, 1, 2, 5, 10, 20, 50, 100, 200, 500].find((s) => (y1 - y0) / s <= 5) ?? 1000;
+  const ticks = [];
+  for (let t = Math.ceil(y0 / step) * step; t <= y1; t += step) ticks.push(t);
+  const above = verdict.diff > 0 ? 'b' : 'a';
+  return `<div><h3>${labels[key]} (${units[key]})</h3><svg viewBox="0 0 360 214" role="img" aria-label="${labels[key]} selon la longueur. ${sentence(key, a, b)}">${ticks.map((t) => `<line x1="40" x2="350" y1="${Y(t)}" y2="${Y(t)}" stroke="#ccd2cb"/><text x="34" y="${Y(t) + 4}" text-anchor="end">${num(t)}</text>`).join('')}${[...new Set([x0, a.size, b.size, x1])].map((v, _, list) => (list.some((o) => o !== v && Math.abs(X(o) - X(v)) < 34 && (o === a.size || o === b.size) && v !== a.size && v !== b.size) ? '' : `<text x="${X(v)}" y="208" text-anchor="middle">${num(v)}${v === x1 ? ' cm' : ''}</text>`)).join('')}${sides.map(({ slot, me, points }) => {
+    const color = `var(--${slot})`;
+    return `<polyline points="${points.map((p) => `${X(p.x)},${Y(p.value)}`).join(' ')}" fill="none" stroke="${color}" stroke-width="2"/>${points.map((p) => {
+      const on = p.x === me.size;
+      return `<g class="dot" tabindex="0" role="button" data-slot="${slot}" data-size="${p.x}" data-tip="${me.ski.model} en ${num(p.x)} cm : ${fmt(key, p.value)}" aria-label="${me.ski.model} en ${num(p.x)} cm : ${fmt(key, p.value)}"><circle cx="${X(p.x)}" cy="${Y(p.value)}" r="13" fill="transparent"/><circle cx="${X(p.x)}" cy="${Y(p.value)}" r="${on ? 6 : 4}" fill="${on ? color : '#e9ece7'}" stroke="${on ? '#e9ece7' : color}" stroke-width="2"/></g>${on ? `<text class="val" x="${X(p.x)}" y="${Y(p.value) + (slot === above ? -13 : 23)}" text-anchor="middle">${num(p.value)}</text>` : ''}`;
+    }).join('')}`;
+  }).join('')}</svg></div>`;
+};
+
+const tip = $('#tip');
+const show = (el) => {
+  const dot = el?.closest?.('.dot');
+  tip.style.visibility = dot ? 'visible' : 'hidden';
+  if (!dot) return;
+  tip.textContent = dot.dataset.tip;
+  const box = dot.getBoundingClientRect();
+  tip.style.left = `${Math.min(innerWidth - tip.offsetWidth / 2 - 8, Math.max(tip.offsetWidth / 2 + 8, box.left + box.width / 2))}px`;
+  tip.style.top = `${box.top + box.height / 2}px`;
+};
+$('.grid').addEventListener('pointerover', (event) => show(event.target));
+$('.grid').addEventListener('pointerout', () => show());
+$('.grid').addEventListener('focusin', (event) => show(event.target));
+$('.grid').addEventListener('focusout', () => show());
+const press = (target) => {
+  const dot = target.closest('.dot');
+  if (!dot) return;
+  const { slot, size } = dot.dataset;
+  choose(slot, state[slot].id, Number(size));
+  show();
+};
+$('.grid').addEventListener('click', (event) => press(event.target));
+$('.grid').addEventListener('keydown', (event) => { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); press(event.target); } });
+
+start((a, b) => {
+  $('.rack ol').innerHTML = sorted.map((ski) => {
+    const slot = ski === a.ski ? 'a' : ski === b.ski ? 'b' : '';
+    const size = shown(ski);
+    const view = draw({ ski, size }, innerWidth <= 760 ? 1.4 : 1.75);
+    return `<li><button type="button" class="${slot}" data-id="${ski.id}" aria-label="${ski.brand} ${ski.model}, patin ${num(waist(ski, size))} mm"><div class="g" style="width:${view.width}px;height:${view.height}px">${view.html}</div><b>${num(waist(ski, size))}</b><span>${ski.brand} ${ski.model}</span></button></li>`;
+  }).join('');
+  const picked = $('.rack button.a');
+  if (!$('.rack').dataset.placed) { $('.rack').scrollLeft = picked.offsetLeft - $('.rack').clientWidth / 2 + (innerWidth <= 760 ? 41 : 260); $('.rack').dataset.placed = 1; }
+  for (const button of document.querySelectorAll('.rack button')) button.onclick = () => { choose(live, button.dataset.id); setLive(live === 'a' ? 'b' : 'a'); };
+  $('#racknote').textContent = `Tous à la même échelle, du patin le plus étroit au plus large (en mm). Un clic pose le ski sur l’établi, en A puis en B. Les barres sont un schéma : longueur et trois largeurs, pas la forme du ski. Photos : © Fischer Sports GmbH, tailles ${photos['fischer-ranger-96'].size} et ${photos['fischer-ranger-102'].size}.`;
+  $('#realtitle').textContent = innerWidth <= 760 ? 'Grandeur nature, du milieu au bord' : 'Grandeur nature';
+  $('#cuts').innerHTML = ['tip', 'waist', 'tail'].map((key) => {
+    const { x, y } = compare(key, a, b);
+    return `<div class="level"><h3>${labels[key]}</h3><div class="cut"><div class="a" style="--w:${x.value}"><span>${a.ski.model}</span><span>${fmt(key, x.value)}</span></div><div class="b" style="--w:${y.value}"><span>${b.ski.model}</span><span>${fmt(key, y.value)}</span></div></div><p>${sentence(key, a, b)}</p></div>`;
+  }).join('');
+  $('.legend').innerHTML = `<span style="--c:var(--a)">A, ${a.ski.brand} ${a.ski.model}</span><span style="--c:var(--b)">B, ${b.ski.brand} ${b.ski.model}</span>`;
+  $('.grid').innerHTML = ['tip', 'waist', 'tail', 'radius', 'weight'].map((key) => chart(key, a, b)).join('');
+  $('.table').innerHTML = table(a, b);
+});
+setLive('a');
+</script>
+</body>
+</html>

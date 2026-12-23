@@ -33,6 +33,7 @@
           "retrievedOn": "2026-12-22",
           "note": "Rayon central (R3) ; la page laisse R1, R2 et R4 vides."
         },
+        "sidecutRadiusKind": "centre",
         "weight": {
           "origin": "manufacturer",
           "value": {
@@ -73,6 +74,7 @@
           "retrievedOn": "2026-12-22",
           "note": "Rayon central (R3) ; la page laisse R1, R2 et R4 vides."
         },
+        "sidecutRadiusKind": "centre",
         "weight": {
           "origin": "manufacturer",
           "value": {
@@ -113,6 +115,7 @@
           "retrievedOn": "2026-12-22",
           "note": "Rayon central (R3) ; la page laisse R1, R2 et R4 vides."
         },
+        "sidecutRadiusKind": "centre",
         "weight": {
           "origin": "manufacturer",
           "value": {

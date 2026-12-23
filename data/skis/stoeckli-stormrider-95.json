@@ -1,0 +1,123 @@
+{
+  "id": "stoeckli-stormrider-95",
+  "brand": "Stöckli",
+  "model": "Stormrider 95",
+  "specs": {
+    "tipWidthMm": {
+      "origin": "manufacturer",
+      "value": 132,
+      "source": "https://www.stoeckli.ch/inten/ski/ski/allmountain/stormrider-95",
+      "retrievedOn": "2026-12-23"
+    },
+    "waistWidthMm": {
+      "origin": "manufacturer",
+      "value": 95,
+      "source": "https://www.stoeckli.ch/inten/ski/ski/allmountain/stormrider-95",
+      "retrievedOn": "2026-12-23"
+    },
+    "tailWidthMm": {
+      "origin": "manufacturer",
+      "value": 120,
+      "source": "https://www.stoeckli.ch/inten/ski/ski/allmountain/stormrider-95",
+      "retrievedOn": "2026-12-23"
+    }
+  },
+  "sizes": [
+    {
+      "lengthCm": 170,
+      "specs": {
+        "sidecutRadiusM": {
+          "origin": "manufacturer",
+          "value": 15.6,
+          "source": "https://www.stoeckli.ch/inten/ski/ski/allmountain/stormrider-95",
+          "retrievedOn": "2026-12-23",
+          "note": "La page affiche « > » devant le rayon, sans l’expliquer."
+        },
+        "sidecutRadiusKind": "above",
+        "weight": {
+          "origin": "manufacturer",
+          "value": {
+            "grams": 3540,
+            "per": "unspecified",
+            "binding": "unspecified"
+          },
+          "source": "https://www.stoeckli.ch/inten/ski/ski/allmountain/stormrider-95",
+          "retrievedOn": "2026-12-23",
+          "note": "La page affiche « Weight kg » sans dire si c’est par ski ou par paire, ni avec ou sans fixation."
+        }
+      }
+    },
+    {
+      "lengthCm": 176,
+      "specs": {
+        "sidecutRadiusM": {
+          "origin": "manufacturer",
+          "value": 17,
+          "source": "https://www.stoeckli.ch/inten/ski/ski/allmountain/stormrider-95",
+          "retrievedOn": "2026-12-23",
+          "note": "La page affiche « > » devant le rayon, sans l’expliquer."
+        },
+        "sidecutRadiusKind": "above",
+        "weight": {
+          "origin": "manufacturer",
+          "value": {
+            "grams": 3550,
+            "per": "unspecified",
+            "binding": "unspecified"
+          },
+          "source": "https://www.stoeckli.ch/inten/ski/ski/allmountain/stormrider-95",
+          "retrievedOn": "2026-12-23",
+          "note": "La page affiche « Weight kg » sans dire si c’est par ski ou par paire, ni avec ou sans fixation."
+        }
+      }
+    },
+    {
+      "lengthCm": 182,
+      "specs": {
+        "sidecutRadiusM": {
+          "origin": "manufacturer",
+          "value": 18.5,
+          "source": "https://www.stoeckli.ch/inten/ski/ski/allmountain/stormrider-95",
+          "retrievedOn": "2026-12-23",
+          "note": "La page affiche « > » devant le rayon, sans l’expliquer."
+        },
+        "sidecutRadiusKind": "above",
+        "weight": {
+          "origin": "manufacturer",
+          "value": {
+            "grams": 3770,
+            "per": "unspecified",
+            "binding": "unspecified"
+          },
+          "source": "https://www.stoeckli.ch/inten/ski/ski/allmountain/stormrider-95",
+          "retrievedOn": "2026-12-23",
+          "note": "La page affiche « Weight kg » sans dire si c’est par ski ou par paire, ni avec ou sans fixation."
+        }
+      }
+    },
+    {
+      "lengthCm": 188,
+      "specs": {
+        "sidecutRadiusM": {
+          "origin": "manufacturer",
+          "value": 20,
+          "source": "https://www.stoeckli.ch/inten/ski/ski/allmountain/stormrider-95",
+          "retrievedOn": "2026-12-23",
+          "note": "La page affiche « > » devant le rayon, sans l’expliquer."
+        },
+        "sidecutRadiusKind": "above",
+        "weight": {
+          "origin": "manufacturer",
+          "value": {
+            "grams": 3910,
+            "per": "unspecified",
+            "binding": "unspecified"
+          },
+          "source": "https://www.stoeckli.ch/inten/ski/ski/allmountain/stormrider-95",
+          "retrievedOn": "2026-12-23",
+          "note": "La page affiche « Weight kg » sans dire si c’est par ski ou par paire, ni avec ou sans fixation."
+        }
+      }
+    }
+  ]
+}

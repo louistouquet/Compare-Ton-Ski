@@ -1,0 +1,208 @@
+{
+  "id": "fischer-ranger-96",
+  "brand": "Fischer",
+  "model": "Ranger 96",
+  "specs": {},
+  "sizes": [
+    {
+      "lengthCm": 159,
+      "specs": {
+        "tipWidthMm": {
+          "origin": "manufacturer",
+          "value": 126,
+          "source": "https://www.fischersports.com/ranger-96/9002973260000",
+          "retrievedOn": "2026-12-23"
+        },
+        "waistWidthMm": {
+          "origin": "manufacturer",
+          "value": 94,
+          "source": "https://www.fischersports.com/ranger-96/9002973260000",
+          "retrievedOn": "2026-12-23"
+        },
+        "tailWidthMm": {
+          "origin": "manufacturer",
+          "value": 117,
+          "source": "https://www.fischersports.com/ranger-96/9002973260000",
+          "retrievedOn": "2026-12-23"
+        },
+        "sidecutRadiusM": {
+          "origin": "manufacturer",
+          "value": 15,
+          "source": "https://www.fischersports.com/ranger-96/9002973260000",
+          "retrievedOn": "2026-12-23"
+        },
+        "weight": {
+          "origin": "manufacturer",
+          "value": {
+            "grams": 1610,
+            "per": "ski",
+            "binding": "excluded"
+          },
+          "source": "https://www.fischersports.com/ranger-96/9002973260000",
+          "retrievedOn": "2026-12-23",
+          "note": "La page affiche « Weight per piece », avec l’option « Without Binding » sélectionnée."
+        }
+      }
+    },
+    {
+      "lengthCm": 166,
+      "specs": {
+        "tipWidthMm": {
+          "origin": "manufacturer",
+          "value": 127,
+          "source": "https://www.fischersports.com/ranger-96/9002973259967",
+          "retrievedOn": "2026-12-23"
+        },
+        "waistWidthMm": {
+          "origin": "manufacturer",
+          "value": 95,
+          "source": "https://www.fischersports.com/ranger-96/9002973259967",
+          "retrievedOn": "2026-12-23"
+        },
+        "tailWidthMm": {
+          "origin": "manufacturer",
+          "value": 118,
+          "source": "https://www.fischersports.com/ranger-96/9002973259967",
+          "retrievedOn": "2026-12-23"
+        },
+        "sidecutRadiusM": {
+          "origin": "manufacturer",
+          "value": 16,
+          "source": "https://www.fischersports.com/ranger-96/9002973259967",
+          "retrievedOn": "2026-12-23"
+        },
+        "weight": {
+          "origin": "manufacturer",
+          "value": {
+            "grams": 1730,
+            "per": "ski",
+            "binding": "excluded"
+          },
+          "source": "https://www.fischersports.com/ranger-96/9002973259967",
+          "retrievedOn": "2026-12-23",
+          "note": "La page affiche « Weight per piece », avec l’option « Without Binding » sélectionnée."
+        }
+      }
+    },
+    {
+      "lengthCm": 173,
+      "specs": {
+        "tipWidthMm": {
+          "origin": "manufacturer",
+          "value": 128,
+          "source": "https://www.fischersports.com/ranger-96/9002973259981",
+          "retrievedOn": "2026-12-23"
+        },
+        "waistWidthMm": {
+          "origin": "manufacturer",
+          "value": 96,
+          "source": "https://www.fischersports.com/ranger-96/9002973259981",
+          "retrievedOn": "2026-12-23"
+        },
+        "tailWidthMm": {
+          "origin": "manufacturer",
+          "value": 119,
+          "source": "https://www.fischersports.com/ranger-96/9002973259981",
+          "retrievedOn": "2026-12-23"
+        },
+        "sidecutRadiusM": {
+          "origin": "manufacturer",
+          "value": 17,
+          "source": "https://www.fischersports.com/ranger-96/9002973259981",
+          "retrievedOn": "2026-12-23"
+        },
+        "weight": {
+          "origin": "manufacturer",
+          "value": {
+            "grams": 1850,
+            "per": "ski",
+            "binding": "excluded"
+          },
+          "source": "https://www.fischersports.com/ranger-96/9002973259981",
+          "retrievedOn": "2026-12-23",
+          "note": "La page affiche « Weight per piece », avec l’option « Without Binding » sélectionnée."
+        }
+      }
+    },
+    {
+      "lengthCm": 180,
+      "specs": {
+        "tipWidthMm": {
+          "origin": "manufacturer",
+          "value": 129,
+          "source": "https://www.fischersports.com/ranger-96/9002973259943",
+          "retrievedOn": "2026-12-23"
+        },
+        "waistWidthMm": {
+          "origin": "manufacturer",
+          "value": 97,
+          "source": "https://www.fischersports.com/ranger-96/9002973259943",
+          "retrievedOn": "2026-12-23"
+        },
+        "tailWidthMm": {
+          "origin": "manufacturer",
+          "value": 120,
+          "source": "https://www.fischersports.com/ranger-96/9002973259943",
+          "retrievedOn": "2026-12-23"
+        },
+        "sidecutRadiusM": {
+          "origin": "manufacturer",
+          "value": 18,
+          "source": "https://www.fischersports.com/ranger-96/9002973259943",
+          "retrievedOn": "2026-12-23"
+        },
+        "weight": {
+          "origin": "manufacturer",
+          "value": {
+            "grams": 1950,
+            "per": "ski",
+            "binding": "excluded"
+          },
+          "source": "https://www.fischersports.com/ranger-96/9002973259943",
+          "retrievedOn": "2026-12-23",
+          "note": "La page affiche « Weight per piece », avec l’option « Without Binding » sélectionnée."
+        }
+      }
+    },
+    {
+      "lengthCm": 187,
+      "specs": {
+        "tipWidthMm": {
+          "origin": "manufacturer",
+          "value": 130,
+          "source": "https://www.fischersports.com/ranger-96/9002973259929",
+          "retrievedOn": "2026-12-23"
+        },
+        "waistWidthMm": {
+          "origin": "manufacturer",
+          "value": 98,
+          "source": "https://www.fischersports.com/ranger-96/9002973259929",
+          "retrievedOn": "2026-12-23"
+        },
+        "tailWidthMm": {
+          "origin": "manufacturer",
+          "value": 121,
+          "source": "https://www.fischersports.com/ranger-96/9002973259929",
+          "retrievedOn": "2026-12-23"
+        },
+        "sidecutRadiusM": {
+          "origin": "manufacturer",
+          "value": 19,
+          "source": "https://www.fischersports.com/ranger-96/9002973259929",
+          "retrievedOn": "2026-12-23"
+        },
+        "weight": {
+          "origin": "manufacturer",
+          "value": {
+            "grams": 2100,
+            "per": "ski",
+            "binding": "excluded"
+          },
+          "source": "https://www.fischersports.com/ranger-96/9002973259929",
+          "retrievedOn": "2026-12-23",
+          "note": "La page affiche « Weight per piece », avec l’option « Without Binding » sélectionnée."
+        }
+      }
+    }
+  ]
+}
