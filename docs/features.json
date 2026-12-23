@@ -9,129 +9,98 @@
   {
     "id": "scoping",
     "title": "Réponses aux questions de cadrage intégrées aux décisions",
-    "needs": [
-      "foundation"
-    ],
+    "needs": ["foundation"],
     "done": true,
     "proof": "docs/questions.md ne contient plus de question bloquante."
   },
   {
     "id": "physics-research",
     "title": "Recherche approfondie : ski, fixation, montage et neige",
-    "needs": [
-      "scoping"
-    ],
+    "needs": ["scoping"],
     "done": true,
     "proof": "Chaque équation retenue a une source lue, un domaine de validité et des valeurs de contrôle."
   },
   {
     "id": "data-research",
     "title": "Ce que publie chaque marque, et cadre juridique de la collecte",
-    "needs": [
-      "scoping"
-    ],
+    "needs": ["scoping"],
     "done": true,
     "proof": "Tableau marque par caractéristique, lu sur les pages officielles."
   },
   {
     "id": "design-doc",
     "title": "Conception de la première version, relue et approuvée",
-    "needs": [
-      "physics-research",
-      "data-research"
-    ],
+    "needs": ["physics-research", "data-research"],
     "done": false,
     "proof": "Document approuvé dans docs/."
   },
   {
     "id": "pilot-compare",
     "title": "Première page : deux skis comparés, vue 3D, courbes et réponses",
-    "needs": [
-      "design-doc"
-    ],
+    "needs": ["design-doc"],
     "done": false,
     "proof": "Relue par physics-reviewer et data-verifier, vérifiée sur téléphone et ordinateur, jugée par un très bon freerider."
   },
   {
     "id": "measure-pair",
     "title": "Protocole de mesure à la maison, puis mesure d'une vraie paire",
-    "needs": [
-      "pilot-compare"
-    ],
+    "needs": ["pilot-compare"],
     "done": false,
     "proof": "Épaisseur, cambre, rocker et flexion trois points saisis comme « measured »."
   },
   {
     "id": "catalogue",
     "title": "Premier catalogue : skis et fixations des marques choisies",
-    "needs": [
-      "design-doc"
-    ],
+    "needs": ["design-doc"],
     "done": false,
     "proof": "Chaque fiche a été contrôlée par data-verifier."
   },
   {
     "id": "physics-static",
     "title": "Étage 1 : géométrie, équilibre et recul de montage",
-    "needs": [
-      "design-doc"
-    ],
+    "needs": ["design-doc"],
     "done": false,
     "proof": "Tests analytiques et relecture par physics-reviewer."
   },
   {
     "id": "stiffness-estimate",
     "title": "Estimation de la rigidité avec incertitude",
-    "needs": [
-      "design-doc"
-    ],
+    "needs": ["design-doc"],
     "done": false,
     "proof": "Erreur mesurée sur des skis exclus de la calibration."
   },
   {
     "id": "physics-beam",
     "title": "Étage 2 : ski, fixation et neige en flexion et torsion",
-    "needs": [
-      "physics-static",
-      "stiffness-estimate"
-    ],
+    "needs": ["physics-static", "stiffness-estimate"],
     "done": false,
     "proof": "Rayon et pression comparés à des mesures publiées."
   },
   {
     "id": "site-compare",
     "title": "Site : comparer des skis avec et sans fixation",
-    "needs": [
-      "catalogue",
-      "physics-static"
-    ],
+    "needs": ["catalogue", "physics-static"],
     "done": false,
     "proof": "Parcours complet vérifié sur téléphone et ordinateur."
   },
   {
     "id": "site-guide",
     "title": "Site : du profil du skieur à une liste courte expliquée",
-    "needs": [
-      "site-compare"
-    ],
+    "needs": ["site-compare"],
     "done": false,
     "proof": "Des skieurs réels comprennent le résultat sans aide."
   },
   {
     "id": "physics-dynamics",
     "title": "Étage 3 : inertie, vibrations et réceptions",
-    "needs": [
-      "physics-beam"
-    ],
+    "needs": ["physics-beam"],
     "done": false,
     "proof": "Comparaison à des mesures publiées, limites affichées."
   },
   {
     "id": "launch",
     "title": "Mise en ligne, dons et comptes publics",
-    "needs": [
-      "site-guide"
-    ],
+    "needs": ["site-guide"],
     "done": false,
     "proof": "Site public, page d'indépendance et page de dons en ligne."
   }
