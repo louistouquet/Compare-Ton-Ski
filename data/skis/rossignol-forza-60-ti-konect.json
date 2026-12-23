@@ -1,0 +1,168 @@
+{
+  "id": "rossignol-forza-60-ti-konect",
+  "brand": "Rossignol",
+  "model": "Forza 60 Ti Konect",
+  "specs": {},
+  "sizes": [
+    {
+      "lengthCm": 156,
+      "specs": {
+        "tipWidthMm": {
+          "origin": "manufacturer",
+          "value": 130,
+          "source": "https://www.rossignol.com/fr-fr/skis-rossignol-forza-60-ti-konect-RAOPS01000.html",
+          "retrievedOn": "2026-12-23"
+        },
+        "waistWidthMm": {
+          "origin": "manufacturer",
+          "value": 75,
+          "source": "https://www.rossignol.com/fr-fr/skis-rossignol-forza-60-ti-konect-RAOPS01000.html",
+          "retrievedOn": "2026-12-23"
+        },
+        "tailWidthMm": {
+          "origin": "manufacturer",
+          "value": 112,
+          "source": "https://www.rossignol.com/fr-fr/skis-rossignol-forza-60-ti-konect-RAOPS01000.html",
+          "retrievedOn": "2026-12-23"
+        },
+        "sidecutRadiusM": {
+          "origin": "manufacturer",
+          "value": 11,
+          "source": "https://www.rossignol.com/fr-fr/skis-rossignol-forza-60-ti-konect-RAOPS01000.html",
+          "retrievedOn": "2026-12-23"
+        },
+        "weight": {
+          "origin": "manufacturer",
+          "value": {
+            "grams": 1700,
+            "per": "unspecified",
+            "binding": "unspecified"
+          },
+          "source": "https://www.rossignol.com/fr-fr/skis-rossignol-forza-60-ti-konect-RAOPS01000.html",
+          "retrievedOn": "2026-12-23",
+          "note": "La page affiche « Poids du ski (kg/paire) ». La valeur ressemble à celle d’un seul ski : le libellé se contredit, la base reste donc non précisée."
+        }
+      }
+    },
+    {
+      "lengthCm": 164,
+      "specs": {
+        "tipWidthMm": {
+          "origin": "manufacturer",
+          "value": 130,
+          "source": "https://www.rossignol.com/fr-fr/skis-rossignol-forza-60-ti-konect-RAOPS01000.html",
+          "retrievedOn": "2026-12-23"
+        },
+        "waistWidthMm": {
+          "origin": "manufacturer",
+          "value": 75,
+          "source": "https://www.rossignol.com/fr-fr/skis-rossignol-forza-60-ti-konect-RAOPS01000.html",
+          "retrievedOn": "2026-12-23"
+        },
+        "tailWidthMm": {
+          "origin": "manufacturer",
+          "value": 112,
+          "source": "https://www.rossignol.com/fr-fr/skis-rossignol-forza-60-ti-konect-RAOPS01000.html",
+          "retrievedOn": "2026-12-23"
+        },
+        "sidecutRadiusM": {
+          "origin": "manufacturer",
+          "value": 12,
+          "source": "https://www.rossignol.com/fr-fr/skis-rossignol-forza-60-ti-konect-RAOPS01000.html",
+          "retrievedOn": "2026-12-23"
+        },
+        "weight": {
+          "origin": "manufacturer",
+          "value": {
+            "grams": 1800,
+            "per": "unspecified",
+            "binding": "unspecified"
+          },
+          "source": "https://www.rossignol.com/fr-fr/skis-rossignol-forza-60-ti-konect-RAOPS01000.html",
+          "retrievedOn": "2026-12-23",
+          "note": "La page affiche « Poids du ski (kg/paire) ». La valeur ressemble à celle d’un seul ski : le libellé se contredit, la base reste donc non précisée."
+        }
+      }
+    },
+    {
+      "lengthCm": 171,
+      "specs": {
+        "tipWidthMm": {
+          "origin": "manufacturer",
+          "value": 130,
+          "source": "https://www.rossignol.com/fr-fr/skis-rossignol-forza-60-ti-konect-RAOPS01000.html",
+          "retrievedOn": "2026-12-23"
+        },
+        "waistWidthMm": {
+          "origin": "manufacturer",
+          "value": 75,
+          "source": "https://www.rossignol.com/fr-fr/skis-rossignol-forza-60-ti-konect-RAOPS01000.html",
+          "retrievedOn": "2026-12-23"
+        },
+        "tailWidthMm": {
+          "origin": "manufacturer",
+          "value": 112,
+          "source": "https://www.rossignol.com/fr-fr/skis-rossignol-forza-60-ti-konect-RAOPS01000.html",
+          "retrievedOn": "2026-12-23"
+        },
+        "sidecutRadiusM": {
+          "origin": "manufacturer",
+          "value": 13,
+          "source": "https://www.rossignol.com/fr-fr/skis-rossignol-forza-60-ti-konect-RAOPS01000.html",
+          "retrievedOn": "2026-12-23"
+        },
+        "weight": {
+          "origin": "manufacturer",
+          "value": {
+            "grams": 1900,
+            "per": "unspecified",
+            "binding": "unspecified"
+          },
+          "source": "https://www.rossignol.com/fr-fr/skis-rossignol-forza-60-ti-konect-RAOPS01000.html",
+          "retrievedOn": "2026-12-23",
+          "note": "La page affiche « Poids du ski (kg/paire) ». La valeur ressemble à celle d’un seul ski : le libellé se contredit, la base reste donc non précisée."
+        }
+      }
+    },
+    {
+      "lengthCm": 179,
+      "specs": {
+        "tipWidthMm": {
+          "origin": "manufacturer",
+          "value": 130,
+          "source": "https://www.rossignol.com/fr-fr/skis-rossignol-forza-60-ti-konect-RAOPS01000.html",
+          "retrievedOn": "2026-12-23"
+        },
+        "waistWidthMm": {
+          "origin": "manufacturer",
+          "value": 75,
+          "source": "https://www.rossignol.com/fr-fr/skis-rossignol-forza-60-ti-konect-RAOPS01000.html",
+          "retrievedOn": "2026-12-23"
+        },
+        "tailWidthMm": {
+          "origin": "manufacturer",
+          "value": 112,
+          "source": "https://www.rossignol.com/fr-fr/skis-rossignol-forza-60-ti-konect-RAOPS01000.html",
+          "retrievedOn": "2026-12-23"
+        },
+        "sidecutRadiusM": {
+          "origin": "manufacturer",
+          "value": 14,
+          "source": "https://www.rossignol.com/fr-fr/skis-rossignol-forza-60-ti-konect-RAOPS01000.html",
+          "retrievedOn": "2026-12-23"
+        },
+        "weight": {
+          "origin": "manufacturer",
+          "value": {
+            "grams": 2000,
+            "per": "unspecified",
+            "binding": "unspecified"
+          },
+          "source": "https://www.rossignol.com/fr-fr/skis-rossignol-forza-60-ti-konect-RAOPS01000.html",
+          "retrievedOn": "2026-12-23",
+          "note": "La page affiche « Poids du ski (kg/paire) ». La valeur ressemble à celle d’un seul ski : le libellé se contredit, la base reste donc non précisée."
+        }
+      }
+    }
+  ]
+}

@@ -31,14 +31,14 @@
     "id": "data-coverage",
     "title": "Test sur une vingtaine de skis de dix marques : ce qui est réellement comparable, poids compris",
     "needs": ["data-research"],
-    "done": false,
+    "done": true,
     "proof": "Fiches contrôlées par data-verifier, et tableau du nombre de skis comparables pour chaque grandeur."
   },
   {
     "id": "ski-images",
     "title": "Images des vrais skis : droits marque par marque",
     "needs": ["data-research"],
-    "done": false,
+    "done": true,
     "proof": "Pour chaque marque, conditions lues à la source et décision : utilisable, à demander ou non."
   },
   {

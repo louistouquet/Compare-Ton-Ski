@@ -3,17 +3,6 @@
   "brand": "Black Crows",
   "model": "Camox",
   "specs": {
-    "weight": {
-      "origin": "manufacturer",
-      "value": {
-        "grams": 2050,
-        "per": "unspecified",
-        "binding": "unspecified"
-      },
-      "source": "https://www.black-crows.com/fr/products/102365",
-      "retrievedOn": "2026-12-22",
-      "note": "La page affiche « 2050 g » sans taille, ni base (par ski ou par paire)."
-    },
     "mountPoint": {
       "origin": "manufacturer",
       "value": {
@@ -56,6 +45,17 @@
           "source": "https://www.black-crows.com/fr/products/102365",
           "retrievedOn": "2026-12-23",
           "note": "Tableau « guide des tailles » de la page."
+        },
+        "weight": {
+          "origin": "manufacturer",
+          "value": {
+            "grams": 1800,
+            "per": "unspecified",
+            "binding": "unspecified"
+          },
+          "source": "https://www.black-crows.com/fr/products/102365",
+          "retrievedOn": "2026-12-23",
+          "note": "Le poids change avec la taille choisie. La page ne dit pas si c’est par ski ou par paire, ni avec ou sans fixation."
         }
       }
     },
@@ -89,6 +89,17 @@
           "source": "https://www.black-crows.com/fr/products/102365",
           "retrievedOn": "2026-12-23",
           "note": "Tableau « guide des tailles » de la page."
+        },
+        "weight": {
+          "origin": "manufacturer",
+          "value": {
+            "grams": 1900,
+            "per": "unspecified",
+            "binding": "unspecified"
+          },
+          "source": "https://www.black-crows.com/fr/products/102365",
+          "retrievedOn": "2026-12-23",
+          "note": "Le poids change avec la taille choisie. La page ne dit pas si c’est par ski ou par paire, ni avec ou sans fixation."
         }
       }
     },
@@ -122,6 +133,17 @@
           "source": "https://www.black-crows.com/fr/products/102365",
           "retrievedOn": "2026-12-23",
           "note": "Tableau « guide des tailles » de la page."
+        },
+        "weight": {
+          "origin": "manufacturer",
+          "value": {
+            "grams": 1975,
+            "per": "unspecified",
+            "binding": "unspecified"
+          },
+          "source": "https://www.black-crows.com/fr/products/102365",
+          "retrievedOn": "2026-12-23",
+          "note": "Le poids change avec la taille choisie. La page ne dit pas si c’est par ski ou par paire, ni avec ou sans fixation."
         }
       }
     },
@@ -155,6 +177,17 @@
           "source": "https://www.black-crows.com/fr/products/102365",
           "retrievedOn": "2026-12-23",
           "note": "Tableau « guide des tailles » de la page."
+        },
+        "weight": {
+          "origin": "manufacturer",
+          "value": {
+            "grams": 2050,
+            "per": "unspecified",
+            "binding": "unspecified"
+          },
+          "source": "https://www.black-crows.com/fr/products/102365",
+          "retrievedOn": "2026-12-23",
+          "note": "Le poids change avec la taille choisie. La page ne dit pas si c’est par ski ou par paire, ni avec ou sans fixation."
         }
       }
     }

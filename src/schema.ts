@@ -42,6 +42,8 @@ const skiWeight = z.strictObject({
   grams: positive,
   per: z.enum(['ski', 'pair', 'unspecified']),
   binding: z.enum(['included', 'excluded', 'unspecified']),
+  /** Manufacturing tolerance printed by the brand, as a half-width. */
+  toleranceGrams: positive.optional(),
 });
 
 const skiSpecs = z.strictObject({
@@ -49,9 +51,11 @@ const skiSpecs = z.strictObject({
   waistWidthMm: fact(positive).optional(),
   tailWidthMm: fact(positive).optional(),
   sidecutRadiusM: fact(positive).optional(),
-  /** For skis whose brand publishes one radius per zone. */
+  /** Set when the printed radius is not one plain radius, so it is never compared with one. */
+  sidecutRadiusKind: z.enum(['average', 'above', 'centre']).optional(),
+  /** For skis whose brand publishes one radius per zone. Some models have no separate front radius. */
   sidecutRadiiM: fact(
-    z.strictObject({ tip: positive, front: positive, centre: positive, tail: positive }),
+    z.strictObject({ tip: positive, front: positive.optional(), centre: positive, tail: positive }),
   ).optional(),
   weight: fact(skiWeight).optional(),
   /** Negative is towards the tail. */

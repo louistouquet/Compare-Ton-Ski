@@ -50,3 +50,23 @@ test('rejects an inverted release range', () => {
   expect(bindingSchema.safeParse(binding(4, 13)).success).toBe(true);
   expect(bindingSchema.safeParse(binding(13, 4)).success).toBe(false);
 });
+
+test('accepts three radii when the brand publishes no front radius', () => {
+  const radii = { ...radius, value: { tip: 26, centre: 16, tail: 23 } };
+  expect(accepts({ sidecutRadiiM: radii })).toBe(true);
+  expect(accepts({ sidecutRadiiM: { ...radii, value: { tip: 26, tail: 23 } } })).toBe(false);
+});
+
+test('accepts the weight tolerance a brand prints, never a negative one', () => {
+  const weight = (toleranceGrams: number) => ({
+    ...radius,
+    value: { grams: 1570, per: 'unspecified', binding: 'unspecified', toleranceGrams },
+  });
+  expect(accepts({ weight: weight(50) })).toBe(true);
+  expect(accepts({ weight: weight(-50) })).toBe(false);
+});
+
+test('accepts only the known ways a printed radius differs from a plain one', () => {
+  expect(accepts({ sidecutRadiusM: radius, sidecutRadiusKind: 'above' })).toBe(true);
+  expect(accepts({ sidecutRadiusM: radius, sidecutRadiusKind: 'around' })).toBe(false);
+});

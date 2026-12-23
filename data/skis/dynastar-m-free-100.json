@@ -1,0 +1,208 @@
+{
+  "id": "dynastar-m-free-100",
+  "brand": "Dynastar",
+  "model": "M-Free 100 Open",
+  "specs": {},
+  "sizes": [
+    {
+      "lengthCm": 162,
+      "specs": {
+        "tipWidthMm": {
+          "origin": "manufacturer",
+          "value": 129,
+          "source": "https://www.dynastar-lange.com/fr-fr/skis-m-free-100-open-DAPP401000.html",
+          "retrievedOn": "2026-12-23"
+        },
+        "waistWidthMm": {
+          "origin": "manufacturer",
+          "value": 99,
+          "source": "https://www.dynastar-lange.com/fr-fr/skis-m-free-100-open-DAPP401000.html",
+          "retrievedOn": "2026-12-23"
+        },
+        "tailWidthMm": {
+          "origin": "manufacturer",
+          "value": 121,
+          "source": "https://www.dynastar-lange.com/fr-fr/skis-m-free-100-open-DAPP401000.html",
+          "retrievedOn": "2026-12-23"
+        },
+        "sidecutRadiusM": {
+          "origin": "manufacturer",
+          "value": 13,
+          "source": "https://www.dynastar-lange.com/fr-fr/skis-m-free-100-open-DAPP401000.html",
+          "retrievedOn": "2026-12-23"
+        },
+        "weight": {
+          "origin": "manufacturer",
+          "value": {
+            "grams": 1700,
+            "per": "unspecified",
+            "binding": "unspecified"
+          },
+          "source": "https://www.dynastar-lange.com/fr-fr/skis-m-free-100-open-DAPP401000.html",
+          "retrievedOn": "2026-12-23",
+          "note": "La page affiche « Poids du ski (kg/paire) ». La valeur ressemble à celle d’un seul ski : le libellé se contredit, la base reste donc non précisée."
+        }
+      }
+    },
+    {
+      "lengthCm": 170,
+      "specs": {
+        "tipWidthMm": {
+          "origin": "manufacturer",
+          "value": 129,
+          "source": "https://www.dynastar-lange.com/fr-fr/skis-m-free-100-open-DAPP401000.html",
+          "retrievedOn": "2026-12-23"
+        },
+        "waistWidthMm": {
+          "origin": "manufacturer",
+          "value": 99,
+          "source": "https://www.dynastar-lange.com/fr-fr/skis-m-free-100-open-DAPP401000.html",
+          "retrievedOn": "2026-12-23"
+        },
+        "tailWidthMm": {
+          "origin": "manufacturer",
+          "value": 121,
+          "source": "https://www.dynastar-lange.com/fr-fr/skis-m-free-100-open-DAPP401000.html",
+          "retrievedOn": "2026-12-23"
+        },
+        "sidecutRadiusM": {
+          "origin": "manufacturer",
+          "value": 15,
+          "source": "https://www.dynastar-lange.com/fr-fr/skis-m-free-100-open-DAPP401000.html",
+          "retrievedOn": "2026-12-23"
+        },
+        "weight": {
+          "origin": "manufacturer",
+          "value": {
+            "grams": 1700,
+            "per": "unspecified",
+            "binding": "unspecified"
+          },
+          "source": "https://www.dynastar-lange.com/fr-fr/skis-m-free-100-open-DAPP401000.html",
+          "retrievedOn": "2026-12-23",
+          "note": "La page affiche « Poids du ski (kg/paire) ». La valeur ressemble à celle d’un seul ski : le libellé se contredit, la base reste donc non précisée."
+        }
+      }
+    },
+    {
+      "lengthCm": 178,
+      "specs": {
+        "tipWidthMm": {
+          "origin": "manufacturer",
+          "value": 130,
+          "source": "https://www.dynastar-lange.com/fr-fr/skis-m-free-100-open-DAPP401000.html",
+          "retrievedOn": "2026-12-23"
+        },
+        "waistWidthMm": {
+          "origin": "manufacturer",
+          "value": 100,
+          "source": "https://www.dynastar-lange.com/fr-fr/skis-m-free-100-open-DAPP401000.html",
+          "retrievedOn": "2026-12-23"
+        },
+        "tailWidthMm": {
+          "origin": "manufacturer",
+          "value": 122,
+          "source": "https://www.dynastar-lange.com/fr-fr/skis-m-free-100-open-DAPP401000.html",
+          "retrievedOn": "2026-12-23"
+        },
+        "sidecutRadiusM": {
+          "origin": "manufacturer",
+          "value": 17,
+          "source": "https://www.dynastar-lange.com/fr-fr/skis-m-free-100-open-DAPP401000.html",
+          "retrievedOn": "2026-12-23"
+        },
+        "weight": {
+          "origin": "manufacturer",
+          "value": {
+            "grams": 1800,
+            "per": "unspecified",
+            "binding": "unspecified"
+          },
+          "source": "https://www.dynastar-lange.com/fr-fr/skis-m-free-100-open-DAPP401000.html",
+          "retrievedOn": "2026-12-23",
+          "note": "La page affiche « Poids du ski (kg/paire) ». La valeur ressemble à celle d’un seul ski : le libellé se contredit, la base reste donc non précisée."
+        }
+      }
+    },
+    {
+      "lengthCm": 185,
+      "specs": {
+        "tipWidthMm": {
+          "origin": "manufacturer",
+          "value": 131,
+          "source": "https://www.dynastar-lange.com/fr-fr/skis-m-free-100-open-DAPP401000.html",
+          "retrievedOn": "2026-12-23"
+        },
+        "waistWidthMm": {
+          "origin": "manufacturer",
+          "value": 101,
+          "source": "https://www.dynastar-lange.com/fr-fr/skis-m-free-100-open-DAPP401000.html",
+          "retrievedOn": "2026-12-23"
+        },
+        "tailWidthMm": {
+          "origin": "manufacturer",
+          "value": 123,
+          "source": "https://www.dynastar-lange.com/fr-fr/skis-m-free-100-open-DAPP401000.html",
+          "retrievedOn": "2026-12-23"
+        },
+        "sidecutRadiusM": {
+          "origin": "manufacturer",
+          "value": 18,
+          "source": "https://www.dynastar-lange.com/fr-fr/skis-m-free-100-open-DAPP401000.html",
+          "retrievedOn": "2026-12-23"
+        },
+        "weight": {
+          "origin": "manufacturer",
+          "value": {
+            "grams": 1900,
+            "per": "unspecified",
+            "binding": "unspecified"
+          },
+          "source": "https://www.dynastar-lange.com/fr-fr/skis-m-free-100-open-DAPP401000.html",
+          "retrievedOn": "2026-12-23",
+          "note": "La page affiche « Poids du ski (kg/paire) ». La valeur ressemble à celle d’un seul ski : le libellé se contredit, la base reste donc non précisée."
+        }
+      }
+    },
+    {
+      "lengthCm": 192,
+      "specs": {
+        "tipWidthMm": {
+          "origin": "manufacturer",
+          "value": 131,
+          "source": "https://www.dynastar-lange.com/fr-fr/skis-m-free-100-open-DAPP401000.html",
+          "retrievedOn": "2026-12-23"
+        },
+        "waistWidthMm": {
+          "origin": "manufacturer",
+          "value": 101,
+          "source": "https://www.dynastar-lange.com/fr-fr/skis-m-free-100-open-DAPP401000.html",
+          "retrievedOn": "2026-12-23"
+        },
+        "tailWidthMm": {
+          "origin": "manufacturer",
+          "value": 123,
+          "source": "https://www.dynastar-lange.com/fr-fr/skis-m-free-100-open-DAPP401000.html",
+          "retrievedOn": "2026-12-23"
+        },
+        "sidecutRadiusM": {
+          "origin": "manufacturer",
+          "value": 20,
+          "source": "https://www.dynastar-lange.com/fr-fr/skis-m-free-100-open-DAPP401000.html",
+          "retrievedOn": "2026-12-23"
+        },
+        "weight": {
+          "origin": "manufacturer",
+          "value": {
+            "grams": 1900,
+            "per": "unspecified",
+            "binding": "unspecified"
+          },
+          "source": "https://www.dynastar-lange.com/fr-fr/skis-m-free-100-open-DAPP401000.html",
+          "retrievedOn": "2026-12-23",
+          "note": "La page affiche « Poids du ski (kg/paire) ». La valeur ressemble à celle d’un seul ski : le libellé se contredit, la base reste donc non précisée."
+        }
+      }
+    }
+  ]
+}

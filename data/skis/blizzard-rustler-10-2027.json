@@ -1,0 +1,249 @@
+{
+  "id": "blizzard-rustler-10-2027",
+  "brand": "Blizzard",
+  "model": "Rustler 10",
+  "season": "2026-27",
+  "specs": {},
+  "sizes": [
+    {
+      "lengthCm": 162,
+      "specs": {
+        "tipWidthMm": {
+          "origin": "manufacturer",
+          "value": 132.5,
+          "source": "https://www.blizzard-tecnica.com/us/en/collection/men/skis/rustler/rustler-10",
+          "retrievedOn": "2026-12-23"
+        },
+        "waistWidthMm": {
+          "origin": "manufacturer",
+          "value": 102,
+          "source": "https://www.blizzard-tecnica.com/us/en/collection/men/skis/rustler/rustler-10",
+          "retrievedOn": "2026-12-23"
+        },
+        "tailWidthMm": {
+          "origin": "manufacturer",
+          "value": 121.5,
+          "source": "https://www.blizzard-tecnica.com/us/en/collection/men/skis/rustler/rustler-10",
+          "retrievedOn": "2026-12-23"
+        },
+        "sidecutRadiusM": {
+          "origin": "manufacturer",
+          "value": 14.5,
+          "source": "https://www.blizzard-tecnica.com/us/en/collection/men/skis/rustler/rustler-10",
+          "retrievedOn": "2026-12-23"
+        },
+        "weight": {
+          "origin": "manufacturer",
+          "value": {
+            "grams": 3280,
+            "per": "pair",
+            "binding": "unspecified"
+          },
+          "source": "https://www.blizzard-tecnica.com/us/en/collection/men/skis/rustler/rustler-10",
+          "retrievedOn": "2026-12-23",
+          "note": "La page affiche « Weight per pair » sans mentionner de fixation."
+        }
+      }
+    },
+    {
+      "lengthCm": 168,
+      "specs": {
+        "tipWidthMm": {
+          "origin": "manufacturer",
+          "value": 133,
+          "source": "https://www.blizzard-tecnica.com/us/en/collection/men/skis/rustler/rustler-10",
+          "retrievedOn": "2026-12-23"
+        },
+        "waistWidthMm": {
+          "origin": "manufacturer",
+          "value": 102,
+          "source": "https://www.blizzard-tecnica.com/us/en/collection/men/skis/rustler/rustler-10",
+          "retrievedOn": "2026-12-23"
+        },
+        "tailWidthMm": {
+          "origin": "manufacturer",
+          "value": 122,
+          "source": "https://www.blizzard-tecnica.com/us/en/collection/men/skis/rustler/rustler-10",
+          "retrievedOn": "2026-12-23"
+        },
+        "sidecutRadiusM": {
+          "origin": "manufacturer",
+          "value": 15.5,
+          "source": "https://www.blizzard-tecnica.com/us/en/collection/men/skis/rustler/rustler-10",
+          "retrievedOn": "2026-12-23"
+        },
+        "weight": {
+          "origin": "manufacturer",
+          "value": {
+            "grams": 3440,
+            "per": "pair",
+            "binding": "unspecified"
+          },
+          "source": "https://www.blizzard-tecnica.com/us/en/collection/men/skis/rustler/rustler-10",
+          "retrievedOn": "2026-12-23",
+          "note": "La page affiche « Weight per pair » sans mentionner de fixation."
+        }
+      }
+    },
+    {
+      "lengthCm": 174,
+      "specs": {
+        "tipWidthMm": {
+          "origin": "manufacturer",
+          "value": 133.5,
+          "source": "https://www.blizzard-tecnica.com/us/en/collection/men/skis/rustler/rustler-10",
+          "retrievedOn": "2026-12-23"
+        },
+        "waistWidthMm": {
+          "origin": "manufacturer",
+          "value": 102,
+          "source": "https://www.blizzard-tecnica.com/us/en/collection/men/skis/rustler/rustler-10",
+          "retrievedOn": "2026-12-23"
+        },
+        "tailWidthMm": {
+          "origin": "manufacturer",
+          "value": 122.5,
+          "source": "https://www.blizzard-tecnica.com/us/en/collection/men/skis/rustler/rustler-10",
+          "retrievedOn": "2026-12-23"
+        },
+        "sidecutRadiusM": {
+          "origin": "manufacturer",
+          "value": 16.5,
+          "source": "https://www.blizzard-tecnica.com/us/en/collection/men/skis/rustler/rustler-10",
+          "retrievedOn": "2026-12-23"
+        },
+        "weight": {
+          "origin": "manufacturer",
+          "value": {
+            "grams": 3600,
+            "per": "pair",
+            "binding": "unspecified"
+          },
+          "source": "https://www.blizzard-tecnica.com/us/en/collection/men/skis/rustler/rustler-10",
+          "retrievedOn": "2026-12-23",
+          "note": "La page affiche « Weight per pair » sans mentionner de fixation."
+        }
+      }
+    },
+    {
+      "lengthCm": 180,
+      "specs": {
+        "tipWidthMm": {
+          "origin": "manufacturer",
+          "value": 134,
+          "source": "https://www.blizzard-tecnica.com/us/en/collection/men/skis/rustler/rustler-10",
+          "retrievedOn": "2026-12-23"
+        },
+        "waistWidthMm": {
+          "origin": "manufacturer",
+          "value": 102,
+          "source": "https://www.blizzard-tecnica.com/us/en/collection/men/skis/rustler/rustler-10",
+          "retrievedOn": "2026-12-23"
+        },
+        "tailWidthMm": {
+          "origin": "manufacturer",
+          "value": 123,
+          "source": "https://www.blizzard-tecnica.com/us/en/collection/men/skis/rustler/rustler-10",
+          "retrievedOn": "2026-12-23"
+        },
+        "sidecutRadiusM": {
+          "origin": "manufacturer",
+          "value": 17.5,
+          "source": "https://www.blizzard-tecnica.com/us/en/collection/men/skis/rustler/rustler-10",
+          "retrievedOn": "2026-12-23"
+        },
+        "weight": {
+          "origin": "manufacturer",
+          "value": {
+            "grams": 3760,
+            "per": "pair",
+            "binding": "unspecified"
+          },
+          "source": "https://www.blizzard-tecnica.com/us/en/collection/men/skis/rustler/rustler-10",
+          "retrievedOn": "2026-12-23",
+          "note": "La page affiche « Weight per pair » sans mentionner de fixation."
+        }
+      }
+    },
+    {
+      "lengthCm": 186,
+      "specs": {
+        "tipWidthMm": {
+          "origin": "manufacturer",
+          "value": 136.5,
+          "source": "https://www.blizzard-tecnica.com/us/en/collection/men/skis/rustler/rustler-10",
+          "retrievedOn": "2026-12-23"
+        },
+        "waistWidthMm": {
+          "origin": "manufacturer",
+          "value": 104,
+          "source": "https://www.blizzard-tecnica.com/us/en/collection/men/skis/rustler/rustler-10",
+          "retrievedOn": "2026-12-23"
+        },
+        "tailWidthMm": {
+          "origin": "manufacturer",
+          "value": 125.5,
+          "source": "https://www.blizzard-tecnica.com/us/en/collection/men/skis/rustler/rustler-10",
+          "retrievedOn": "2026-12-23"
+        },
+        "sidecutRadiusM": {
+          "origin": "manufacturer",
+          "value": 18.5,
+          "source": "https://www.blizzard-tecnica.com/us/en/collection/men/skis/rustler/rustler-10",
+          "retrievedOn": "2026-12-23"
+        },
+        "weight": {
+          "origin": "manufacturer",
+          "value": {
+            "grams": 3960,
+            "per": "pair",
+            "binding": "unspecified"
+          },
+          "source": "https://www.blizzard-tecnica.com/us/en/collection/men/skis/rustler/rustler-10",
+          "retrievedOn": "2026-12-23",
+          "note": "La page affiche « Weight per pair » sans mentionner de fixation."
+        }
+      }
+    },
+    {
+      "lengthCm": 192,
+      "specs": {
+        "tipWidthMm": {
+          "origin": "manufacturer",
+          "value": 137,
+          "source": "https://www.blizzard-tecnica.com/us/en/collection/men/skis/rustler/rustler-10",
+          "retrievedOn": "2026-12-23"
+        },
+        "waistWidthMm": {
+          "origin": "manufacturer",
+          "value": 104,
+          "source": "https://www.blizzard-tecnica.com/us/en/collection/men/skis/rustler/rustler-10",
+          "retrievedOn": "2026-12-23"
+        },
+        "tailWidthMm": {
+          "origin": "manufacturer",
+          "value": 126,
+          "source": "https://www.blizzard-tecnica.com/us/en/collection/men/skis/rustler/rustler-10",
+          "retrievedOn": "2026-12-23"
+        },
+        "sidecutRadiusM": {
+          "origin": "manufacturer",
+          "value": 19.5,
+          "source": "https://www.blizzard-tecnica.com/us/en/collection/men/skis/rustler/rustler-10",
+          "retrievedOn": "2026-12-23"
+        },
+        "weight": {
+          "origin": "manufacturer",
+          "value": {
+            "grams": 4160,
+            "per": "pair",
+            "binding": "unspecified"
+          },
+          "source": "https://www.blizzard-tecnica.com/us/en/collection/men/skis/rustler/rustler-10",
+          "retrievedOn": "2026-12-23",
+          "note": "La page affiche « Weight per pair » sans mentionner de fixation."
+        }
+      }
+    }
+  ]
+}

@@ -46,7 +46,7 @@ Décision de la personne qui guide le projet : si une information manque, on ré
 
 | Grandeur                              | Comparer ? | Condition                                                                                   |
 | ------------------------------------- | ---------- | ------------------------------------------------------------------------------------------- |
-| Longueur, patin                       | oui        | Publiés par toutes les marques lues, sauf Head et Fischer, non lues                           |
+| Longueur, patin                       | oui        | Longueur toujours. Patin seulement si la marque dit pour quelle taille (bilan : `data-coverage.md`) |
 | Spatule, talon                        | oui        | Donnés pour la taille choisie, sinon le dire                                                  |
 | Rayon                                 | oui        | Même sorte de rayon des deux côtés : un rayon unique ne se compare pas à quatre rayons de zone |
 | Poids                                 | parfois    | Même base connue des deux côtés : par ski ou par paire, avec ou sans fixation                  |
@@ -61,3 +61,5 @@ Le poids est la donnée à débloquer en premier. Dans la meilleure étude dispo
 La première page n'a pas plu du tout. Elle ne sert pas de point de départ. La personne veut voir les vrais skis : leur image ou leur décor.
 
 Les photos et décors des marques sont protégés. Pour chaque marque, chercher dans l'ordre : un espace presse dont les conditions autorisent cet usage, une photo sous licence libre, un accord écrit, une photo prise par nous. Enregistrer l'origine et les conditions de chaque image comme pour un chiffre. Sans droit clair, ne pas publier l'image et proposer un lien vers la fiche officielle.
+
+**Premier résultat** (`docs/ski-images.md`) : seul Fischer autorise clairement un site à montrer ses photos. Pour les skis sans photo, les maquettes montrent un schéma fait des seules valeurs publiées et le disent. Aucune forme de ski n'est inventée.

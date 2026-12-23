@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La descente : comparer deux skis</title>
+<style>
+@font-face { font-family: Piazzolla; font-weight: 100 900; src: url(fonts/piazzolla-latin-wght-normal.woff2) format('woff2'); font-display: swap; }
+:root { --bg: #282d31; --deep: #1d2124; --ink: #f0efe9; --soft: #bfc4c2; --line: #59605f; --mark: #f2d935; }
+* { box-sizing: border-box; margin: 0; }
+html { scroll-behavior: smooth; }
+body { overflow-x: clip; font: 420 1.125rem/1.5 Piazzolla, Georgia, serif; background: var(--bg); color: var(--ink); font-variant-numeric: lining-nums tabular-nums; }
+:focus-visible { outline: 3px solid var(--mark); outline-offset: 3px; }
+.bar { position: sticky; top: 0; z-index: 5; display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1.25rem; padding: .75rem 2.5rem; background: var(--deep); }
+.bar > div { display: flex; gap: .5rem; } .bar span { color: var(--soft); }
+select { font: inherit; font-size: 1.0625rem; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 4px; padding: .3rem .5rem; min-height: 2.5rem; max-width: 100%; }
+select:hover { border-color: var(--ink); }
+.run { overflow-x: clip; position: relative; display: grid; grid-template-columns: minmax(0, 1fr) auto; }
+.panel { position: sticky; top: 4.25rem; height: calc(100svh - 4.25rem); padding: 0 3rem 0 2.5rem; display: grid; align-content: center; }
+.stop { grid-area: 1 / 1; opacity: 0; visibility: hidden; transition: opacity .25s ease-out, visibility 0s .25s; align-self: center; }
+.stop.on { opacity: 1; visibility: visible; transition: opacity .3s ease-out; }
+h1 { font-size: clamp(2rem, 4vw, 3.5rem); line-height: 1.05; font-weight: 640; text-wrap: balance; max-width: 14ch; }
+h2 { font-size: clamp(1.75rem, 3.4vw, 3rem); line-height: 1.05; font-weight: 640; }
+.pair { display: grid; grid-template-columns: auto 1fr; gap: .25rem 1.25rem; margin: 1.5rem 0; align-items: baseline; max-width: 34rem; }
+.pair b { font-size: clamp(1.5rem, 2.8vw, 2.375rem); line-height: 1.15; font-weight: 700; white-space: nowrap; }
+.pair b.na { font-size: 1.25rem; font-weight: 560; } .pair span { color: var(--soft); }
+.diff { font-size: 1.25rem; line-height: 1.4; max-width: 34ch; font-weight: 560; } .help { margin-top: .9rem; color: var(--soft); max-width: 46ch; }
+.help a { color: var(--ink); }
+.track { position: relative; padding: 0 2.5rem 0 4.5rem; }
+.skis { position: relative; display: flex; gap: var(--gap); align-items: flex-start; }
+.one { position: relative; flex: none; } .one img { position: absolute; max-width: none; pointer-events: none; } .one svg { display: block; fill: #d9dbd5; } .one .spine { opacity: .45; }
+.end { position: absolute; left: 0; right: 0; top: 100%; padding-top: 1.25rem; font-size: 1.0625rem; line-height: 1.3; text-align: center; }
+.end b { display: block; font-size: 1.75rem; line-height: 1.1; } .end small { font-size: .875rem; color: var(--soft); display: block; margin-top: .4rem; }
+.ruler { position: absolute; left: -3.25rem; top: 0; width: 2.5rem; font-size: .875rem; color: var(--soft); }
+.ruler i { position: absolute; right: 0; font-style: normal; transform: translateY(-50%); padding-right: 1rem; white-space: nowrap; } .ruler i::after { content: ''; position: absolute; right: 0; top: 50%; width: .7rem; height: 1px; background: var(--soft); }
+.read { position: fixed; z-index: 0; height: 2px; background: var(--mark); right: 0; pointer-events: none; }
+.read output { position: absolute; left: 0; bottom: .3rem; font-weight: 700; color: var(--mark); background: var(--bg); padding-right: .4rem; font-size: 1.0625rem; white-space: nowrap; }
+.skis { z-index: 1; }
+nav { position: absolute; left: 2.5rem; bottom: 1.5rem; display: flex; flex-wrap: wrap; gap: .25rem 1.1rem; }
+nav button { font: inherit; font-size: 1rem; color: var(--soft); background: none; border: 0; border-bottom: 2px solid transparent; padding: .4rem 0; cursor: pointer; } nav button:hover { color: var(--ink); } nav button[aria-current] { color: var(--ink); border-color: var(--mark); }
+.sum { position: relative; z-index: 2; background: var(--ink); color: #1d2124; padding: 5rem 2.5rem; } .sum > * { max-width: 68rem; margin-inline: auto; } .sum h2 { margin-bottom: 2rem; }
+table { width: 100%; border-collapse: collapse; } th, td { text-align: left; vertical-align: top; padding: .9rem 1rem .9rem 0; border-bottom: 1px solid #c3c4bd; } small { display: block; font-size: .9375rem; } td:nth-child(2), td:nth-child(3) { width: 23%; } th:first-child { width: 14%; } .sources { margin-top: 1.25rem; } .sum a { color: inherit; }
+@media (max-width: 800px) {
+  .bar { padding: .5rem .875rem; gap: .4rem; } .bar span { display: none; } .bar > div { flex: 1 1 100%; min-width: 0; } .bar .pick-model { flex: 1; min-width: 0; }
+  .run { display: block; } .panel { position: fixed; inset: auto 0 0; top: auto; z-index: 4; height: 15.5rem; padding: .9rem 1rem 0; background: var(--deep); align-content: start; }
+  .run.done .panel, .run.done .read { visibility: hidden; } .run.done .stop { visibility: hidden; transition: none; }
+  .stop { align-self: start; } h1 { font-size: 1.625rem; max-width: none; } h2 { font-size: 1.375rem; } .pair { margin: .5rem 0; gap: 0 .75rem; } .pair b { font-size: 1.25rem; } .pair b.na { font-size: 1rem; } .pair span { font-size: .9375rem; } .diff { font-size: 1.0625rem; line-height: 1.3; max-width: none; } .help { display: none; } .stop.intro .help { display: block; margin-top: .5rem; }
+  nav { left: 1rem; right: 1rem; bottom: .4rem; justify-content: space-between; gap: 0; } nav button { font-size: .875rem; padding: .6rem 0; }
+  .track { padding: 0 .5rem 0 3rem; } .ruler { left: -2.6rem; } .end { font-size: .9375rem; } .end b { font-size: 1.375rem; }
+  .sum { padding: 3rem 1rem; } thead { display: none; } tr { display: block; padding: .9rem 0; border-bottom: 1px solid #c3c4bd; } th, td { display: block; width: auto !important; border: 0; padding: .1rem 0; } tbody th { font-size: 1.25rem; } td::before { content: attr(data-label) ' : '; } small { display: inline; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .stop, .stop.on { transition: none; } }
+</style>
+</head>
+<body>
+<header class="bar"><div data-pick="a"></div><span>et</span><div data-pick="b"></div></header>
+<main>
+  <div class="run">
+    <div class="panel"><div class="stops" style="display:contents"></div><nav aria-label="Aller à un endroit du ski"></nav></div>
+    <div class="track"><div class="skis"><div class="ruler" aria-hidden="true"></div><div class="one a"></div><div class="one b"></div></div></div>
+    <div class="read" aria-hidden="true"><output></output></div>
+  </div>
+  <section class="sum"><h2>Le bilan</h2><div class="table"></div></section>
+</main>
+<script src="data.js"></script>
+<script src="core.js"></script>
+<script>
+const { labels, help, fmt, num, compare, sentence, draw, caption, table, start } = CTS;
+const $ = (q) => document.querySelector(q);
+const order = ['tip', 'radius', 'waist', 'weight', 'tail', 'length'];
+const more = {
+  radius: ' En virage coupé, le modèle idéal dit qu’un rayon plus petit donne un virage plus court. La neige et le dérapage changent le résultat réel (<a href="https://eprints.whiterose.ac.uk/168379/1/carving.pdf">Komissarov, 2020</a>).',
+};
+let stops = [];
+let scale = 14;
+let line = 0;
+
+const update = () => {
+  const skis = $('.skis').getBoundingClientRect();
+  const cm = (line - skis.top) / scale;
+  let current = 'intro';
+  for (const stop of stops) if (cm >= stop.from) current = stop.key;
+  for (const el of document.querySelectorAll('.stop')) el.classList.toggle('on', el.dataset.key === current);
+  for (const el of document.querySelectorAll('nav button')) el.toggleAttribute('aria-current', el.dataset.key === current);
+  const total = skis.height / scale;
+  $('.read output').textContent = cm < 0 ? '' : `${Math.round(Math.min(cm, total))} cm`;
+  const run = $('.run').getBoundingClientRect();
+  $('.read').style.visibility = cm < 0 || cm > total ? 'hidden' : '';
+  $('.run').classList.toggle('done', run.bottom < innerHeight * 0.92);
+};
+
+start((a, b) => {
+  const small = innerWidth <= 800;
+  const width = document.documentElement.clientWidth;
+  const bar = $('.bar').offsetHeight;
+  const panel = small ? 248 : 0;
+  line = small ? bar + (innerHeight - bar - panel) * 0.5 : innerHeight * 0.46;
+  const gap = small ? 14 : 44;
+  scale = small ? (width - 56 - gap) / 57 : Math.min(14, (width * 0.56 - 112 - gap) / 57);
+  $('.skis').style.setProperty('--gap', `${gap}px`);
+  // The track starts so that the tips meet the reading line after a short scroll.
+  $('.track').style.paddingTop = `${line - bar + (small ? 30 : 60)}px`;
+  $('.track').style.paddingBottom = `${small ? 420 : innerHeight * 0.45}px`;
+  const views = {};
+  for (const [slot, me] of [['a', a], ['b', b]]) {
+    const view = draw(me, scale);
+    views[slot] = view;
+    const box = $(`.one.${slot}`);
+    box.style.width = `${Math.max(view.width, 25 * scale)}px`;
+    box.style.height = `${me.size * scale}px`;
+    const inner = view.photo ? view.html : `<div style="display:grid;justify-items:center">${view.html}</div>`;
+    box.innerHTML = `${inner}<p class="end"${view.height > me.size * scale ? ` style="top:${view.height}px"` : ''}>${me.ski.model}<b>${num(me.size)} cm</b><small>${caption(me)}</small></p>`;
+  }
+  $('.skis').style.height = `${Math.max(a.size, b.size) * scale}px`;
+  $('.ruler').innerHTML = Array.from({ length: Math.floor(Math.max(a.size, b.size) / 10) + 1 }, (_, i) => `<i style="top:${i * 10 * scale}px">${i * 10}</i>`).join('');
+  const mean = (key) => (views.a.at[key] + views.b.at[key]) / 2 / scale;
+  const at = { tip: mean('tip'), waist: mean('waist'), tail: mean('tail'), length: Math.min(a.size, b.size) - 2 };
+  at.radius = (at.tip + at.waist) / 2; at.weight = (at.waist + at.tail) / 2;
+  stops = order.map((key, i) => ({ key, at: at[key], from: i ? (at[order[i - 1]] + at[key]) / 2 : 0 }));
+
+  $('.stops').innerHTML = `<div class="stop intro" data-key="intro"><h1>Descends les deux skis, de la spatule au talon.</h1><p class="help">Ils sont à la même échelle. Fais défiler : chaque valeur apparaît à l’endroit du ski qu’elle décrit.</p></div>${order.map((key) => {
+    const { x, y } = compare(key, a, b);
+    const row = (me, fact) => `<b${fact.value === undefined ? ' class="na"' : ''}>${fact.value === undefined ? (fact.zones ? `${fact.zones.length} rayons` : 'non publié') : fmt(key, fact.value)}</b><span>${me.ski.brand} ${me.ski.model}${fact.basis ? `, ${fact.basis}` : ''}</span>`;
+    return `<section class="stop" data-key="${key}"><h2>${labels[key]}</h2><div class="pair">${row(a, x)}${row(b, y)}</div><p class="diff">${sentence(key, a, b)}</p><p class="help">${help[key]}${more[key] ?? ''}</p></section>`;
+  }).join('')}`;
+  $('nav').innerHTML = order.map((key) => `<button type="button" data-key="${key}">${labels[key]}</button>`).join('');
+  for (const button of document.querySelectorAll('nav button')) {
+    button.onclick = () => {
+      const stop = stops.find(({ key }) => key === button.dataset.key);
+      scrollTo({ top: scrollY + $('.skis').getBoundingClientRect().top + stop.at * scale - line });
+    };
+  }
+  const track = $('.track').getBoundingClientRect();
+  Object.assign($('.read').style, { top: `${line}px`, left: `${small ? 0 : track.left}px` });
+  $('.table').innerHTML = table(a, b);
+  update();
+});
+addEventListener('scroll', update, { passive: true });
+</script>
+</body>
+</html>

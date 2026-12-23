@@ -1,0 +1,74 @@
+{
+  "id": "line-chronic-101",
+  "brand": "Line",
+  "model": "Chronic 101",
+  "season": "2026-27",
+  "specs": {
+    "tipWidthMm": {
+      "origin": "manufacturer",
+      "value": 130,
+      "source": "https://lineskis.com/en-fr/p/chronic-101-skis-ln261772",
+      "retrievedOn": "2026-12-23"
+    },
+    "waistWidthMm": {
+      "origin": "manufacturer",
+      "value": 101,
+      "source": "https://lineskis.com/en-fr/p/chronic-101-skis-ln261772",
+      "retrievedOn": "2026-12-23"
+    },
+    "tailWidthMm": {
+      "origin": "manufacturer",
+      "value": 124,
+      "source": "https://lineskis.com/en-fr/p/chronic-101-skis-ln261772",
+      "retrievedOn": "2026-12-23"
+    },
+    "mountPoint": {
+      "origin": "manufacturer",
+      "value": {
+        "cm": -4,
+        "from": "true-center"
+      },
+      "source": "https://lineskis.com/en-fr/p/chronic-101-skis-ln261772",
+      "retrievedOn": "2026-12-23",
+      "note": "La page affiche « Stance Back from Center (mm) »."
+    }
+  },
+  "sizes": [
+    {
+      "lengthCm": 165,
+      "specs": {}
+    },
+    {
+      "lengthCm": 172,
+      "specs": {}
+    },
+    {
+      "lengthCm": 179,
+      "specs": {
+        "sidecutRadiusM": {
+          "origin": "manufacturer",
+          "value": 16.6,
+          "source": "https://lineskis.com/en-fr/p/chronic-101-skis-ln261772",
+          "retrievedOn": "2026-12-23",
+          "note": "Rayon moyen : la page affiche « Sidecut Radius Avg ». La ligne de cotes a cinq rayons, non publiés."
+        },
+        "sidecutRadiusKind": "average",
+        "weight": {
+          "origin": "manufacturer",
+          "value": {
+            "grams": 2042,
+            "per": "unspecified",
+            "binding": "unspecified"
+          },
+          "source": "https://lineskis.com/en-fr/p/chronic-101-skis-ln261772",
+          "retrievedOn": "2026-12-23",
+          "note": "La page affiche « Weight (g) » pour la seule taille 179, sans base."
+        }
+      }
+    },
+    {
+      "lengthCm": 186,
+      "specs": {}
+    }
+  ]
+}

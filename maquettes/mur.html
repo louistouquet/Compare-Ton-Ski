@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Le mur : comparer deux skis</title>
+<style>
+@font-face { font-family: Barlow; font-weight: 500; src: url(fonts/barlow-semi-condensed-latin-500-normal.woff2) format('woff2'); font-display: swap; }
+@font-face { font-family: Barlow; font-weight: 700; src: url(fonts/barlow-semi-condensed-latin-700-normal.woff2) format('woff2'); font-display: swap; }
+:root { --a: #4d2f9e; --b: #0c5447; --floor-a: #3a2180; --floor-b: #083f35; --ink: #fff; --soft: #e4e0f2; --paper: #f3f4f2; --text: #1d1b26; }
+* { box-sizing: border-box; margin: 0; }
+body { font: 500 1.0625rem/1.45 Barlow, 'Arial Narrow', sans-serif; color: var(--text); background: var(--paper); font-variant-numeric: tabular-nums; }
+.wall { position: relative; height: max(100svh, 620px); max-height: 1100px; color: var(--ink); overflow: hidden; display: grid; grid-template-columns: 1fr 1fr; background: linear-gradient(90deg, var(--a) 50%, var(--b) 50%); }
+.wall::after { content: ''; position: absolute; inset: auto 0 0; height: var(--floor); background: linear-gradient(90deg, var(--floor-a) 50%, var(--floor-b) 50%); z-index: 0; }
+.name { position: absolute; top: 0; padding: 1.25rem 2rem; z-index: 3; width: 50%; }
+.name.b { right: 0; text-align: right; }
+.pick-brand { font-size: clamp(1.125rem, 2.6vw, 2.5rem); font-weight: 700; line-height: 1.15; margin-right: .5rem; }
+.name select { font: inherit; color: inherit; background-color: transparent; border: 0; border-bottom: 2px solid rgb(255 255 255 / .45); border-radius: 0; padding: .1em 0; max-width: 100%; cursor: pointer; }
+.name select:hover { border-color: #fff; }
+.name option, .name optgroup { color: #1d1b26; background: #fff; }
+.pick-model { font-size: clamp(1.25rem, 2.6vw, 2.5rem) !important; font-weight: 700 !important; line-height: 1.15; field-sizing: content; }
+.pick-size { font-size: clamp(1.0625rem, 1.6vw, 1.5rem) !important; margin-left: 1rem; }
+.name.b .pick-model { text-align: right; }
+:focus-visible { outline: 3px solid #ffd84a; outline-offset: 3px; }
+.ski { position: absolute; bottom: var(--rest); z-index: 1; }
+.ski img { position: absolute; max-width: none; pointer-events: none; }
+.ski svg { display: block; fill: #fff; }
+.ski .spine { opacity: .5; }
+.ski.a { right: calc(50% + var(--gap)); } .ski.b { left: calc(50% + var(--gap)); }
+.fact { position: absolute; z-index: 2; width: var(--col); transform: translateY(-50%); }
+.fact.a { text-align: right; right: calc(100% + var(--lead)); } .fact.b { left: calc(100% + var(--lead)); }
+.fact::before { content: ''; position: absolute; top: 50%; height: 2px; width: calc(var(--lead) - .75rem); background: rgb(255 255 255 / .55); }
+.fact.a::before { left: calc(100% + .5rem); } .fact.b::before { right: calc(100% + .5rem); }
+.fact strong { display: block; font-size: clamp(1.375rem, 2.7vw, 2.75rem); line-height: 1; font-weight: 700; white-space: nowrap; }
+.fact span { display: block; font-size: clamp(.875rem, 1.2vw, 1.125rem); line-height: 1.2; color: var(--soft); }
+.fact em { white-space: nowrap; font-style: normal; font-weight: 700; color: #ffdf57; }
+.fact.quiet strong { font-size: clamp(1.0625rem, 1.6vw, 1.5rem); line-height: 1.1; white-space: normal; }
+.cap { position: absolute; bottom: .75rem; z-index: 3; width: 21rem; padding: 0 2rem; font-size: .875rem; line-height: 1.3; color: #fff; }
+.cap.b { right: 0; text-align: right; } 
+main { max-width: 68rem; margin: 0 auto; padding: 4.5rem 2rem 5rem; }
+h1, h2 { font-weight: 700; line-height: 1.1; text-wrap: balance; }
+h1 { font-size: clamp(1.75rem, 3.6vw, 3rem); max-width: 22ch; }
+.verdict { margin: 1.5rem 0 3.5rem; font-size: 1.25rem; line-height: 1.5; max-width: 60ch; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; vertical-align: top; padding: .9rem 1rem .9rem 0; border-bottom: 1px solid #c9ccc8; }
+td:nth-child(2), td:nth-child(3) { width: 22%; } th:first-child { width: 14%; }
+b { font-weight: 700; font-size: 1.25rem; } small { display: block; font-size: .9375rem; color: #55535f; }
+.sources { margin-top: 1.25rem; color: #55535f; } a { color: #4d2f9e; }
+dl { margin-top: 3.5rem; display: grid; grid-template-columns: 9rem 1fr; gap: .75rem 1.5rem; max-width: 60rem; }
+dt { font-weight: 700; } dd { max-width: 62ch; }
+@media (max-width: 700px) {
+  .wall { height: var(--height, 100svh); } .pick-brand { display: block; margin: 0; }
+  .name, .cap { padding-inline: .875rem; } .name { padding-top: .75rem; }
+  .pick-size { margin-left: 0; display: block; } .name.b .pick-size { margin-left: auto; }
+  .pick-model { width: 100%; field-sizing: fixed; }
+  .cap { width: 50%; font-size: .75rem; line-height: 1.25; }
+  .fact::before { width: calc(var(--lead) - .3rem); } .fact.a::before { left: calc(100% + .15rem); } .fact.b::before { right: calc(100% + .15rem); }
+  .fact.quiet strong { font-size: .9375rem; }
+  main { padding: 3rem 1.125rem 4rem; }
+  thead { display: none; } tr { display: block; padding: 1rem 0; border-bottom: 1px solid #c9ccc8; } th, td { display: block; width: auto !important; border: 0; padding: .15rem 0; }
+  tbody th { font-size: 1.25rem; } td::before { content: attr(data-label) ' : '; color: #55535f; }
+  small { display: inline; } dl { grid-template-columns: 1fr; gap: .25rem; } dd { margin-bottom: 1rem; }
+}
+</style>
+</head>
+<body>
+<section class="wall" aria-label="Les deux skis">
+  <div class="name a" data-pick="a" data-short></div>
+  <div class="name b" data-pick="b" data-short></div>
+  <div class="ski a"></div>
+  <div class="ski b"></div>
+  <p class="cap a"></p>
+  <p class="cap b"></p>
+</section>
+<main>
+  <h1>Comparer deux skis</h1>
+  <p class="verdict"></p>
+  <div class="table"></div>
+  <dl></dl>
+</main>
+<script src="data.js"></script>
+<script src="core.js"></script>
+<script>
+const { labels, help, keys, fmt, read, compare, draw, caption, table, start } = CTS;
+const $ = (q) => document.querySelector(q);
+const wall = $('.wall');
+$('dl').innerHTML = keys.map((key) => `<dt>${labels[key]}</dt><dd>${help[key]}</dd>`).join('');
+
+start((a, b) => {
+  const small = innerWidth <= 700;
+  const [W, H] = [wall.clientWidth, small ? innerHeight : wall.clientHeight];
+  const floor = small ? 104 : 84;
+  const rest = small ? 70 : 38;
+  const head = small ? 118 : 104;
+  const tallest = Math.max(a.size, b.size);
+  const gap = small ? 6 : Math.min(40, W * 0.022);
+  // Both skis share one scale; it gives way on narrow screens so the figures keep their room.
+  const scale = Math.min((H - head - rest) / tallest, (W / 2 - gap - (small ? 96 : 190)) / 28);
+  wall.style.setProperty('--floor', `${floor}px`);
+  wall.style.setProperty('--rest', `${rest}px`);
+  wall.style.setProperty('--height', `${head + rest + tallest * scale}px`);
+  wall.style.setProperty('--gap', `${gap}px`);
+  wall.style.setProperty('--lead', small ? '14px' : `${Math.min(72, W * 0.035)}px`);
+  wall.style.setProperty('--col', small ? '78px' : `${Math.min(230, W * 0.16)}px`);
+  for (const [slot, me, other] of [['a', a, b], ['b', b, a]]) {
+    const view = draw(me, scale);
+    const box = $(`.ski.${slot}`);
+    box.style.width = `${view.width}px`;
+    box.style.height = `${view.height}px`;
+    const y = { tip: view.at.tip, waist: view.at.waist, tail: view.at.tail };
+    y.radius = (y.tip + y.waist) / 2;
+    y.weight = (y.waist + y.tail) / 2;
+    box.innerHTML = view.html + ['tip', 'radius', 'waist', 'weight', 'tail'].map((key) => {
+      const fact = read(me.ski, me.size, key);
+      const result = compare(key, me, other);
+      const lead = result.ok && result.diff < 0 ? `<em>+${fmt(key, -result.diff)}</em>` : '';
+      const extra = key === 'weight' && fact.basis ? fact.basis : fact.value === undefined ? 'détail plus bas' : '';
+      const text = fact.value === undefined ? (fact.zones ? `${fact.zones.length} rayons` : 'non publié') : fmt(key, fact.value);
+      return `<p class="fact ${slot}${fact.value === undefined ? ' quiet' : ''}" style="top:${y[key]}px"><strong>${text}</strong><span>${labels[key].toLowerCase()} ${lead}</span>${extra ? `<span>${extra}</span>` : ''}</p>`;
+    }).join('');
+    $(`.cap.${slot}`).textContent = caption(me);
+  }
+  const blocked = keys.filter((key) => !compare(key, a, b).ok);
+  const open = keys.length - blocked.length;
+  $('h1').textContent = blocked.length ? `${open} grandeur${open > 1 ? 's' : ''} sur ${keys.length} se compare${open > 1 ? 'nt' : ''} vraiment` : 'Ici, tout se compare';
+  $('.verdict').textContent = blocked.length
+    ? `Sans différence calculée : ${blocked.map((key) => labels[key].toLowerCase()).join(', ')}. Les deux marques ne publient pas la même chose, et on préfère le dire plutôt que deviner.`
+    : 'Les deux skis sont pesés de la même façon, un seul ski sans fixation, et les autres valeurs sont publiées pour les deux tailles.';
+  $('.table').innerHTML = table(a, b);
+});
+</script>
+</body>
+</html>

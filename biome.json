@@ -15,6 +15,6 @@
     }
   },
   "files": {
-    "includes": ["**", "!**/*.md", "!dist"]
+    "includes": ["**", "!**/*.md", "!dist", "!maquettes/data.js"]
   }
 }
