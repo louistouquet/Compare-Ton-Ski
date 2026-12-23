@@ -16,7 +16,7 @@ L'historique Git montre qui a changé quel chiffre et quand, ce qui sert l'indé
 
 ## 4. Site statique (22 décembre 2026)
 
-Un projet financé par des dons doit coûter presque rien à héberger. Choix prévu : Astro, hébergé chez Cloudflare. Il sera installé avec la première page, pas avant.
+Un projet financé par des dons doit coûter presque rien à héberger. Choix prévu : Astro, hébergé chez Cloudflare. La première page utilise Vite seul : elle est unique, et Astro 7 demande un Node plus récent. Passage à Astro quand il y aura plusieurs pages.
 
 ## 5. Un modèle physique par étages (proposé, à confirmer par la recherche)
 
@@ -41,3 +41,11 @@ Tirée des guides Anthropic lus ce jour :
 Le guide Opus 5.6 précise que ses textes de prompt visent les applications qui appellent l'API et n'ont pas à être ajoutés à Claude Code. Ils ne sont donc pas recopiés ici.
 
 Aucun serveur MCP n'est imposé aux contributeurs : rien dans le projet n'en a besoin pour l'instant.
+
+## 7. Une inconnue est une fourchette, jamais un chiffre (23 décembre 2026)
+
+Rigidité, cambre, rocker et point de montage ne sont pas publiés. Le modèle tire des skis possibles dans des fourchettes et ne conclut que si l'écart dépasse 5 % et tient dans la grande majorité des tirages. Un second calcul, avec les mêmes inconnues pour les deux skis, dit si la conclusion vient des skis ou de nos hypothèses. À revoir dès qu'une paire est mesurée.
+
+## 8. Pas d'accroche, d'amortissement ni de note globale (23 décembre 2026)
+
+L'accroche dépend de la torsion, que le modèle ne calcule pas. L'amortissement n'est mesuré par personne pour ces skis. Une note globale mélangerait des grandeurs sans rapport. L'écran le dit au lieu de combler le vide.

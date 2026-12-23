@@ -69,6 +69,16 @@ export function drawSki(
   return draws;
 }
 
+/** The ski at the middle of every range: used to draw it, never to compare it. */
+export function typicalSki({ id, published, assumed }: Pilot): SkiProfile {
+  const middle = Object.fromEntries(
+    unknowns(assumed).map((name) => [name, (assumed[name].low + assumed[name].high) / 2]),
+  ) as Record<keyof Assumed, number>;
+  const ski = buildSki({ ...published, ...middle });
+  if (!ski) throw new Error(`${id}: the middle of the ranges does not give a possible ski.`);
+  return ski;
+}
+
 /** Same ranges for both skis, except mass, which rests on a published figure. */
 function neutral(own: Assumed, other: Assumed): Assumed {
   return Object.fromEntries(

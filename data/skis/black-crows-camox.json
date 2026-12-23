@@ -3,19 +3,6 @@
   "brand": "Black Crows",
   "model": "Camox",
   "specs": {
-    "waistWidthMm": {
-      "origin": "manufacturer",
-      "value": 97,
-      "source": "https://www.black-crows.com/fr/products/102365",
-      "retrievedOn": "2026-12-22"
-    },
-    "sidecutRadiusM": {
-      "origin": "manufacturer",
-      "value": 18,
-      "source": "https://www.black-crows.com/fr/products/102365",
-      "retrievedOn": "2026-12-22",
-      "note": "La page ne dit pas à quelle taille correspond ce rayon."
-    },
     "weight": {
       "origin": "manufacturer",
       "value": {
@@ -41,19 +28,135 @@
   "sizes": [
     {
       "lengthCm": 169.1,
-      "specs": {}
+      "specs": {
+        "tipWidthMm": {
+          "origin": "manufacturer",
+          "value": 131,
+          "source": "https://www.black-crows.com/fr/products/102365",
+          "retrievedOn": "2026-12-23",
+          "note": "Tableau « guide des tailles » de la page."
+        },
+        "waistWidthMm": {
+          "origin": "manufacturer",
+          "value": 97,
+          "source": "https://www.black-crows.com/fr/products/102365",
+          "retrievedOn": "2026-12-23",
+          "note": "Tableau « guide des tailles » de la page."
+        },
+        "tailWidthMm": {
+          "origin": "manufacturer",
+          "value": 118,
+          "source": "https://www.black-crows.com/fr/products/102365",
+          "retrievedOn": "2026-12-23",
+          "note": "Tableau « guide des tailles » de la page."
+        },
+        "sidecutRadiusM": {
+          "origin": "manufacturer",
+          "value": 18,
+          "source": "https://www.black-crows.com/fr/products/102365",
+          "retrievedOn": "2026-12-23",
+          "note": "Tableau « guide des tailles » de la page."
+        }
+      }
     },
     {
       "lengthCm": 175.2,
-      "specs": {}
+      "specs": {
+        "tipWidthMm": {
+          "origin": "manufacturer",
+          "value": 133,
+          "source": "https://www.black-crows.com/fr/products/102365",
+          "retrievedOn": "2026-12-23",
+          "note": "Tableau « guide des tailles » de la page."
+        },
+        "waistWidthMm": {
+          "origin": "manufacturer",
+          "value": 97,
+          "source": "https://www.black-crows.com/fr/products/102365",
+          "retrievedOn": "2026-12-23",
+          "note": "Tableau « guide des tailles » de la page."
+        },
+        "tailWidthMm": {
+          "origin": "manufacturer",
+          "value": 120,
+          "source": "https://www.black-crows.com/fr/products/102365",
+          "retrievedOn": "2026-12-23",
+          "note": "Tableau « guide des tailles » de la page."
+        },
+        "sidecutRadiusM": {
+          "origin": "manufacturer",
+          "value": 18,
+          "source": "https://www.black-crows.com/fr/products/102365",
+          "retrievedOn": "2026-12-23",
+          "note": "Tableau « guide des tailles » de la page."
+        }
+      }
     },
     {
       "lengthCm": 182.1,
-      "specs": {}
+      "specs": {
+        "tipWidthMm": {
+          "origin": "manufacturer",
+          "value": 136,
+          "source": "https://www.black-crows.com/fr/products/102365",
+          "retrievedOn": "2026-12-23",
+          "note": "Tableau « guide des tailles » de la page."
+        },
+        "waistWidthMm": {
+          "origin": "manufacturer",
+          "value": 97,
+          "source": "https://www.black-crows.com/fr/products/102365",
+          "retrievedOn": "2026-12-23",
+          "note": "Tableau « guide des tailles » de la page."
+        },
+        "tailWidthMm": {
+          "origin": "manufacturer",
+          "value": 122,
+          "source": "https://www.black-crows.com/fr/products/102365",
+          "retrievedOn": "2026-12-23",
+          "note": "Tableau « guide des tailles » de la page."
+        },
+        "sidecutRadiusM": {
+          "origin": "manufacturer",
+          "value": 18,
+          "source": "https://www.black-crows.com/fr/products/102365",
+          "retrievedOn": "2026-12-23",
+          "note": "Tableau « guide des tailles » de la page."
+        }
+      }
     },
     {
       "lengthCm": 188.3,
-      "specs": {}
+      "specs": {
+        "tipWidthMm": {
+          "origin": "manufacturer",
+          "value": 138,
+          "source": "https://www.black-crows.com/fr/products/102365",
+          "retrievedOn": "2026-12-23",
+          "note": "Tableau « guide des tailles » de la page."
+        },
+        "waistWidthMm": {
+          "origin": "manufacturer",
+          "value": 97,
+          "source": "https://www.black-crows.com/fr/products/102365",
+          "retrievedOn": "2026-12-23",
+          "note": "Tableau « guide des tailles » de la page."
+        },
+        "tailWidthMm": {
+          "origin": "manufacturer",
+          "value": 125,
+          "source": "https://www.black-crows.com/fr/products/102365",
+          "retrievedOn": "2026-12-23",
+          "note": "Tableau « guide des tailles » de la page."
+        },
+        "sidecutRadiusM": {
+          "origin": "manufacturer",
+          "value": 18,
+          "source": "https://www.black-crows.com/fr/products/102365",
+          "retrievedOn": "2026-12-23",
+          "note": "Tableau « guide des tailles » de la page."
+        }
+      }
     }
   ]
 }
