@@ -20,7 +20,7 @@ Le projet est raté si on ne parvient pas à comparer deux skis et à comprendre
 | Sujet | Décision |
 | --- | --- |
 | Premier développement | Deux skis seulement ; la grande base vient plus tard |
-| Ski de référence | Nordica Unleashed 98 (vers 2022, autour de 160 cm), bien connu de la personne qui pilote : il sert à juger le réalisme |
+| Ski de référence | Nordica Unleashed 98 femme (vers 2023), bien connu de la personne qui pilote : il sert à juger le réalisme. Les chiffres viennent d’une fiche en ligne complète, pas de la paire elle-même |
 | Pratiques | Toutes, en commençant par le freeride, où le résultat peut être jugé par un très bon skieur |
 | Marques | Au moins les quinze plus vendues, dont Nordica, Salomon, Völkl et Armada, plus Down et la marque de Candide Thovex |
 | Données | Site officiel d'abord ; croiser plusieurs sites est accepté |
