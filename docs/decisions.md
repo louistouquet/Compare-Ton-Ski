@@ -16,15 +16,13 @@ L'historique Git montre qui a changé quel chiffre et quand, ce qui sert l'indé
 
 ## 4. Site statique (22 décembre 2026)
 
-Un projet financé par des dons doit coûter presque rien à héberger. Choix prévu : Astro, hébergé chez Cloudflare. La première page utilise Vite seul : elle est unique, et Astro 7 demande un Node plus récent. Passage à Astro quand il y aura plusieurs pages.
+Un projet financé par des dons doit coûter presque rien à héberger. Choix prévu : Astro, hébergé chez Cloudflare. Astro 7 demande Node 22.23 au moins.
 
-## 5. Un modèle physique par étages (proposé, à confirmer par la recherche)
+## 5. Le simulateur physique est mis de côté (23 décembre 2026)
 
-1. **Géométrie et équilibre** : surface portante, longueur de carre, rayon selon l'angle, leviers autour du pied, effet du recul de montage.
-2. **Poutre sur neige** : le ski fléchit et se tord, la fixation rigidifie une zone, la neige résiste. Donne la répartition de pression et le rayon réel.
-3. **Mouvement** : inertie en rotation, vibrations, réception de saut.
+Un moteur de flexion du ski sur la neige a été écrit et relu. Le calcul est juste, mais il a besoin de la rigidité, du cambre et du rocker chiffrés, que presque aucune marque ne publie. Avec des fourchettes à la place, la plupart des conclusions dépendaient de nos hypothèses. Aucune base ouverte de rigidités mesurées n'a été trouvée.
 
-Chaque étage est utile seul et n'est publié qu'une fois validé. Un simulateur complet dès le départ serait plus spectaculaire, mais impossible à vérifier.
+Le code, ses corrections et l'ancienne page sont sur la branche `moteur-physique` (trois tests y échouent encore). Il redevient utile pour un ski dont la rigidité est mesurée, ou si SoothSki, qui les mesure, donne son accord.
 
 ## 6. Méthode de travail avec Claude Code (22 décembre 2026)
 
@@ -42,10 +40,24 @@ Le guide Opus 5.6 précise que ses textes de prompt visent les applications qui 
 
 Aucun serveur MCP n'est imposé aux contributeurs : rien dans le projet n'en a besoin pour l'instant.
 
-## 7. Une inconnue est une fourchette, jamais un chiffre (23 décembre 2026)
+## 7. Seulement des comparaisons fiables (23 décembre 2026)
 
-Rigidité, cambre, rocker et point de montage ne sont pas publiés. Le modèle tire des skis possibles dans des fourchettes et ne conclut que si l'écart dépasse 5 % et tient dans la grande majorité des tirages. Un second calcul, avec les mêmes inconnues pour les deux skis, dit si la conclusion vient des skis ou de nos hypothèses. À revoir dès qu'une paire est mesurée.
+Décision de la personne qui guide le projet : si une information manque, on réduit ce qu'on compare au lieu de la supposer.
 
-## 8. Pas d'accroche, d'amortissement ni de note globale (23 décembre 2026)
+| Grandeur                              | Comparer ? | Condition                                                                                   |
+| ------------------------------------- | ---------- | ------------------------------------------------------------------------------------------- |
+| Longueur, patin                       | oui        | Publiés par toutes les marques lues, sauf Head et Fischer, non lues                           |
+| Spatule, talon                        | oui        | Donnés pour la taille choisie, sinon le dire                                                  |
+| Rayon                                 | oui        | Même sorte de rayon des deux côtés : un rayon unique ne se compare pas à quatre rayons de zone |
+| Poids                                 | parfois    | Même base connue des deux côtés : par ski ou par paire, avec ou sans fixation                  |
+| Matériaux, type de rocker, montage    | en mots    | Ce que la marque publie, sans en déduire un comportement chiffré                               |
+| Rigidité, torsion, accroche, amorti   | non        | Pas de donnée comparable ; l'écran le dit                                                     |
+| Note globale                          | non        | Mélangerait des grandeurs sans rapport                                                        |
 
-L'accroche dépend de la torsion, que le modèle ne calcule pas. L'amortissement n'est mesuré par personne pour ces skis. Une note globale mélangerait des grandeurs sans rapport. L'écran le dit au lieu de combler le vide.
+Le poids est la donnée à débloquer en premier. Dans la meilleure étude disponible, il explique à lui seul plus de 68 % des différences de classement en amorti ([Audet et al. 2025](https://d-nb.info/1378200616/34)). Or les libellés des marques empêchent souvent de le comparer, y compris entre nos deux skis pilotes.
+
+## 8. Refaire le design de zéro, avec de vrais skis (23 décembre 2026)
+
+La première page n'a pas plu du tout. Elle ne sert pas de point de départ. La personne veut voir les vrais skis : leur image ou leur décor.
+
+Les photos et décors des marques sont protégés. Pour chaque marque, chercher dans l'ordre : un espace presse dont les conditions autorisent cet usage, une photo sous licence libre, un accord écrit, une photo prise par nous. Enregistrer l'origine et les conditions de chaque image comme pour un chiffre. Sans droit clair, ne pas publier l'image et proposer un lien vers la fiche officielle.

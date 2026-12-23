@@ -8,9 +8,7 @@
     "exactOptionalPropertyTypes": true,
     "noEmit": true,
     "skipLibCheck": true,
-    "types": ["node", "vite/client"],
-    "resolveJsonModule": true,
-    "lib": ["es2023", "dom", "dom.iterable"]
+    "types": ["node"]
   },
   "include": ["src", "tests"]
 }

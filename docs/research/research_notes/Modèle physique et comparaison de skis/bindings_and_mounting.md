@@ -284,7 +284,6 @@ Cellule « — » : la page ouverte ne donne pas l'information. Relevé du 2026-
 - Strive 14 GW : 980 g l'unité, 5-14, 47 mm d'élasticité annoncés — [Salomon, 403](https://www.salomon.com/en-gb/product/strive-14-gripwalk-li3307/L41775000%2B)
 - Strive 14 GW : 1002 g la fixation — [Atomic, 429](https://www.atomic.com/en-us/shop/product/strive-14-gw-ad5002212.html). Écart avec Salomon pour un modèle de même nom
 - Shift² 13 MN : 920 g la fixation, réglage 30 mm — [Atomic, 429](https://www.atomic.com/en-us/shop/product/shift-13-mn-ad0434.html)
-- Raider 13 Evo : plage 5-13, environ 370 g selon des revendeurs, 450 g pour une version avec frein — [Sport Conrad](https://www.sport-conrad.com/en/products/atk-raider-13-evo-incl.-stoppers-alpine-touring-bindings/72602987-097)
 
 **Hauteurs pointe / talon rassemblées par SkiTalk** [communauté, méthode non précisée]
 

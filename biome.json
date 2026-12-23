@@ -16,12 +16,5 @@
   },
   "files": {
     "includes": ["**", "!**/*.md", "!dist"]
-  },
-  "linter": {
-    "rules": {
-      "style": {
-        "noDescendingSpecificity": "off"
-      }
-    }
   }
 }

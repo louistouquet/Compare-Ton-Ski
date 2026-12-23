@@ -30,9 +30,15 @@ Le projet est raté si on ne parvient pas à comparer deux skis et à comprendre
 | Prix                  | Suivi quotidien des sites, historique, prix moyen, codes promo, selon le lieu d'habitation. **Aucune affiliation**                                                                         |
 | Design                | Innovant et très travaillé, jamais générique                                                                                                                                               |
 
+## Précisions reçues le 23 décembre 2026
+
+- Sans les informations nécessaires sur chaque ski, réduire le projet aux seules comparaisons fiables.
+- Le premier design ne plaît pas du tout : en imaginer un meilleur.
+- Essayer d'obtenir les images ou le décor des vrais skis.
+
 ## Hypothèses à confirmer
 
-1. Des rigidités estimées ou mesurées par des indépendants sont acceptées quand la marque ne publie rien, toujours signalées avec leur marge d'erreur. _Déduit de la demande de « physique réelle » et de « fiabilité élevée »._
+1. Des mesures faites par des indépendants sont acceptées quand la marque ne publie rien, avec leur source. Les estimations ne servent plus à comparer.
 2. France et français d'abord, code prêt pour d'autres langues.
 3. Autant conçu pour le téléphone que pour l'ordinateur.
 4. Une marque peut corriger sa fiche avec une source publique, mais ne prête ni n'offre rien.
