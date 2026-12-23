@@ -1,0 +1,248 @@
+{
+  "id": "nordica-unleashed-98",
+  "brand": "Nordica",
+  "model": "Unleashed 98",
+  "specs": {},
+  "sizes": [
+    {
+      "lengthCm": 156,
+      "specs": {
+        "tipWidthMm": {
+          "origin": "manufacturer",
+          "value": 129,
+          "source": "https://www.nordica.com/republika-bulgariya/en/collection/men/skis/unleashed/unleashed-98-2",
+          "retrievedOn": "2026-12-23"
+        },
+        "waistWidthMm": {
+          "origin": "manufacturer",
+          "value": 98,
+          "source": "https://www.nordica.com/republika-bulgariya/en/collection/men/skis/unleashed/unleashed-98-2",
+          "retrievedOn": "2026-12-23"
+        },
+        "tailWidthMm": {
+          "origin": "manufacturer",
+          "value": 118,
+          "source": "https://www.nordica.com/republika-bulgariya/en/collection/men/skis/unleashed/unleashed-98-2",
+          "retrievedOn": "2026-12-23"
+        },
+        "sidecutRadiusM": {
+          "origin": "manufacturer",
+          "value": 15.5,
+          "source": "https://www.nordica.com/republika-bulgariya/en/collection/men/skis/unleashed/unleashed-98-2",
+          "retrievedOn": "2026-12-23"
+        },
+        "weight": {
+          "origin": "manufacturer",
+          "value": {
+            "grams": 3160,
+            "per": "pair",
+            "binding": "unspecified"
+          },
+          "source": "https://www.nordica.com/republika-bulgariya/en/collection/men/skis/unleashed/unleashed-98-2",
+          "retrievedOn": "2026-12-23",
+          "note": "La page affiche « Weight per pair » sans mentionner de fixation."
+        }
+      }
+    },
+    {
+      "lengthCm": 162,
+      "specs": {
+        "tipWidthMm": {
+          "origin": "manufacturer",
+          "value": 130,
+          "source": "https://www.nordica.com/republika-bulgariya/en/collection/men/skis/unleashed/unleashed-98-2",
+          "retrievedOn": "2026-12-23"
+        },
+        "waistWidthMm": {
+          "origin": "manufacturer",
+          "value": 98,
+          "source": "https://www.nordica.com/republika-bulgariya/en/collection/men/skis/unleashed/unleashed-98-2",
+          "retrievedOn": "2026-12-23"
+        },
+        "tailWidthMm": {
+          "origin": "manufacturer",
+          "value": 119,
+          "source": "https://www.nordica.com/republika-bulgariya/en/collection/men/skis/unleashed/unleashed-98-2",
+          "retrievedOn": "2026-12-23"
+        },
+        "sidecutRadiusM": {
+          "origin": "manufacturer",
+          "value": 16,
+          "source": "https://www.nordica.com/republika-bulgariya/en/collection/men/skis/unleashed/unleashed-98-2",
+          "retrievedOn": "2026-12-23"
+        },
+        "weight": {
+          "origin": "manufacturer",
+          "value": {
+            "grams": 3240,
+            "per": "pair",
+            "binding": "unspecified"
+          },
+          "source": "https://www.nordica.com/republika-bulgariya/en/collection/men/skis/unleashed/unleashed-98-2",
+          "retrievedOn": "2026-12-23",
+          "note": "La page affiche « Weight per pair » sans mentionner de fixation."
+        }
+      }
+    },
+    {
+      "lengthCm": 168,
+      "specs": {
+        "tipWidthMm": {
+          "origin": "manufacturer",
+          "value": 131,
+          "source": "https://www.nordica.com/republika-bulgariya/en/collection/men/skis/unleashed/unleashed-98-2",
+          "retrievedOn": "2026-12-23"
+        },
+        "waistWidthMm": {
+          "origin": "manufacturer",
+          "value": 98,
+          "source": "https://www.nordica.com/republika-bulgariya/en/collection/men/skis/unleashed/unleashed-98-2",
+          "retrievedOn": "2026-12-23"
+        },
+        "tailWidthMm": {
+          "origin": "manufacturer",
+          "value": 120,
+          "source": "https://www.nordica.com/republika-bulgariya/en/collection/men/skis/unleashed/unleashed-98-2",
+          "retrievedOn": "2026-12-23"
+        },
+        "sidecutRadiusM": {
+          "origin": "manufacturer",
+          "value": 16.5,
+          "source": "https://www.nordica.com/republika-bulgariya/en/collection/men/skis/unleashed/unleashed-98-2",
+          "retrievedOn": "2026-12-23"
+        },
+        "weight": {
+          "origin": "manufacturer",
+          "value": {
+            "grams": 3400,
+            "per": "pair",
+            "binding": "unspecified"
+          },
+          "source": "https://www.nordica.com/republika-bulgariya/en/collection/men/skis/unleashed/unleashed-98-2",
+          "retrievedOn": "2026-12-23",
+          "note": "La page affiche « Weight per pair » sans mentionner de fixation."
+        }
+      }
+    },
+    {
+      "lengthCm": 174,
+      "specs": {
+        "tipWidthMm": {
+          "origin": "manufacturer",
+          "value": 132,
+          "source": "https://www.nordica.com/republika-bulgariya/en/collection/men/skis/unleashed/unleashed-98-2",
+          "retrievedOn": "2026-12-23"
+        },
+        "waistWidthMm": {
+          "origin": "manufacturer",
+          "value": 98,
+          "source": "https://www.nordica.com/republika-bulgariya/en/collection/men/skis/unleashed/unleashed-98-2",
+          "retrievedOn": "2026-12-23"
+        },
+        "tailWidthMm": {
+          "origin": "manufacturer",
+          "value": 121,
+          "source": "https://www.nordica.com/republika-bulgariya/en/collection/men/skis/unleashed/unleashed-98-2",
+          "retrievedOn": "2026-12-23"
+        },
+        "sidecutRadiusM": {
+          "origin": "manufacturer",
+          "value": 17,
+          "source": "https://www.nordica.com/republika-bulgariya/en/collection/men/skis/unleashed/unleashed-98-2",
+          "retrievedOn": "2026-12-23"
+        },
+        "weight": {
+          "origin": "manufacturer",
+          "value": {
+            "grams": 3600,
+            "per": "pair",
+            "binding": "unspecified"
+          },
+          "source": "https://www.nordica.com/republika-bulgariya/en/collection/men/skis/unleashed/unleashed-98-2",
+          "retrievedOn": "2026-12-23",
+          "note": "La page affiche « Weight per pair » sans mentionner de fixation."
+        }
+      }
+    },
+    {
+      "lengthCm": 180,
+      "specs": {
+        "tipWidthMm": {
+          "origin": "manufacturer",
+          "value": 133,
+          "source": "https://www.nordica.com/republika-bulgariya/en/collection/men/skis/unleashed/unleashed-98-2",
+          "retrievedOn": "2026-12-23"
+        },
+        "waistWidthMm": {
+          "origin": "manufacturer",
+          "value": 98,
+          "source": "https://www.nordica.com/republika-bulgariya/en/collection/men/skis/unleashed/unleashed-98-2",
+          "retrievedOn": "2026-12-23"
+        },
+        "tailWidthMm": {
+          "origin": "manufacturer",
+          "value": 122,
+          "source": "https://www.nordica.com/republika-bulgariya/en/collection/men/skis/unleashed/unleashed-98-2",
+          "retrievedOn": "2026-12-23"
+        },
+        "sidecutRadiusM": {
+          "origin": "manufacturer",
+          "value": 18,
+          "source": "https://www.nordica.com/republika-bulgariya/en/collection/men/skis/unleashed/unleashed-98-2",
+          "retrievedOn": "2026-12-23"
+        },
+        "weight": {
+          "origin": "manufacturer",
+          "value": {
+            "grams": 3740,
+            "per": "pair",
+            "binding": "unspecified"
+          },
+          "source": "https://www.nordica.com/republika-bulgariya/en/collection/men/skis/unleashed/unleashed-98-2",
+          "retrievedOn": "2026-12-23",
+          "note": "La page affiche « Weight per pair » sans mentionner de fixation."
+        }
+      }
+    },
+    {
+      "lengthCm": 186,
+      "specs": {
+        "tipWidthMm": {
+          "origin": "manufacturer",
+          "value": 134,
+          "source": "https://www.nordica.com/republika-bulgariya/en/collection/men/skis/unleashed/unleashed-98-2",
+          "retrievedOn": "2026-12-23"
+        },
+        "waistWidthMm": {
+          "origin": "manufacturer",
+          "value": 98,
+          "source": "https://www.nordica.com/republika-bulgariya/en/collection/men/skis/unleashed/unleashed-98-2",
+          "retrievedOn": "2026-12-23"
+        },
+        "tailWidthMm": {
+          "origin": "manufacturer",
+          "value": 123,
+          "source": "https://www.nordica.com/republika-bulgariya/en/collection/men/skis/unleashed/unleashed-98-2",
+          "retrievedOn": "2026-12-23"
+        },
+        "sidecutRadiusM": {
+          "origin": "manufacturer",
+          "value": 19,
+          "source": "https://www.nordica.com/republika-bulgariya/en/collection/men/skis/unleashed/unleashed-98-2",
+          "retrievedOn": "2026-12-23"
+        },
+        "weight": {
+          "origin": "manufacturer",
+          "value": {
+            "grams": 4080,
+            "per": "pair",
+            "binding": "unspecified"
+          },
+          "source": "https://www.nordica.com/republika-bulgariya/en/collection/men/skis/unleashed/unleashed-98-2",
+          "retrievedOn": "2026-12-23",
+          "note": "La page affiche « Weight per pair » sans mentionner de fixation."
+        }
+      }
+    }
+  ]
+}

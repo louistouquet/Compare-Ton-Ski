@@ -49,6 +49,10 @@ const skiSpecs = z.strictObject({
   waistWidthMm: fact(positive).optional(),
   tailWidthMm: fact(positive).optional(),
   sidecutRadiusM: fact(positive).optional(),
+  /** For skis whose brand publishes one radius per zone. */
+  sidecutRadiiM: fact(
+    z.strictObject({ tip: positive, front: positive, centre: positive, tail: positive }),
+  ).optional(),
   weight: fact(skiWeight).optional(),
   /** Negative is towards the tail. */
   mountPoint: fact(

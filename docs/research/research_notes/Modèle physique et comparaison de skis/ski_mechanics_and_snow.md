@@ -4,34 +4,35 @@ Notes de recherche, 22 décembre 2026. But : écrire puis tester un modèle quas
 
 **Niveaux de lecture**
 
-| Code | Sens |
-|---|---|
-| LU | texte intégral ouvert |
-| FIG | valeur lue à l'oeil sur une figure, à environ ±5 % de l'échelle |
-| RÉS | résumé ou notice seulement, article non lu |
-| EXT | extrait d'un résultat de recherche seulement, page non ouverte |
-| NOUS | dérivation ou calcul fait pour ces notes, à relire avant usage |
+| Code | Sens                                                            |
+| ---- | --------------------------------------------------------------- |
+| LU   | texte intégral ouvert                                           |
+| FIG  | valeur lue à l'oeil sur une figure, à environ ±5 % de l'échelle |
+| RÉS  | résumé ou notice seulement, article non lu                      |
+| EXT  | extrait d'un résultat de recherche seulement, page non ouverte  |
+| NOUS | dérivation ou calcul fait pour ces notes, à relire avant usage  |
 
 Sans code, une ligne de « Cited Findings » vaut LU.
 
 **Notations**
 
-| Symbole | Sens | Unité |
-|---|---|---|
-| s | abscisse le long du ski | m |
-| EI(s), GJ(s) | rigidité de flexion, de torsion | N·m² |
-| θ | angle de carre, entre la semelle et la surface de la neige | rad |
-| g(s) | retrait de la carre par rapport à la corde qui joint les points de contact (0 aux extrémités, SC au patin) | m |
-| c(s) | cambre du ski libre, positif vers le haut | m |
-| w(s) | flèche normale à la semelle, positive vers la neige | m |
-| e(s) | enfoncement de la carre, normal à la surface de la neige | m |
-| H_V | dureté volumique de la neige (1 N/mm³ = 1e9 N/m³) | N/m³ |
-| S_f | contrainte de cisaillement à la rupture (1 N/mm² = 1e6 Pa) | Pa |
-| R_sc, C | rayon de ligne de cotes, longueur de contact | m |
+| Symbole      | Sens                                                                                                       | Unité |
+| ------------ | ---------------------------------------------------------------------------------------------------------- | ----- |
+| s            | abscisse le long du ski                                                                                    | m     |
+| EI(s), GJ(s) | rigidité de flexion, de torsion                                                                            | N·m²  |
+| θ            | angle de carre, entre la semelle et la surface de la neige                                                 | rad   |
+| g(s)         | retrait de la carre par rapport à la corde qui joint les points de contact (0 aux extrémités, SC au patin) | m     |
+| c(s)         | cambre du ski libre, positif vers le haut                                                                  | m     |
+| w(s)         | flèche normale à la semelle, positive vers la neige                                                        | m     |
+| e(s)         | enfoncement de la carre, normal à la surface de la neige                                                   | m     |
+| H_V          | dureté volumique de la neige (1 N/mm³ = 1e9 N/m³)                                                          | N/m³  |
+| S_f          | contrainte de cisaillement à la rupture (1 N/mm² = 1e6 Pa)                                                 | Pa    |
+| R_sc, C      | rayon de ligne de cotes, longueur de contact                                                               | m     |
 
 ## 1. Quelles équations gouvernent un ski modélisé comme une poutre sur la carre ?
 
 ### Takeaway
+
 Une poutre d'Euler-Bernoulli à EI(s) variable, posée sur une neige qui résiste en proportion du volume déplacé, suffit pour calculer pression, enfoncement et rayon. C'est la base commune des modèles publiés. La neige ne rebondit presque pas : l'arrière du ski roule dans la trace de l'avant, et ignorer cette mémoire fausse le rayon. La torsion compte peu pour la répartition de pression, mais nettement pour l'accroche sur glace.
 
 ### Cited Findings
@@ -80,6 +81,7 @@ Une version continue de la rampe hypoplastique serait q = q_charge·(r − 0,90)
 **Choix numériques (NOUS)** : éléments d'Hermite à 2 noeuds, 60 à 100 éléments, Newton avec recherche linéaire, montée progressive de la charge. Commencer sans mémoire de trace, puis l'ajouter par balayage avant vers arrière. GJ reste hors du calcul de pression de la première version, mais sert à l'accroche sur neige dure.
 
 ### Gaps
+
 - Textes intégraux non accessibles : Heinrich 2010, Federolf 2010, Lind et Sanders, Hirano et Tada. Sahashi et Ichino n'est connu que par citation.
 - Aucune formulation ouverte ne donne à la fois les équations couplées flexion-torsion sur la carre et un jeu de données complet.
 - Le modèle est quasi statique : ni chocs, ni vibrations, ni changement de carre.
@@ -87,6 +89,7 @@ Une version continue de la rampe hypoplastique serait q = q_charge·(r − 0,90)
 ## 2. Que vaut le rayon en virage coupé, et jusqu'où la formule tient-elle ?
 
 ### Takeaway
+
 R = R_sc·cosθ est la limite idéale : neige dure, ski entièrement en contact, aucun dérapage. L'enfoncement réduit ce rayon géométrique (correction de Howe), alors que la trace et le dérapage agrandissent le rayon réel. Sur neige, la formule n'est utilisable qu'au-dessus d'environ 45° de carre et avec peu de dérapage. En dessous, l'écart mesuré atteint des dizaines de mètres.
 
 ### Cited Findings
@@ -101,10 +104,10 @@ R = R_sc·cosθ est la limite idéale : neige dure, ski entièrement en contact,
 **Mesure sur neige dure** : 24 virages de slalom, 6 skieurs de l'équipe de Norvège, pente 19°, skis de 14 m de rayon, angle d'attaque sous 5°. Écart quadratique moyen entre rayon mesuré et R_sc·cosθ : [Reid et al. 2020](https://www.frontiersin.org/articles/10.3389/fspor.2020.00025/full)
 
 | Angle de carre | Portes à 10 m | Portes à 13 m |
-|---|---|---|
-| tous | 27,2 m | 44,5 m |
-| < 45° | 42,0 m | 71,5 m |
-| > 45° | 2,5 m | 6,4 m |
+| -------------- | ------------- | ------------- |
+| tous           | 27,2 m        | 44,5 m        |
+| < 45°          | 42,0 m        | 71,5 m        |
+| > 45°          | 2,5 m         | 6,4 m         |
 
 - Rayons minimaux mesurés 3,96 ± 0,23 m et 4,94 ± 0,59 m. Angle maximal 65,7 ± 1,7° (10 m) ; pour 13 m, le résumé donne 71,0° et le texte 70,2°. [Reid et al. 2020](https://www.frontiersin.org/articles/10.3389/fspor.2020.00025/full)
 - **Conflit** : selon Federolf, la formule de Howe convient sous 40° et sous-estime le rayon au-dessus. Reid observe l'inverse. [Reid et al. 2020](https://www.frontiersin.org/articles/10.3389/fspor.2020.00025/full)
@@ -116,22 +119,24 @@ R = R_sc·cosθ est la limite idéale : neige dure, ski entièrement en contact,
 - NOUS. Si e est mesuré normalement à la neige, la flèche dans le plan de la neige vaut SC/cosθ + e·tanθ. Elle coïncide avec Howe si D_P est mesuré perpendiculairement à la semelle (D_P = e/cosθ). **Convention à fixer dans le code** : confondre les deux change le rayon.
 - NOUS. Exemple C = 1,40 m, R_sc = 18 m (SC = 13,6 mm), formule de Howe avec D_P perpendiculaire à la semelle :
 
-| θ | R_sc·cosθ | D_P 2 mm | D_P 5 mm | D_P 10 mm |
-|---|---|---|---|---|
-| 30° | 15,59 m | 14,66 | 13,45 | 11,83 |
-| 45° | 12,73 m | 11,86 | 10,75 | 9,31 |
-| 60° | 9,00 m | 8,46 | 7,76 | 6,83 |
+| θ   | R_sc·cosθ | D_P 2 mm | D_P 5 mm | D_P 10 mm |
+| --- | --------- | -------- | -------- | --------- |
+| 30° | 15,59 m   | 14,66    | 13,45    | 11,83     |
+| 45° | 12,73 m   | 11,86    | 10,75    | 9,31      |
+| 60° | 9,00 m    | 8,46     | 7,76     | 6,83      |
 
 - Règle d'affichage proposée : montrer un « rayon géométrique en virage coupé », jamais un rayon garanti. Sous 45°, préciser que le virage réel est surtout dérapé.
 - À angle égal, comparer deux skis par R_sc·cosθ revient à comparer leurs R_sc. La valeur ajoutée du modèle vient de EI(s), du cambre et de la neige : contact complet ou non, pression aux extrémités, enfoncement.
 
 ### Gaps
+
 - Aucune loi validée du rayon en virage dérapé en fonction de EI, GJ et de la neige.
 - Reid ne fournit pas les enfoncements avec les skis complets : la formule de Howe n'y est pas testable directement.
 
 ## 3. Quelles valeurs de EI(x) et GJ(x) ont été publiées ?
 
 ### Takeaway
+
 Un ski moderne a une rigidité **moyenne** de flexion de 113 à 369 N·m² et de torsion de 48 à 350 N·m² (179 skis mesurés). La flexion culmine près du pied et tombe à 20 ou 25 % de ce maximum vers les extrémités. À modèle égal, EI croît à peu près comme le cube de la longueur. Aucun tableau public par catégorie n'a été trouvé.
 
 ### Cited Findings
@@ -139,25 +144,25 @@ Un ski moderne a une rigidité **moyenne** de flexion de 113 à 369 N·m² et de
 - 179 skis de 146 à 189 cm, patins de 64 à 122 mm : **EI moyen 113 à 369 N·m², GJ moyen 48 à 350 N·m²**, précision de mesure d'environ 5 %. [Truong et Lussier Desbiens 2018](https://www.mdpi.com/2504-3900/2/6/315)
 - FIG. **Profil complet d'un ski all-mountain** de 171 cm, 94 mm au patin, rayon 18 m. Abscisse mesurée depuis le milieu de la semelle de chaussure, positive vers la spatule : [Brousseau et Lussier Desbiens 2018, fig. 1a](https://www.mdpi.com/2504-3900/2/6/316)
 
-| x (m) | −0,45 | −0,4 | −0,3 | −0,2 | −0,1 | 0 | 0,1 | 0,2 | 0,3 | 0,4 | 0,5 | 0,6 | 0,65 |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| EI (N·m²) | 82 | 107 | 190 | 280 | 300 | 337 | 325 | 313 | 245 | 165 | 125 | 75 | 62 |
-| GJ (N·m²) | 77 | 80 | 125 | 178 | 200 | 197 | 220 | 200 | 168 | 125 | 97 | 65 | n.c. |
+| x (m)     | −0,45 | −0,4 | −0,3 | −0,2 | −0,1 | 0   | 0,1 | 0,2 | 0,3 | 0,4 | 0,5 | 0,6 | 0,65 |
+| --------- | ----- | ---- | ---- | ---- | ---- | --- | --- | --- | --- | --- | --- | --- | ---- |
+| EI (N·m²) | 82    | 107  | 190  | 280  | 300  | 337 | 325 | 313 | 245 | 165 | 125 | 75  | 62   |
+| GJ (N·m²) | 77    | 80   | 125  | 178  | 200  | 197 | 220 | 200 | 168 | 125 | 97  | 65  | n.c. |
 
 - Douze variantes de ce ski : masse moyenne 1,57 kg (écart type 0,12), cambre 8,41 mm (écart type 1,33). Les maxima de EI varient de 175 N·m² et ceux de GJ de 256 N·m² d'une variante à l'autre. [Brousseau et Lussier Desbiens 2018](https://www.mdpi.com/2504-3900/2/6/316)
 - FIG. Maxima mesurés de ces variantes : EI d'environ 235 à 410 N·m², GJ d'environ 105 à 360 N·m². [Brousseau et Lussier Desbiens 2018, fig. 1b](https://www.mdpi.com/2504-3900/2/6/316)
 
 **Skis de randonnée, valeurs moyennes** [WildSnow, données SoothSki](https://wildsnow.com/32387/crunching-backcountry-ski-data-with-soothski/)
 
-| Ski | Longueur (cm) | EI moyen | GJ moyen |
-|---|---|---|---|
-| Blizzard Zero G 95 (2021/22) | 157 | 159 | 62 |
-| | 164 | 186 | 62 |
-| | 171 | 207 | 75 |
-| | 178 | 242 | 84 |
-| | 185 | 275 | 104 |
-| Atomic Backland 95 | 168 | 187 | 85 |
-| Dynafit Blacklight 95 | non précisée | 235 | 95 |
+| Ski                          | Longueur (cm) | EI moyen | GJ moyen |
+| ---------------------------- | ------------- | -------- | -------- |
+| Blizzard Zero G 95 (2021/22) | 157           | 159      | 62       |
+|                              | 164           | 186      | 62       |
+|                              | 171           | 207      | 75       |
+|                              | 178           | 242      | 84       |
+|                              | 185           | 275      | 104      |
+| Atomic Backland 95           | 168           | 187      | 85       |
+| Dynafit Blacklight 95        | non précisée  | 235      | 95       |
 
 - 1016 skis des années 1920 à 2019 : EI moyen a baissé à mesure que les skis raccourcissaient, GJ est resté à peu près constant. Rayons modernes surtout de 10 à 20 m, patins de 60 à 140 mm, rocker de spatule jusqu'à 700 mm. [Truong et al. 2020](https://www.mdpi.com/2504-3900/49/1/135)
 - FIG. Masse d'un ski vers 2019 : surtout 1,3 à 2,5 kg ; randonnée environ 1,1 à 1,7 kg ; ski-alpinisme léger environ 0,8 kg ; course avec plaque environ 3 à 3,5 kg. [Truong et al. 2020, fig. 8](https://www.mdpi.com/2504-3900/49/1/135)
@@ -171,6 +176,7 @@ Un ski moderne a une rigidité **moyenne** de flexion de 113 à 369 N·m² et de
 - NOUS. Rigidités équivalentes grossières (poutre uniforme) : ski de slalom Völkl de 165 cm environ 294 N·m² (section 5) ; skis de Cuppone environ 347 (souple) et 388 N·m² (dur).
 
 ### Gaps
+
 - Aucun tableau EI/GJ par catégorie (course, all-mountain, freeride, randonnée). **Aucune valeur propre au freeride**, ni pour le Nordica Unleashed 98.
 - WildSnow n'explique pas comment ses cinq zones sont combinées en une moyenne.
 - La base SoothSki (plus de 5000 skis, EXT) n'est pas ouverte. Une demande d'accès ou nos propres mesures en flexion trois points seraient les deux voies.
@@ -178,6 +184,7 @@ Un ski moderne a une rigidité **moyenne** de flexion de 113 à 369 N·m² et de
 ## 4. Comment la neige résiste-t-elle ?
 
 ### Takeaway
+
 Sur piste, la force est proportionnelle au volume de neige déplacé, et l'accroche à la profondeur de la trace. Les deux constantes varient énormément : H_V couvre un facteur 2000 et ne se déduit pas de la densité. Il faut donc proposer quelques neiges types, pas un curseur de densité. En poudreuse, aucune donnée ouverte ne permet de calculer un enfoncement fiable.
 
 ### Cited Findings
@@ -191,24 +198,24 @@ Sur piste, la force est proportionnelle au volume de neige déplacé, et l'accro
 
 **Trois neiges types**, d'après les mesures de Federolf 2006 converties par Mössner : [Mössner et al. 2013](https://resolve.cambridge.org/core/services/aop-cambridge-core/content/view/00DD7880EF30BFB651D61146B3EFC3FA/S0022143000203870a.pdf/measurement-of-mechanical-properties-of-snow-for-simulation-of-skiing.pdf)
 
-| Neige | H_V (N/mm³) | S_f (N/mm²) | A (N/mm³) | B (N/mm²) |
-|---|---|---|---|---|
-| Piste de course bien préparée | 0,21 | 0,52 | 0,034 | 0,35 |
-| Piste de loisir compacte | 0,16 | 0,086 | 0,026 | 0,058 |
-| Neige de printemps | 0,022 | 0,094 | 0,0036 | 0,063 |
+| Neige                         | H_V (N/mm³) | S_f (N/mm²) | A (N/mm³) | B (N/mm²) |
+| ----------------------------- | ----------- | ----------- | --------- | --------- |
+| Piste de course bien préparée | 0,21        | 0,52        | 0,034     | 0,35      |
+| Piste de loisir compacte      | 0,16        | 0,086       | 0,026     | 0,058     |
+| Neige de printemps            | 0,022       | 0,094       | 0,0036    | 0,063     |
 
 Conversion : A = H_V·cos²θ/2 et B = S_f·sin²θ, pour une pression p = A·e + B normale à la semelle.
 
 **Accroche sur glace** : ski all-mountain de 176 cm traîné de côté à 8 km/h sous 667 N. EI et GJ sont des maxima. [Truong et al. 2022](https://docs.lib.purdue.edu/resec-isea/2022/session03/5)
 
-| Variante | EI | GJ | Masse (g) | Force moyenne (N) |
-|---|---|---|---|---|
-| EI bas | 240 | 250 | 1629 | 237,3 |
-| EI moyen | 315 | 255 | 1669 | 283,4 |
-| EI haut | 378 | 244 | 1764 | 259,3 |
-| GJ bas | 329 | 145 | 1469 | 218,5 |
-| GJ moyen | 329 | 212 | 1554 | 269,0 |
-| GJ haut | 315 | 255 | 1669 | 332,1 |
+| Variante | EI  | GJ  | Masse (g) | Force moyenne (N) |
+| -------- | --- | --- | --------- | ----------------- |
+| EI bas   | 240 | 250 | 1629      | 237,3             |
+| EI moyen | 315 | 255 | 1669      | 283,4             |
+| EI haut  | 378 | 244 | 1764      | 259,3             |
+| GJ bas   | 329 | 145 | 1469      | 218,5             |
+| GJ moyen | 329 | 212 | 1554      | 269,0             |
+| GJ haut  | 315 | 255 | 1669      | 332,1             |
 
 **Dérapage** : effort de coupe F_c = N·tanψ, part freinante F_c·sinβ, part tournante F_c·cosβ (β angle d'attaque). Frottement équivalent de 0,18 à 0,36 à 45° de carre pour β de 10 à 20°. Des essais cités suggèrent des efforts plus élevés. [Komissarov 2021](https://link.springer.com/article/10.1007/s12283-021-00340-7)
 
@@ -230,11 +237,11 @@ Conversion : A = H_V·cos²θ/2 et B = S_f·sin²θ, pour une pression p = A·e 
 - NOUS. La conversion de Mössner correspond à un angle de carre d'environ 55° pour les trois neiges (recalculé).
 - NOUS. Enfoncement moyen e = √(2·N·tanθ/(H_V·L)), pour N = 800 N et L = 1,5 m, pression uniforme :
 
-| H_V (N/mm³) | 20° | 45° | 60° |
-|---|---|---|---|
-| 0,04 | 3,1 mm | 5,2 | 6,8 |
-| 0,21 | 1,4 | 2,3 | 3,0 |
-| 1 | 0,6 | 1,0 | 1,4 |
+| H_V (N/mm³) | 20°    | 45° | 60° |
+| ----------- | ------ | --- | --- |
+| 0,04        | 3,1 mm | 5,2 | 6,8 |
+| 0,21        | 1,4    | 2,3 | 3,0 |
+| 1           | 0,6    | 1,0 | 1,4 |
 
 - NOUS. Le même skieur tient ou décroche selon S_f / H_V : e limite d'environ 5,0 mm sur piste de course, 1,1 mm sur piste de loisir, 8,5 mm sur neige de printemps. La piste de loisir compacte serait donc la plus exigeante des trois. À présenter comme un résultat de modèle.
 - NOUS. L'essai sur glace montre un optimum possible pour EI et un gain net avec GJ. Mais « EI moyen » et « GJ haut » ont les mêmes caractéristiques et diffèrent de 283 à 332 N. Cet écart entre séries (17 %) est du même ordre que les effets annoncés : ne pas en tirer une loi chiffrée.
@@ -242,6 +249,7 @@ Conversion : A = H_V·cos²θ/2 et B = S_f·sin²θ, pour une pression p = A·e 
 - Les duretés simulées par Truong (1e6 à 1e9 N/m³, soit 0,001 à 1 N/mm³) couvrent les neiges types mais pas la glace vive de Mössner.
 
 ### Gaps
+
 - Aucun paramètre pression-enfoncement mesuré avec un ski en poudreuse, aucun modèle de déjaugeage exploitable en accès ouvert.
 - Pas de H_V pour la glace vive ni pour le « crud ».
 - Dépendance à la vitesse : S_f dynamique supposé plus faible que statique par Mössner, sans loi publiée ici.
@@ -249,6 +257,7 @@ Conversion : A = H_V·cos²θ/2 et B = S_f·sin²θ, pour une pression p = A·e 
 ## 5. Quelles données permettent de valider le modèle ?
 
 ### Takeaway
+
 Trois niveaux de test sont possibles : des cas exacts pour vérifier le code (le meilleur est Caillaud 2021), des cas de laboratoire pour la poutre, et des ordres de grandeur sur neige. Aucune source ouverte ne fournit en même temps EI(x), charge, angle de carre et pression mesurée sur neige. La validation complète sur neige reste donc impossible aujourd'hui.
 
 ### Cited Findings
@@ -257,10 +266,10 @@ Trois niveaux de test sont possibles : des cas exacts pour vérifier le code (le
 
 - Entrées : R = 7050 mm, demi-longueur 550 mm, demi-largeur 124 mm au centre et 145,5 mm au bout, épaisseur 5,55 mm, E = 10 337 MPa, ϑ = 0,7 rad, I = t³·h/6 (h demi-largeur locale).
 
-| Ligne de cotes | Force au bout, exacte | linéaire | Moment au bout, exact | linéaire |
-|---|---|---|---|---|
-| A, circulaire | −3,00 N | −2,95 N | 5177,72 N·mm | 5166,46 N·mm |
-| B, polynôme sans moment au bout | 22,40 N | 22,37 N | 0 | 0 |
+| Ligne de cotes                  | Force au bout, exacte | linéaire | Moment au bout, exact | linéaire     |
+| ------------------------------- | --------------------- | -------- | --------------------- | ------------ |
+| A, circulaire                   | −3,00 N               | −2,95 N  | 5177,72 N·mm          | 5166,46 N·mm |
+| B, polynôme sans moment au bout | 22,40 N               | 22,37 N  | 0                     | 0            |
 
 - Ligne B : h(s) = (y_M − y_N)/(5·x_N⁴)·s⁴ + 6·(y_N − y_M)/(5·x_N²)·s² + y_M.
 
@@ -293,14 +302,14 @@ Trois niveaux de test sont possibles : des cas exacts pour vérifier le code (le
 
 **Recalculs déjà faits (NOUS)**, à reprendre comme tests :
 
-| Cas | Attendu | Recalculé |
-|---|---|---|
-| V1, ligne A, moment exact / linéaire | 5177,72 / 5166,46 N·mm | 5177,73 / 5166,47 |
-| V1, ligne A, force exacte / linéaire | 3,00 / 2,95 N | 2,999 / 2,951 |
-| V1, ligne B, force exacte / linéaire | 22,40 / 22,37 N | 22,404 / 22,373 |
-| V6, piste de course | 81° ; 5 mm | 81,1° ; 4,95 mm |
-| V6, neige molle, pente non relevée | 24° | 22,8° à plat, 24,1° sur 20° |
-| Conversion Mössner, angle déduit de A puis de B | identique | 55,3 / 55,1 ; 55,2 / 55,2 ; 55,1 / 55,0° |
+| Cas                                             | Attendu                | Recalculé                                |
+| ----------------------------------------------- | ---------------------- | ---------------------------------------- |
+| V1, ligne A, moment exact / linéaire            | 5177,72 / 5166,46 N·mm | 5177,73 / 5166,47                        |
+| V1, ligne A, force exacte / linéaire            | 3,00 / 2,95 N          | 2,999 / 2,951                            |
+| V1, ligne B, force exacte / linéaire            | 22,40 / 22,37 N        | 22,404 / 22,373                          |
+| V6, piste de course                             | 81° ; 5 mm             | 81,1° ; 4,95 mm                          |
+| V6, neige molle, pente non relevée              | 24°                    | 22,8° à plat, 24,1° sur 20°              |
+| Conversion Mössner, angle déduit de A puis de B | identique              | 55,3 / 55,1 ; 55,2 / 55,2 ; 55,1 / 55,0° |
 
 **Ordre conseillé** : V2 et V1 bloquants dans la CI (écart inférieur à 0,5 % en linéaire) ; puis limites de Howe, V5 et V6 ; puis les tendances de V8 en tests de signe (sens de variation), pas en valeurs.
 
@@ -308,6 +317,7 @@ Trois niveaux de test sont possibles : des cas exacts pour vérifier le code (le
 - Exemple V5 : EI 240, L_SC 1,40 m, R 15 m, cambre 4 mm, 45° donne F0 = 85 N et F0·L² = 167 N·m², dans la plage publiée.
 
 ### Gaps
+
 - L'ajustement publié de M2 (éq. 13, R² 0,891) est illisible dans le texte extrait. Lecture probable : 2,5472·(F0L²)^½ + 0,1541·Fy^{3/2}·k^{−1/3} + 0,0099·(F0L²)^½·Fy^{3/2}·k^{−1/3}. **Ne pas coder sans relire l'original.**
 - Aucun jeu complet EI(x) + charge + angle + pression ou rayon mesuré sur neige.
 - V4 : le profil EI(x) existe en figure 25 de la thèse, non numérisé ici.
@@ -315,6 +325,7 @@ Trois niveaux de test sont possibles : des cas exacts pour vérifier le code (le
 ## 6. Inertie de pivot, masse, vibrations : que ressent vraiment le skieur ?
 
 ### Takeaway
+
 La masse est le meilleur prédicteur unique du ressenti de stabilité et d'amortissement. La rigidité de torsion et la répartition de EI pèsent sur l'accroche et la maniabilité. Les fréquences propres sont connues (premier mode vers 10 à 15 Hz), mais un amortisseur ajouté se sent à peine. Les études de ressenti portent sur peu de skieurs : elles donnent des tendances, pas des lois.
 
 ### Cited Findings
@@ -334,12 +345,12 @@ La masse est le meilleur prédicteur unique du ressenti de stabilité et d'amort
 
 **Fréquences et amortissement**
 
-| Source | Montage | Résultat |
-|---|---|---|
-| [Schwanitz et al. 2018](https://www.mdpi.com/2504-3900/2/6/305) | slalom 165 cm, arrière bridé | 12,02 Hz, demi-vie 0,399 s ; avec amortisseur 11,39 Hz, 0,204 s |
-| [Cuppone 2020](https://webthesis.biblio.polito.it/18689/1/tesi.pdf) | ski dur / souple | spatule 12,1 / 11,2 Hz ; talon 22,3 / 19,8 Hz |
-| [Rice et al. 1994](https://arc.lib.montana.edu/snow-science/item/1380) | avant du ski, bridé à la fixation, slalom | environ 10, 38 à 41, 91 à 99, 170 à 189 Hz |
-| RÉS [Gosselin et al. 2021](https://lida.sport-iat.de/ta/Record/4074602) | sur neige, en virage | avant environ 22 et 66 Hz, arrière 37 Hz, modes couplés flexion-torsion |
+| Source                                                                  | Montage                                   | Résultat                                                                |
+| ----------------------------------------------------------------------- | ----------------------------------------- | ----------------------------------------------------------------------- |
+| [Schwanitz et al. 2018](https://www.mdpi.com/2504-3900/2/6/305)         | slalom 165 cm, arrière bridé              | 12,02 Hz, demi-vie 0,399 s ; avec amortisseur 11,39 Hz, 0,204 s         |
+| [Cuppone 2020](https://webthesis.biblio.polito.it/18689/1/tesi.pdf)     | ski dur / souple                          | spatule 12,1 / 11,2 Hz ; talon 22,3 / 19,8 Hz                           |
+| [Rice et al. 1994](https://arc.lib.montana.edu/snow-science/item/1380)  | avant du ski, bridé à la fixation, slalom | environ 10, 38 à 41, 91 à 99, 170 à 189 Hz                              |
+| RÉS [Gosselin et al. 2021](https://lida.sport-iat.de/ta/Record/4074602) | sur neige, en virage                      | avant environ 22 et 66 Hz, arrière 37 Hz, modes couplés flexion-torsion |
 
 - L'amortisseur n'a été identifié que par 61 % des essais (11 sur 18), avec des écarts de note de 5 % au plus, non significatifs. [Schwanitz et al. 2018](https://www.mdpi.com/2504-3900/2/6/305)
 - RÉS. Les mesures de vibration en laboratoire prédisent souvent mal le comportement sur neige. [Gosselin et al. 2021](https://lida.sport-iat.de/ta/Record/4074602)
@@ -353,6 +364,7 @@ La masse est le meilleur prédicteur unique du ressenti de stabilité et d'amort
 - Pour le site : la masse et l'inertie sont calculables et utiles. L'amortissement ne l'est pas à partir des données de marque : afficher « inconnu » plutôt qu'un score.
 
 ### Gaps
+
 - Aucune mesure publique d'inertie de pivot pour un ski alpin moderne.
 - Unité et définition des coefficients d'amortissement de Fischer peu claires : non repris.
 - Thèse de Boulder (Priest 2023), avec fréquences et amortissements mesurés : téléchargement refusé (503), non lue.
